@@ -17,13 +17,31 @@ class AdminAuthenticationTest extends TestCase
 
     public function test_admin_seeder_creates_local_default_admin_when_none_exists(): void
     {
+        config(['gulzoda.admin' => ['name' => 'Administrator', 'login' => 'admin', 'email' => 'admin@gulzoda-shop.local', 'password' => 'admin12345']]);
         $this->seed(AdminUserSeeder::class);
 
         $user = User::query()->firstOrFail();
 
         $this->assertSame('admin', $user->login);
-        $this->assertSame('admin@suzani-shop.local', $user->email);
+        $this->assertSame('admin@gulzoda-shop.local', $user->email);
         $this->assertTrue(Hash::check('admin12345', $user->password));
+        $this->assertTrue($user->hasRole('admin'));
+    }
+
+    public function test_admin_seeder_uses_configured_local_administrator_values(): void
+    {
+        config(['gulzoda.admin' => [
+            'name' => 'Gulzoda boshqaruvchi', 'login' => 'gulzoda-manager',
+            'email' => 'manager@gulzoda.test', 'password' => 'test-only-password',
+        ]]);
+
+        $this->seed(AdminUserSeeder::class);
+        $user = User::query()->firstOrFail();
+
+        $this->assertSame('Gulzoda boshqaruvchi', $user->name);
+        $this->assertSame('gulzoda-manager', $user->login);
+        $this->assertSame('manager@gulzoda.test', $user->email);
+        $this->assertTrue(Hash::check('test-only-password', $user->password));
         $this->assertTrue($user->hasRole('admin'));
     }
 

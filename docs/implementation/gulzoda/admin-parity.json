@@ -1,0 +1,60 @@
+{
+  "checked_on": "2026-11-29",
+  "resource_count": 21,
+  "plain_page_editors": [
+    "banners",
+    "atelier-settings",
+    "gallery-settings",
+    "craft-process",
+    "order-steps",
+    "custom-settings",
+    "faq-settings",
+    "footer-settings",
+    "contact-settings",
+    "delivery-settings"
+  ],
+  "implementation": [
+    "Gulzoda admin branding and login, separate persisted theme preference",
+    "Five canonical categories, product availability, featured items and managed photo uploads",
+    "Order line-item snapshots, customer details and order/shipping status changes",
+    "Custom embroidery details, inquiry/category filters and private attachment links using internal IDs",
+    "Customer feedback moderation with escaped customer-provided content",
+    "Plain page section editors, repeatable gallery/process/order/FAQ cards and optional RU/EN translation JSON",
+    "Banner text, image, both calls to action and nested RU/EN translations reach the storefront payload",
+    "Singleton edit links reuse current records, generic advanced content keys are unique",
+    "Database rollback preserves existing images and removes newly uploaded files after failed saves",
+    "Current admin cannot delete or demote itself; assigned roles must exist for the web guard",
+    "Role management routes are not registered, preventing deletion or renaming of the admin role through generic CRUD",
+    "Real monthly order value, truthful empty states and zero-width empty status bars",
+    "Fixed inherited sidebar layout positioning and light login contrast"
+  ],
+  "automated_checks": {
+    "command": "php artisan test --compact",
+    "tests_passed": 64,
+    "assertions": 594,
+    "duration_seconds": 19.59,
+    "pint": "passed",
+    "diff_check": "passed",
+    "database": "SQLite in memory; public upload fakes isolated by process ID"
+  },
+  "browser_checks": {
+    "report": ".codex/full-project-review/admin-ui-review.json",
+    "plain_editors_http_200": 7,
+    "gallery_add_remove_restore": true,
+    "gallery_file_picker": true,
+    "collapsed_translation_panel": true,
+    "javascript_errors": 0,
+    "mobile_horizontal_overflow": false,
+    "content_forms_submitted": false,
+    "mobile_heading_width": 193.65625,
+    "mobile_heading_height": 60,
+    "mobile_menu_open_close": true,
+    "pending": null
+  },
+  "limits": [
+    "Plain list editors support up to 20 cards; RU/EN list translations use validated optional JSON",
+    "Delivery editor exposes the three cards used by the selected design",
+    "Roles can be assigned from existing web roles; there is no separate role CRUD screen",
+    "No production deployment, credentials or live content database were changed by this audit"
+  ]
+}

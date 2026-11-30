@@ -1,0 +1,39 @@
+{
+  "brand": "Gulzoda",
+  "selected_on": "2026-11-30",
+  "status": "selected_and_applied",
+  "name": "Meros",
+  "variant_id": 1,
+  "source": "public/design/gulzoda/logos/variant-01-meros.png",
+  "asset": "/brand/gulzoda-logo.png",
+  "sha256": "3d24a5d975edf807d0574c7e2725d260c406a527754b18ce716d48b85aceff4e",
+  "bitmap_unchanged": true,
+  "format": "RGBA PNG, 1254 x 1254",
+  "selection_basis": "User explicitly selected the attached existing Meros logo.",
+  "placements": [
+    "storefront header",
+    "contact strip",
+    "footer",
+    "admin navigation",
+    "login",
+    "favicon",
+    "apple touch icon"
+  ],
+  "dark_background_treatment": "Original image on a CSS cream background; bitmap remains unchanged.",
+  "validation": {
+    "build": "npm run build passed",
+    "focused_php_tests": 13,
+    "focused_php_assertions": 132,
+    "storefront_widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "storefront_logo_placements": 3,
+    "admin_login_checks_passed": 38,
+    "browser_errors": [],
+    "database_writes": false
+  }
+}

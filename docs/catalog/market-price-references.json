@@ -1,0 +1,288 @@
+{
+  "checked_on": "2026-11-29",
+  "purpose": "Primary retailer references for a Gulzoda presentation catalogue; these are other merchants' advertised prices, not confirmed Gulzoda selling prices.",
+  "currency": "UZS",
+  "method": {
+    "source_type": "Retailers' own publicly accessible product pages and product cards",
+    "verification": "UzSogda product detail pages were opened and prices, units and specifications checked; Buxara Suzana product cards were checked in the rendered Chrome page.",
+    "fx_conversion": false,
+    "merchant_images_downloaded": false,
+    "merchant_descriptions_copied": false,
+    "availability_is_not_a_gulzoda_stock_claim": true,
+    "limitations": [
+      "Advertised prices are an observation on the checked date, not a market survey or a supplier quotation.",
+      "Fabric, dimensions, amount of embroidery and hand or machine technique differ between pieces; those facts must not be assigned to a Gulzoda product from a similar-looking photograph.",
+      "A pair of empty cushion covers is not the same sale unit as one filled cushion.",
+      "Buxara Suzana has product cards on a single products URL and does not expose separate product-detail URLs for these entries. The card selector and size identify each observed item."
+    ]
+  },
+  "references": [
+    {
+      "id": "uzsogda-chapan-blue-5793110",
+      "category": "kiyimlar",
+      "merchant": "UzSogda",
+      "url": "https://uzsogda.com/magazin/product/5793110",
+      "title": "Чапан-анор ручной работы голубого цвета с сюзане",
+      "price": 2500000,
+      "currency": "UZS",
+      "sale_unit": "one chapan",
+      "size_as_listed": "54",
+      "material_as_listed_paraphrase": "Silk satin with suzani embroidery",
+      "technique": "The title describes the garment as handmade; the product page does not separately identify the embroidery stitch execution as hand or machine.",
+      "comparison_note": "A new embroidered chapan reference; cannot directly establish the price of a Gulzoda jacket whose fabric and size are unconfirmed."
+    },
+    {
+      "id": "uzsogda-chapan-beige-5792710",
+      "category": "kiyimlar",
+      "merchant": "UzSogda",
+      "url": "https://uzsogda.com/magazin/product/5792710",
+      "title": "Бежевый чапан ручной работы с сюзане",
+      "price": 4500000,
+      "currency": "UZS",
+      "sale_unit": "one chapan",
+      "size_as_listed": "52",
+      "material_as_listed_paraphrase": "Silk satin with suzani embroidery",
+      "technique": "The title says handmade; the page does not separately confirm hand versus machine embroidery.",
+      "comparison_note": "Different fabric and workmanship can explain a large price difference; not a reason to automatically raise all Gulzoda clothing prices."
+    },
+    {
+      "id": "uzsogda-suzani-pomegranate-3076510",
+      "category": "suzanalar",
+      "merchant": "UzSogda",
+      "url": "https://uzsogda.com/magazin/product/3076510",
+      "title": "Сюзане - анор с цветами",
+      "price": 1800000,
+      "currency": "UZS",
+      "sale_unit": "one suzani textile",
+      "size_as_listed": "1,45х2,4",
+      "size_normalized_cm": [145, 240],
+      "material_as_listed_paraphrase": "Calico base and silk embroidery thread",
+      "technique_as_listed": "игна иши",
+      "hand_or_machine": "Not stated separately",
+      "comparison_note": "Useful category-level reference for the GZ-201 pomegranate motif; Gulzoda dimensions and thread composition remain unconfirmed."
+    },
+    {
+      "id": "uzsogda-suzani-tree-3076710",
+      "category": "suzanalar",
+      "merchant": "UzSogda",
+      "url": "https://uzsogda.com/magazin/product/3076710",
+      "title": "Сюзане - дерево анор",
+      "price": 3500000,
+      "currency": "UZS",
+      "sale_unit": "one suzani textile",
+      "size_as_listed": "1,5х2,20",
+      "size_normalized_cm": [150, 220],
+      "material_as_listed_paraphrase": "Calico base",
+      "technique_as_listed": "бегиз иши",
+      "hand_or_machine": "Not stated separately",
+      "comparison_note": "A large tree composition reference. Motif similarity does not establish equal embroidery density or labour."
+    },
+    {
+      "id": "uzsogda-suzani-runner-3038510",
+      "category": "suzanalar",
+      "merchant": "UzSogda",
+      "url": "https://uzsogda.com/magazin/product/3038510",
+      "title": "Сюзане - ажурный анор",
+      "price": 750000,
+      "currency": "UZS",
+      "sale_unit": "one long suzani textile",
+      "size_as_listed": "0,70х3,4",
+      "size_normalized_cm": [70, 340],
+      "material_as_listed_paraphrase": "Red adras base",
+      "technique_as_listed": "игна иши",
+      "hand_or_machine": "Not stated separately",
+      "comparison_note": "Shows why a long narrow piece must be compared separately from a large wall hanging."
+    },
+    {
+      "id": "uzsogda-cushion-covers-red-3133510",
+      "category": "yostiqlar",
+      "merchant": "UzSogda",
+      "url": "https://uzsogda.com/magazin/product/3133510",
+      "title": "Пара наволочек в технике сюзане - красные цветы",
+      "price": 356500,
+      "currency": "UZS",
+      "sale_unit": "pair of cushion covers",
+      "pieces_per_sale_unit": 2,
+      "size_as_listed": null,
+      "material_as_listed_paraphrase": "The material field only identifies suzani; fibre composition is not specified.",
+      "technique": "Suzani; hand versus machine not specified",
+      "filling_included": "Not stated; the product is named as covers",
+      "derived_comparison_price_per_cover": 178250,
+      "derived_price_note": "356500 / 2, for comparison only; the merchant does not advertise an individual-cover sale at this price."
+    },
+    {
+      "id": "uzsogda-cushion-covers-pomegranate-3134110",
+      "category": "yostiqlar",
+      "merchant": "UzSogda",
+      "url": "https://uzsogda.com/magazin/product/3134110",
+      "title": "Пара наволочек в технике сюзане - голубо-красный гранат",
+      "price": 418500,
+      "currency": "UZS",
+      "sale_unit": "pair of cushion covers",
+      "pieces_per_sale_unit": 2,
+      "size_as_listed": null,
+      "material_as_listed_paraphrase": "The material field only identifies suzani; fibre composition is not specified.",
+      "technique": "Suzani; hand versus machine not specified",
+      "filling_included": "Not stated; the product is named as covers",
+      "derived_comparison_price_per_cover": 209250,
+      "derived_price_note": "418500 / 2, for comparison only; this is not the merchant's individual-cover offer."
+    },
+    {
+      "id": "buxara-suzana-adras-bag-45x40",
+      "category": "sumkalar",
+      "merchant": "Buxara Suzana",
+      "url": "https://www.bukhara-suzana.uz/products",
+      "title": "Adras Bag",
+      "card_locator": "Adras Bag category; 45×40 cm product cards",
+      "price": 250000,
+      "currency": "UZS",
+      "sale_unit": "one bag",
+      "size_as_listed": "45×40 cm",
+      "material_as_listed_paraphrase": "Adras; fibre percentages not supplied",
+      "technique": "The collection is presented as handcrafted, but the card does not give a per-item embroidery method.",
+      "comparison_note": "Adras alone does not mean hand embroidery; this is a fabric tote price reference."
+    },
+    {
+      "id": "buxara-suzana-boz-bag-45x40",
+      "category": "sumkalar",
+      "merchant": "Buxara Suzana",
+      "url": "https://www.bukhara-suzana.uz/products",
+      "title": "Boz Fabric Bag",
+      "card_locator": "Boz Fabric Bag category; 45×40 cm product cards",
+      "price": 300000,
+      "currency": "UZS",
+      "sale_unit": "one bag",
+      "size_as_listed": "45×40 cm",
+      "material_as_listed_paraphrase": "Boz fabric; precise fibre percentages not supplied",
+      "technique": "The collection is presented as handcrafted; a specific stitch technique is not supplied on the card.",
+      "comparison_note": "A closer category reference for a cream embroidered fabric tote, without claiming equal construction or size to GZ bags."
+    },
+    {
+      "id": "buxara-suzana-small-silk-bag-15x10",
+      "category": "aksessuarlar",
+      "merchant": "Buxara Suzana",
+      "url": "https://www.bukhara-suzana.uz/products",
+      "title": "Silk Bag",
+      "card_locator": "Silk Bag category; 15×10 cm card",
+      "price": 60000,
+      "currency": "UZS",
+      "sale_unit": "one small bag",
+      "size_as_listed": "15×10 cm",
+      "material_as_listed_paraphrase": "Silk, as named by the merchant",
+      "technique": "Per-item embroidery execution is not specified",
+      "comparison_note": "Small accessory reference, not a full-size tote. Does not establish the material, dimensions or Gulzoda price of GZ-501."
+    },
+    {
+      "id": "buxara-suzana-wallet-20x12",
+      "category": "aksessuarlar",
+      "merchant": "Buxara Suzana",
+      "url": "https://www.bukhara-suzana.uz/products",
+      "title": "Wallet",
+      "card_locator": "Wallet category; 20×12 cm card",
+      "price": 100000,
+      "currency": "UZS",
+      "sale_unit": "one wallet",
+      "size_as_listed": "20×12 cm",
+      "material_as_listed_paraphrase": null,
+      "technique": "Per-item embroidery execution is not specified",
+      "comparison_note": "Only an accessory price and size reference; material must not be inferred from another card."
+    },
+    {
+      "id": "buxara-suzana-velvet-doppi-62",
+      "category": "aksessuarlar",
+      "merchant": "Buxara Suzana",
+      "url": "https://www.bukhara-suzana.uz/products",
+      "title": "Velvet Doppi",
+      "card_locator": "Doppi (velvet) category; Size 62 card",
+      "price": 250000,
+      "currency": "UZS",
+      "sale_unit": "one doppi",
+      "size_as_listed": "Size 62",
+      "material_as_listed_paraphrase": "Velvet; fibre composition not supplied",
+      "technique": "Per-item hand or machine method is not supplied",
+      "comparison_note": "Use only when a future Gulzoda accessory photograph actually shows a doppi."
+    }
+  ],
+  "observed_price_bands": [
+    {
+      "category": "kiyimlar",
+      "min": 2500000,
+      "max": 4500000,
+      "unit": "one handmade-described silk-satin embroidered chapan",
+      "reference_ids": ["uzsogda-chapan-blue-5793110", "uzsogda-chapan-beige-5792710"],
+      "note": "Not a range for all jackets or machine-embroidered clothing; Gulzoda clothing specifications are not verified."
+    },
+    {
+      "category": "suzanalar",
+      "min": 1800000,
+      "max": 3500000,
+      "unit": "one large suzani, roughly 145–150 by 220–240 cm",
+      "reference_ids": ["uzsogda-suzani-pomegranate-3076510", "uzsogda-suzani-tree-3076710"],
+      "separate_long_piece_reference": 750000
+    },
+    {
+      "category": "yostiqlar",
+      "min": 356500,
+      "max": 418500,
+      "unit": "pair of cushion covers, not one filled cushion",
+      "reference_ids": ["uzsogda-cushion-covers-red-3133510", "uzsogda-cushion-covers-pomegranate-3134110"],
+      "derived_price_per_cover_min": 178250,
+      "derived_price_per_cover_max": 209250
+    },
+    {
+      "category": "sumkalar",
+      "min": 250000,
+      "max": 300000,
+      "unit": "one 45×40 cm fabric bag",
+      "reference_ids": ["buxara-suzana-adras-bag-45x40", "buxara-suzana-boz-bag-45x40"]
+    },
+    {
+      "category": "aksessuarlar",
+      "min": 60000,
+      "max": 250000,
+      "unit": "different small accessory types; compare pouch, wallet and doppi separately",
+      "reference_ids": ["buxara-suzana-small-silk-bag-15x10", "buxara-suzana-wallet-20x12", "buxara-suzana-velvet-doppi-62"]
+    }
+  ],
+  "gulzoda_recommendation": {
+    "action": "Keep the existing fourteen explicitly illustrative prices. Do not overwrite managed prices, infer specifications or present these retailer prices as Gulzoda quotations.",
+    "automatic_sku_updates": [],
+    "confirmed_gulzoda_retail_prices": false,
+    "current_sample_prices_uzs": {
+      "GZ-101": 680000,
+      "GZ-102": 950000,
+      "GZ-103": 820000,
+      "GZ-201": 1850000,
+      "GZ-202": 1650000,
+      "GZ-203": 2350000,
+      "GZ-204": 1980000,
+      "GZ-205": 990000,
+      "GZ-301": 180000,
+      "GZ-302": 220000,
+      "GZ-401": 320000,
+      "GZ-402": 365000,
+      "GZ-403": 295000,
+      "GZ-501": 145000
+    },
+    "editorial_guidance": [
+      "Current sample suzani, cushion and fabric-bag prices are adequate for a demonstration; similar category references do not prove equal size, material or workmanship.",
+      "Do not silently relabel a photographed pillow as an empty cover; the contents must be confirmed with the owner before a real quotation.",
+      "The higher-priced silk-satin chapan references are informative, but do not justify changing the three Gulzoda clothing prices without actual garment specifications.",
+      "For new sample products, use the closest subtype's observed reference as an editorial estimate and keep the sample-price disclosure; request the atelier's own quote before commercial use."
+    ]
+  },
+  "not_used_as_price_benchmarks": [
+    {
+      "url": "https://www.bukhara-suzana.uz/products",
+      "reason": "Boz Fabric and Adras cards at 240000 and 260000 UZS show embroidered textiles but do not explicitly identify a filled cushion or an empty cushion cover. They were excluded from cushion-price comparisons."
+    },
+    {
+      "url": "https://dildorakasimova.com/product/279-chapan-s-vyshivkoj",
+      "reason": "Luxury designer hand-embroidered chapan at 45500000 UZS belongs to a different brand, material and labour segment; it is not a sensible baseline for the current Gulzoda samples."
+    },
+    {
+      "url": "https://www.mursak.com/product/51-chapan-v-stile-ikat-s-vyshivkoj",
+      "reason": "Price on request; useful product-structure context but no numeric price to compare."
+    }
+  ]
+}

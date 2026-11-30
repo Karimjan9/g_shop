@@ -11,7 +11,7 @@ class DashboardController extends Controller
     {
         return view('admin.dashboard.index', [
             'pageTitle' => 'Boshqaruv paneli',
-            'pageDescription' => 'Buyurtmalar, mahsulotlar va kontent oqimini bitta nafis paneldan boshqaring.',
+            'pageDescription' => 'Gulzoda mahsulotlari, buyurtmalar va maxsus kashta so‘rovlarini kuzating.',
             'currentPage' => 'dashboard',
         ]);
     }

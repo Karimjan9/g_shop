@@ -1,0 +1,577 @@
+{
+  "title": "Suzani Shop",
+  "language": "uz",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "page_height": 19555,
+  "navigation": [
+    {
+      "text": "Biz haqimizda",
+      "href": "#about"
+    },
+    {
+      "text": "Mahsulotlar",
+      "href": "#catalog"
+    },
+    {
+      "text": "Savatcha 0",
+      "href": "#cart"
+    },
+    {
+      "text": "Aloqa",
+      "href": "#contact"
+    }
+  ],
+  "sections": [
+    {
+      "index": 1,
+      "tag": "header",
+      "id": null,
+      "className": "hero-section",
+      "y": 0,
+      "width": 1440,
+      "height": 1210,
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Qo'l mehnatida yaralgan san'at asarlari"
+        }
+      ],
+      "images": 4,
+      "buttons": [
+        "Menu",
+        "ATELIER NOCTURNE Atelier rejimi yoqilgan"
+      ],
+      "fields": [],
+      "text_excerpt": "SUZANI SHOP Biz haqimizda Mahsulotlar Savatcha 0 Aloqa UZ RU EN ATELIER NOCTURNE Atelier rejimi yoqilgan ADMIN ZONA Login HUNARMAND USTAXONASIDAN Qo'l mehnatida yaralgan san'at asarlari Suzani Shop interyer uchun nafis, sokin va qadrli buyumlar yaratadi. Har bir mahsulotda qo'l mehnati, iliq ranglar va sifatli materiallar orqali uyga hissiyot olib kiradigan ruh bor. View the collection Buyurtma berish Special collections with a minimal look, prem"
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": "about",
+      "className": "section",
+      "y": 1210,
+      "width": 1440,
+      "height": 2359,
+      "headings": [
+        {
+          "level": "H2",
+          "text": "The artisan story, workshop spirit, and effort behind every handmade pattern"
+        },
+        {
+          "level": "H3",
+          "text": "Artisan story"
+        },
+        {
+          "level": "H3",
+          "text": "Experience"
+        },
+        {
+          "level": "H3",
+          "text": "Workshop"
+        },
+        {
+          "level": "H3",
+          "text": "Real frames of process, material, and finished products"
+        },
+        {
+          "level": "H3",
+          "text": "Product cards also use matching parts of the uploaded images"
+        },
+        {
+          "level": "H3",
+          "text": "Each product passes through several careful stages"
+        },
+        {
+          "level": "H3",
+          "text": "Trust, quality, and an individual approach bring clients back"
+        }
+      ],
+      "images": 1,
+      "buttons": [
+        "‹",
+        "Ustaxona muhiti SUZANI SHOP",
+        "›",
+        "Ustaxona muhiti",
+        "Kashta detali",
+        "Tayyor mahsulot",
+        "Material tanlovi",
+        "Yakuniy bezak"
+      ],
+      "fields": [],
+      "text_excerpt": "ABOUT US The artisan story, workshop spirit, and effort behind every handmade pattern Suzani Shop does more than sell products. Through every piece, we share the artisan’s experience, family craft heritage, and respect for handwork. 12 years Experience 5000+ Handmade works 6 artisans Workshop team Artisan story Our artisan grew up in a family embroidery tradition, learning the first stitches from her mother and grandmother before specializing in "
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": "portfolio",
+      "className": "section section-soft",
+      "y": 3569,
+      "width": 1440,
+      "height": 1476,
+      "headings": [
+        {
+          "level": "H2",
+          "text": "Real projects and finished handmade pieces"
+        },
+        {
+          "level": "H3",
+          "text": "Anor medalyon devor paneli TO'LIQ KO'RISH"
+        },
+        {
+          "level": "H3",
+          "text": "Kelin salom suzani jamlanmasi TO'LIQ KO'RISH"
+        },
+        {
+          "level": "H3",
+          "text": "Silk Road stol runner kolleksiyasi TO'LIQ KO'RISH"
+        },
+        {
+          "level": "H3",
+          "text": "Boutique suite textile styling TO'LIQ KO'RISH"
+        },
+        {
+          "level": "H3",
+          "text": "Reception zone naqsh paneli TO'LIQ KO'RISH"
+        },
+        {
+          "level": "H3",
+          "text": "Navro'z ko'rgazma kompozitsiyasi TO'LIQ KO'RISH"
+        }
+      ],
+      "images": 6,
+      "buttons": [
+        "Anor medalyon devor paneli TO'LIQ KO'RISH",
+        "Kelin salom suzani jamlanmasi TO'LIQ KO'RISH",
+        "Silk Road stol runner kolleksiyasi TO'LIQ KO'RISH",
+        "Boutique suite textile styling TO'LIQ KO'RISH",
+        "Reception zone naqsh paneli TO'LIQ KO'RISH",
+        "Navro'z ko'rgazma kompozitsiyasi TO'LIQ KO'RISH"
+      ],
+      "fields": [],
+      "text_excerpt": "PORTFOLIO Real projects and finished handmade pieces View more A selection of suzani panels, textile sets, and interior styling projects. PREMIUM INTERYER 260 x 190 sm Anor medalyon devor paneli TO'LIQ KO'RISH Katta mehmonxona yoki salon interyeri uchun chuqur bordo va tabiiy oltin ohanglarda tikilgan markaziy suzani kompozitsiyasi. SHAXSIY BUYURTMA Custom set Kelin salom suzani jamlanmasi TO'LIQ KO'RISH Yangi oila uchun yostiq, suzani va mayda t"
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": "products",
+      "className": "section section-soft",
+      "y": 5045,
+      "width": 1440,
+      "height": 1117,
+      "headings": [
+        {
+          "level": "H2",
+          "text": "Most chosen products"
+        },
+        {
+          "level": "H3",
+          "text": "Blue Pomegranate Cushion"
+        },
+        {
+          "level": "H3",
+          "text": "Heritage Velvet Pillow Set"
+        },
+        {
+          "level": "H3",
+          "text": "Grand Bukhara Suzani"
+        }
+      ],
+      "images": 3,
+      "buttons": [
+        "‹",
+        "Asosiy ko'rinish BLUE POMEGRANATE CUSHION",
+        "›",
+        "Asosiy ko'rinish",
+        "Detaldan ko'rinish",
+        "Qo'shimcha ko'rinish",
+        "Savatchaga qo'shish",
+        "‹",
+        "Asosiy ko'rinish HERITAGE VELVET PILLOW SET",
+        "›",
+        "Asosiy ko'rinish",
+        "Detaldan ko'rinish"
+      ],
+      "fields": [],
+      "text_excerpt": "TOP PRODUCTS Most chosen products Order KO'RINISH ‹ Asosiy ko'rinish BLUE POMEGRANATE CUSHION › KATTALASHTIRIB KO'RISH 1 / 3 TAVSIYA ETILADI Blue Pomegranate Cushion Moviy anor kashtasi bilan ishlangan mayin dekor yostiq, yotoqxona va lounge interyerlar uchun mos. 395 000 so'm Savatchaga qo'shish Savatchaga o'tish KO'RINISH ‹ Asosiy ko'rinish HERITAGE VELVET PILLOW SET › KATTALASHTIRIB KO'RISH 1 / 6 TAVSIYA ETILADI Heritage Velvet Pillow Set Qizi"
+    },
+    {
+      "index": 5,
+      "tag": "section",
+      "id": "catalog",
+      "className": "section",
+      "y": 6162,
+      "width": 1440,
+      "height": 5098,
+      "headings": [
+        {
+          "level": "H2",
+          "text": "Collections for every room and an easy way to choose"
+        },
+        {
+          "level": "H3",
+          "text": "Yostiq"
+        },
+        {
+          "level": "H3",
+          "text": "Suzani"
+        },
+        {
+          "level": "H3",
+          "text": "Suzani Sumka"
+        },
+        {
+          "level": "H3",
+          "text": "Naqsh Panel"
+        },
+        {
+          "level": "H3",
+          "text": "Blue Pomegranate Cushion"
+        },
+        {
+          "level": "H3",
+          "text": "Heritage Velvet Pillow Set"
+        },
+        {
+          "level": "H3",
+          "text": "Grand Bukhara Suzani"
+        },
+        {
+          "level": "H3",
+          "text": "Karvon Runner Suzani"
+        },
+        {
+          "level": "H3",
+          "text": "Tovus Garden Suzani"
+        },
+        {
+          "level": "H3",
+          "text": "Suzani Carry Tote"
+        },
+        {
+          "level": "H3",
+          "text": "Islimiy Naqsh Panel"
+        }
+      ],
+      "images": 11,
+      "buttons": [
+        "2 mahsulot Yostiq Shu kolleksiyani ochish",
+        "3 mahsulot Suzani Shu kolleksiyani ochish",
+        "1 mahsulot Suzani Sumka Shu kolleksiyani ochish",
+        "1 mahsulot Naqsh Panel Shu kolleksiyani ochish",
+        "Barchasi",
+        "Yostiq",
+        "Suzani",
+        "Suzani Sumka",
+        "Naqsh Panel",
+        "‹",
+        "Asosiy ko'rinish BLUE POMEGRANATE CUSHION",
+        "›"
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": null,
+          "type": "search",
+          "placeholder": "Masalan: suzani, yostiq, stol bezagi..."
+        },
+        {
+          "tag": "SELECT",
+          "name": null,
+          "type": "select-one",
+          "placeholder": null
+        }
+      ],
+      "text_excerpt": "CATEGORIES / ALL PRODUCTS Collections for every room and an easy way to choose Click a category card. The page will not reload; products switch smoothly in place. ALL 7 ta mahsulot All main collections are open. View suzani, table decor, textiles, and gifts in one place. 2 mahsulot Yostiq Shu kolleksiyani ochish 3 mahsulot Suzani Shu kolleksiyani ochish 1 mahsulot Suzani Sumka Shu kolleksiyani ochish 1 mahsulot Naqsh Panel Shu kolleksiyani ochish"
+    },
+    {
+      "index": 6,
+      "tag": "section",
+      "id": "cart",
+      "className": "section section-soft",
+      "y": 11260,
+      "width": 1440,
+      "height": 1758,
+      "headings": [
+        {
+          "level": "H2",
+          "text": "Bir nechta mahsulotni qo'shib, bitta umumiy buyurtma yuboring"
+        },
+        {
+          "level": "H3",
+          "text": "Tanlangan mahsulotlar"
+        },
+        {
+          "level": "H3",
+          "text": "Admin bilan bog'lanish uchun ma'lumot qoldiring"
+        }
+      ],
+      "images": 0,
+      "buttons": [
+        "Umumiy buyurtma berish"
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "_token",
+          "type": "hidden",
+          "placeholder": null
+        },
+        {
+          "tag": "INPUT",
+          "name": "customer_name",
+          "type": "text",
+          "placeholder": "Ismingizni kiriting"
+        },
+        {
+          "tag": "INPUT",
+          "name": "phone",
+          "type": "tel",
+          "placeholder": "91 310 32 98"
+        },
+        {
+          "tag": "INPUT",
+          "name": "telegram",
+          "type": "text",
+          "placeholder": "@username"
+        },
+        {
+          "tag": "INPUT",
+          "name": "instagram",
+          "type": "text",
+          "placeholder": "@profil"
+        },
+        {
+          "tag": "INPUT",
+          "name": "address",
+          "type": "text",
+          "placeholder": "Shahar yoki yetkazib berish manzili"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "notes",
+          "type": "textarea",
+          "placeholder": "Rang, o'lcham yoki qo'shimcha istaklaringizni yozing"
+        }
+      ],
+      "text_excerpt": "SAVATCHA VA BUYURTMA BIR JOYDA VA QULAY Bir nechta mahsulotni qo'shib, bitta umumiy buyurtma yuboring Katalogdan tanlagan mahsulotlaringiz shu yerda tartibli jamlanadi. Savatcha va aloqa formasi bir joyda bo'lgani uchun buyurtmani ortiqcha bosqichsiz yakunlaysiz. Bir joyda Savatcha, summa va aloqa ma'lumotlari bitta blokda jamlanadi. Tez buyurtma Mahsulot qo'shib, darhol umumiy buyurtmaga o'tishingiz mumkin. Admin tasdig'i Buyurtma yuborilgach, t"
+    },
+    {
+      "index": 7,
+      "tag": "section",
+      "id": null,
+      "className": "section section-deep",
+      "y": 13018,
+      "width": 1440,
+      "height": 612,
+      "headings": [
+        {
+          "level": "H2",
+          "text": "Oddiy, tushunarli va qulay jarayon"
+        },
+        {
+          "level": "H3",
+          "text": "Choose a product"
+        },
+        {
+          "level": "H3",
+          "text": "Leave an order"
+        },
+        {
+          "level": "H3",
+          "text": "Preparation and packaging"
+        },
+        {
+          "level": "H3",
+          "text": "Delivery"
+        }
+      ],
+      "images": 0,
+      "buttons": [],
+      "fields": [],
+      "text_excerpt": "BUYURTMA QANDAY ISHLAYDI Oddiy, tushunarli va qulay jarayon 01 Choose a product Select the suzani or textile piece you like from the catalog. 02 Leave an order Contact us by phone, Telegram, or the site form to confirm the order. 03 Preparation and packaging The product is checked, carefully packed, and prepared for shipping. 04 Delivery Your order is sent worldwide through a reliable delivery service."
+    },
+    {
+      "index": 8,
+      "tag": "section",
+      "id": "testimonials",
+      "className": "section",
+      "y": 13630,
+      "width": 1440,
+      "height": 719,
+      "headings": [
+        {
+          "level": "H2",
+          "text": "What clients say about their orders"
+        }
+      ],
+      "images": 0,
+      "buttons": [],
+      "fields": [],
+      "text_excerpt": "CLIENT FEEDBACK What clients say about their orders ★ ★ ★ ★ ★ VERIFIED PURCHASE The packaging and fabric quality were excellent \"The product was even more beautiful than in the photos. I really liked the packaging and fabric quality.\" DM Dilnoza M. Tashkent ★ ★ ★ ★ ★ TOP REVIEW It brought a new mood to the interior \"The suzani I bought for the living room gave the whole interior a new mood. It is very delicately made.\" AR Aziza R. Samarkand ★ ★ ★"
+    },
+    {
+      "index": 9,
+      "tag": "section",
+      "id": null,
+      "className": "section",
+      "y": 14349,
+      "width": 1440,
+      "height": 786,
+      "headings": [
+        {
+          "level": "H2",
+          "text": "Choose a handmade piece or write on Telegram for a custom order"
+        }
+      ],
+      "images": 0,
+      "buttons": [],
+      "fields": [],
+      "text_excerpt": "READY TO ORDER? Choose a handmade piece or write on Telegram for a custom order We kept two simple paths open: choose from the ready collection, request a custom size, or get advice from the artisan. Buyurtma bering Telegramda yozing Individual approach Get artisan advice on color, size, and composition. Fast contact After your request, the admin contacts you by phone or Telegram. Worldwide Ready products and custom orders are carefully shipped w"
+    },
+    {
+      "index": 10,
+      "tag": "section",
+      "id": "contact",
+      "className": "section section-soft",
+      "y": 15135,
+      "width": 1440,
+      "height": 1332,
+      "headings": [
+        {
+          "level": "H2",
+          "text": "Buyurtma yoki hamkorlik uchun biz bilan bog'laning"
+        }
+      ],
+      "images": 0,
+      "buttons": [
+        "So'rov yuborish"
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "name",
+          "type": "text",
+          "placeholder": "Ismingizni kiriting"
+        },
+        {
+          "tag": "INPUT",
+          "name": "phone",
+          "type": "tel",
+          "placeholder": "+99894 5450110"
+        },
+        {
+          "tag": "INPUT",
+          "name": "social",
+          "type": "text",
+          "placeholder": "@username yoki profil havolasi"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "message",
+          "type": "textarea",
+          "placeholder": "Qanday mahsulot yoki xizmat kerakligini yozing"
+        }
+      ],
+      "text_excerpt": "ALOQA Buyurtma yoki hamkorlik uchun biz bilan bog'laning Instagram, Telegram yoki telefon orqali murojaat qiling. Sizga mahsulot tanlash, rang moslashtirish va buyurtmani rasmiylashtirishda yordam beramiz. Telefon +99894 5450110 Telegram @mohitobon_art Instagram @HANDMADE_BY_MUSHARRAF Manzil Shofirkon tumani Ish vaqti Dushanba - Shanba, 09:00 - 19:00 Xarita Shofirkon markazi GOOGLE MAPS Shofirkon tumani Open the map to plan your visit or delivery"
+    },
+    {
+      "index": 11,
+      "tag": "section",
+      "id": "delivery",
+      "className": "section delivery-section delivery-reference delivery-showcase-section",
+      "y": 16467,
+      "width": 1440,
+      "height": 1213,
+      "headings": [
+        {
+          "level": "H2",
+          "text": "Yetkazib berish"
+        },
+        {
+          "level": "H3",
+          "text": "Mahalliy buyurtmalar"
+        },
+        {
+          "level": "H3",
+          "text": "Xorijiy buyurtmalar"
+        },
+        {
+          "level": "H3",
+          "text": "Pochta to'lovi"
+        },
+        {
+          "level": "H3",
+          "text": "Manzil"
+        }
+      ],
+      "images": 6,
+      "buttons": [],
+      "fields": [],
+      "text_excerpt": "Yetkazib berish Tez, xavfsiz va ishonchli yetkazib berish xizmatlari Mahalliy buyurtmalar Butun dunyo bo'ylab BTS Express Tezkor va ishonchli yetkazib berish Yetkazib berish muddati 1-5 kun ichida Hudud Butun dunyo bo'ylab › Xorijiy buyurtmalar Xalqaro yetkazib berish Premium xalqaro yetkazib berish Yetkazib berish muddati 3-10 kun ichida UZPOST Ishonchli xalqaro yetkazib berish Yetkazib berish muddati 15-25 kun ichida Pochta to'lovi Buyurtma ani"
+    },
+    {
+      "index": 12,
+      "tag": "footer",
+      "id": null,
+      "className": "site-footer footer-canvas",
+      "y": 17776,
+      "width": 1440,
+      "height": 1712,
+      "headings": [
+        {
+          "level": "H2",
+          "text": "Order handmade products in a warm, premium, and reliable way"
+        },
+        {
+          "level": "H3",
+          "text": "Pages"
+        },
+        {
+          "level": "H3",
+          "text": "Order path"
+        },
+        {
+          "level": "H3",
+          "text": "Biz bilan bog'laning"
+        }
+      ],
+      "images": 0,
+      "buttons": [],
+      "fields": [],
+      "text_excerpt": "ARTISAN WORKSHOP AND ONLINE MARKET Order handmade products in a warm, premium, and reliable way Suzani Shop brings landing-page convenience, workshop spirit, and online market speed together. You can start a fitting order through Telegram, phone, or the catalog. Handmade collections Custom orders and custom sizes Fast contact through Telegram, phone, and map 12 years Hands-on experience 5000+ Handmade works Buyurtma berish Telegramga yozish Katal"
+    }
+  ],
+  "category_cards": [
+    {
+      "name": "Yostiq",
+      "filter": "yostiq",
+      "count": "2 mahsulot"
+    },
+    {
+      "name": "Suzani",
+      "filter": "suzani",
+      "count": "3 mahsulot"
+    },
+    {
+      "name": "Suzani Sumka",
+      "filter": "sumka",
+      "count": "1 mahsulot"
+    },
+    {
+      "name": "Naqsh Panel",
+      "filter": "naqsh",
+      "count": "1 mahsulot"
+    }
+  ],
+  "product_card_count": 7,
+  "portfolio_card_count": 6,
+  "broken_images": [],
+  "reviewed_on": "2026-11-29",
+  "project": "../suzani_shop",
+  "local_url": "http://127.0.0.1:8015/",
+  "http_status": 200,
+  "page_errors": []
+}

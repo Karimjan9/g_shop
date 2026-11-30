@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    "live dashboard refresh returns 200",
+    "mobile menu inert state and Escape focus",
+    "navigation search opens matching hidden group",
+    "dark/light native colors and persistence",
+    "mobile cards/actions within viewport",
+    "nowrap prices",
+    "guide initially closed",
+    "translation reveal through section navigation",
+    "unsaved-change cancellation and confirmed exit"
+  ],
+  "consoleErrors": [],
+  "databaseWrites": false
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-29",
+  "new_real_photos": 4,
+  "files": [
+    {
+      "file": "qolda-gul-kashtalash-jarayoni.jpg",
+      "role": "custom embroidery service",
+      "selector": "#maxsus-kashta .service-card:first-child",
+      "caption": "Needle and thread hand embroidery",
+      "source_url": "https://www.pexels.com/photo/close-up-of-hand-embroidering-floral-design-on-fabric-39872255/",
+      "author": "Alexander Mass",
+      "license": "Pexels License",
+      "sha256": "f5acc1693335f7656b977bf505d14b148dbb5cd525be6babe49e775ff36ea4f8",
+      "bytes_unchanged": true,
+      "added_as_sale_product": false
+    },
+    {
+      "file": "chambarakda-kashta-tikish-qollar.jpg",
+      "role": "craft gallery",
+      "selector": "#kashta-jarayoni .craft-photo:first-child",
+      "caption": "Chambarakda qo?l kashtasi",
+      "source_url": "https://www.pexels.com/photo/close-up-of-hands-embroidering-fabric-in-hoop-39872251/",
+      "author": "Alexander Mass",
+      "license": "Pexels License",
+      "sha256": "8b638274627c8bb5874390c023bbb0dda13dd43feb6b1d9e74d776ef931e4446",
+      "bytes_unchanged": true,
+      "added_as_sale_product": false
+    },
+    {
+      "file": "gulli-xoch-kashta-tagliklar-va-qaychi.jpg",
+      "role": "stitch detail gallery",
+      "selector": "#kashta-jarayoni .craft-photo:last-child",
+      "caption": "Gulli xoch kashta tagliklar",
+      "source_url": "https://www.pexels.com/photo/skeins-of-thread-and-scissors-for-embroidery-7448413/",
+      "author": "Olga Kalinina",
+      "license": "Pexels License",
+      "sha256": "c8762256812d90394cd50076f413874634cca9ce3d68f3337454765b037bcd1c",
+      "bytes_unchanged": true,
+      "added_as_sale_product": false
+    },
+    {
+      "file": "rangli-kashta-iplar-qutisi.jpg",
+      "role": "colour consultation",
+      "selector": "#maxsus-kashta .service-card:last-child",
+      "caption": "Embroidery threads organised by colour",
+      "source_url": "https://www.pexels.com/photo/close-up-of-colorful-threads-7523524/",
+      "author": "Melike B",
+      "license": "Pexels License",
+      "sha256": "8dbea6d227fc68a4043952fa4fb63409003fd6b6b07e2d48121ce30e812e6688",
+      "bytes_unchanged": true,
+      "added_as_sale_product": false
+    }
+  ],
+  "existing_photo_audit": {
+    "unique_originals_reviewed": 19,
+    "prior_external_photos_reviewed": 3,
+    "canonical_category_and_product_subjects_match": true,
+    "repeated_hoop_photo_reduced_to_one_craft_detail_role": true,
+    "local_gallery_detail": "suzana-gul-qush-va-anor-naqshli-yaqin.jpg",
+    "ikat_not_labelled_as_hand_embroidery": true
+  },
+  "retail_price_reference": "docs/catalog/market-price-references.json",
+  "retail_offers_reviewed": 12,
+  "categories_covered": 5,
+  "catalog_prices_changed": false,
+  "catalog_price_status": "illustrative; the atelier has not confirmed dimensions, fabrics or quotations"
+}

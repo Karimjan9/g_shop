@@ -1,0 +1,268 @@
+{
+  "url": "http://127.0.0.1:8016/design/gulzoda/logos/",
+  "http": 200,
+  "images": [
+    {
+      "src": "variant-01-meros.png",
+      "loaded": true,
+      "width": 1254,
+      "height": 1254,
+      "objectFit": "contain"
+    },
+    {
+      "src": "variant-02-nafis.png",
+      "loaded": true,
+      "width": 2172,
+      "height": 724,
+      "objectFit": "contain"
+    },
+    {
+      "src": "variant-03-kashta.png",
+      "loaded": true,
+      "width": 1254,
+      "height": 1254,
+      "objectFit": "contain"
+    }
+  ],
+  "layouts": [
+    {
+      "viewport": 320,
+      "scrollWidth": 320,
+      "height": 2437,
+      "cards": [
+        {
+          "x": 18,
+          "y": 376,
+          "width": 284
+        },
+        {
+          "x": 18,
+          "y": 992,
+          "width": 284
+        },
+        {
+          "x": 18,
+          "y": 1608,
+          "width": 284
+        }
+      ],
+      "imagesWithinPanels": true
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "height": 2514,
+      "cards": [
+        {
+          "x": 18,
+          "y": 353,
+          "width": 354
+        },
+        {
+          "x": 18,
+          "y": 1009,
+          "width": 354
+        },
+        {
+          "x": 18,
+          "y": 1665,
+          "width": 354
+        }
+      ],
+      "imagesWithinPanels": true
+    },
+    {
+      "viewport": 700,
+      "scrollWidth": 700,
+      "height": 2667,
+      "cards": [
+        {
+          "x": 130,
+          "y": 289,
+          "width": 440
+        },
+        {
+          "x": 130,
+          "y": 1022,
+          "width": 440
+        },
+        {
+          "x": 130,
+          "y": 1754,
+          "width": 440
+        }
+      ],
+      "imagesWithinPanels": true
+    },
+    {
+      "viewport": 768,
+      "scrollWidth": 768,
+      "height": 1125,
+      "cards": [
+        {
+          "x": 22,
+          "y": 363,
+          "width": 231
+        },
+        {
+          "x": 268,
+          "y": 363,
+          "width": 231
+        },
+        {
+          "x": 515,
+          "y": 363,
+          "width": 231
+        }
+      ],
+      "imagesWithinPanels": true
+    },
+    {
+      "viewport": 1024,
+      "scrollWidth": 1024,
+      "height": 1207,
+      "cards": [
+        {
+          "x": 22,
+          "y": 369,
+          "width": 317
+        },
+        {
+          "x": 354,
+          "y": 369,
+          "width": 317
+        },
+        {
+          "x": 685,
+          "y": 369,
+          "width": 317
+        }
+      ],
+      "imagesWithinPanels": true
+    },
+    {
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "height": 1289,
+      "cards": [
+        {
+          "x": 80,
+          "y": 382,
+          "width": 411
+        },
+        {
+          "x": 515,
+          "y": 382,
+          "width": 411
+        },
+        {
+          "x": 949,
+          "y": 382,
+          "width": 411
+        }
+      ],
+      "imagesWithinPanels": true
+    },
+    {
+      "viewport": 1600,
+      "scrollWidth": 1600,
+      "height": 1306,
+      "cards": [
+        {
+          "x": 110,
+          "y": 382,
+          "width": 444
+        },
+        {
+          "x": 578,
+          "y": 382,
+          "width": 444
+        },
+        {
+          "x": 1046,
+          "y": 382,
+          "width": 444
+        }
+      ],
+      "imagesWithinPanels": true
+    }
+  ],
+  "swatches": [
+    {
+      "panel": "01",
+      "tone": "white",
+      "passed": true
+    },
+    {
+      "panel": "01",
+      "tone": "dark",
+      "passed": true
+    },
+    {
+      "panel": "01",
+      "tone": "cream",
+      "passed": true
+    },
+    {
+      "panel": "02",
+      "tone": "white",
+      "passed": true
+    },
+    {
+      "panel": "02",
+      "tone": "dark",
+      "passed": true
+    },
+    {
+      "panel": "02",
+      "tone": "cream",
+      "passed": true
+    },
+    {
+      "panel": "03",
+      "tone": "white",
+      "passed": true
+    },
+    {
+      "panel": "03",
+      "tone": "dark",
+      "passed": true
+    },
+    {
+      "panel": "03",
+      "tone": "cream",
+      "passed": true
+    }
+  ],
+  "downloads": [
+    {
+      "file": "variant-01-meros.png",
+      "http": 200,
+      "type": "image/png"
+    },
+    {
+      "file": "variant-02-nafis.png",
+      "http": 200,
+      "type": "image/png"
+    },
+    {
+      "file": "variant-03-kashta.png",
+      "http": 200,
+      "type": "image/png"
+    }
+  ],
+  "pageErrors": [],
+  "screenshots": [
+    "comparison.png",
+    "mobile.png",
+    "dark-backgrounds.png"
+  ],
+  "visual_review": {
+    "cream_background": "All three logos are complete, centered and clean at presentation size. No clipping after preview CSS sizing fix.",
+    "mobile": "All three stacked cards remain readable at 390 px. The horizontal Nafis mark has a smaller descriptor than the other variants.",
+    "variant_01": "The original PNG has a soft translucent light/gold band behind the descriptor. It blends into cream but is visible on the dark swatch.",
+    "variant_02": "Descriptor reads KASHTACHILIK ATELYESI at native size; it becomes small in the mobile preview.",
+    "dark_background": "Burgundy lettering has limited contrast on the dark swatch for all variants. These supplied versions are best suited to the approved light cream site.",
+    "raster_edits": "None. Only preview HTML/CSS changed."
+  }
+}

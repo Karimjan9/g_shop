@@ -1,152 +1,93 @@
 @extends('admin.layouts.app')
 
 @php
-    $searchValue = request('search');
     $pageMap = $resource['page_map'] ?? [];
     $editorTip = $resource['editor_tip'] ?? null;
+    $allowCreate = $canCreate ?? $resource['create'];
+    $listUrl = route('admin.resources.index', ['resource' => $resource['key']], false);
+    $hasFilters = filled(request('search')) || collect($resource['filters'])->contains(fn ($filter) => request()->filled($filter['name']));
 @endphp
 
 @section('content')
-    <section class="space-y-6">
-        @if ($editorTip || filled($pageMap))
-            <article class="admin-surface p-6">
-                <div class="admin-guide-head">
-                    <div>
-                        <p class="admin-label">Qayerda Ko'rinadi</p>
-                        <h2 class="font-serif text-3xl text-amber-50">Bu bo'lim nimani boshqaradi?</h2>
-                    </div>
-                    @if ($editorTip)
-                        <p class="admin-guide-copy">{{ $editorTip }}</p>
-                    @endif
-                </div>
+    <section class="admin-list" aria-label="{{ $resource['label'] }} ro‘yxati">
+        <div class="admin-list-heading">
+            <div><h2>{{ $resource['label'] }}</h2><p>{{ $records->total() }} ta yozuv{{ $hasFilters ? ' · Qidiruv natijasi' : '' }}</p></div>
+            @if ($allowCreate)
+                <a href="{{ route('admin.resources.create', ['resource' => $resource['key']], false) }}" class="admin-button">+ Yangi {{ mb_strtolower($resource['singular']) }}</a>
+            @endif
+        </div>
 
-                @if (filled($pageMap))
-                    <div class="admin-page-map-grid">
-                        @foreach ($pageMap as $mapItem)
-                            <a
-                                href="{{ $mapItem['path'] ?? '#' }}"
-                                class="admin-page-map-card {{ ($mapItem['state'] ?? 'draft') === 'live' ? 'is-live' : 'is-draft' }}"
-                            >
-                                <span class="admin-page-map-pill">
-                                    {{ ($mapItem['state'] ?? 'draft') === 'live' ? 'Live bo‘lim' : 'Draft bo‘lim' }}
-                                </span>
-                                <strong>{{ $mapItem['title'] }}</strong>
-                                <p>{{ $mapItem['description'] }}</p>
-                                @if (!empty($mapItem['path']))
-                                    <span class="admin-page-map-link">Asosiy sahifada ko'rish</span>
-                                @endif
-                            </a>
-                        @endforeach
-                    </div>
-                @endif
-            </article>
+        <form method="GET" class="admin-list-filters admin-surface" role="search" aria-label="Ro‘yxatdan qidirish va filtrlash">
+            <label class="admin-list-search"><span class="admin-label">Qidiruv</span><input type="search" name="search" value="{{ request('search') }}" maxlength="255" class="admin-input" placeholder="{{ $resource['singular'] }} bo‘yicha qidiring"></label>
+            @foreach ($resource['filters'] as $filter)
+                @php
+                    $options = \App\Admin\Support\AdminResourceRegistry::options($filter);
+                @endphp
+                <label><span class="admin-label">{{ $filter['label'] }}</span>
+                    @if (($filter['type'] ?? 'text') === 'select')
+                        <select name="{{ $filter['name'] }}" class="admin-select"><option value="">Barchasi</option>@foreach ($options as $optionValue => $optionLabel)<option value="{{ $optionValue }}" @selected((string) request($filter['name']) === (string) $optionValue)>{{ $optionLabel }}</option>@endforeach</select>
+                    @else
+                        <input type="text" name="{{ $filter['name'] }}" value="{{ request($filter['name']) }}" class="admin-input">
+                    @endif
+                </label>
+            @endforeach
+            <div class="admin-list-filter-actions"><button type="submit" class="admin-button">Qidirish</button><a href="{{ $listUrl }}" class="btn btn-ghost">Tozalash</a></div>
+        </form>
+
+        @if ($editorTip || filled($pageMap))
+            <details class="admin-list-guide admin-surface"><summary>Bu bo‘lim haqida va saytdagi joylashuvi</summary>
+                <div class="admin-list-guide-content">
+                    @if ($editorTip)<p>{{ $editorTip }}</p>@endif
+                    @if (filled($pageMap))<div class="admin-list-guide-links">@foreach ($pageMap as $mapItem)<a href="{{ $mapItem['path'] ?? '#' }}" target="_blank" rel="noopener"><strong>{{ $mapItem['title'] }} ↗</strong><span>{{ $mapItem['description'] }}</span></a>@endforeach</div>@endif
+                </div>
+            </details>
         @endif
 
-        <article class="admin-surface p-6">
-            <div class="flex flex-col gap-4 xl:flex-row xl:items-end xl:justify-between">
-                <form method="GET" class="grid flex-1 gap-3 md:grid-cols-2 xl:grid-cols-5">
-                    <label class="xl:col-span-2">
-                        <span class="admin-label">Qidiruv</span>
-                        <input type="text" name="search" value="{{ $searchValue }}" class="admin-input" placeholder="{{ $resource['singular'] }} bo‘yicha qidiring">
-                    </label>
-
-                    @foreach ($resource['filters'] as $filter)
-                        @php
-                            $options = \App\Admin\Support\AdminResourceRegistry::options($filter);
-                        @endphp
-                        <label>
-                            <span class="admin-label">{{ $filter['label'] }}</span>
-                            @if (($filter['type'] ?? 'text') === 'select')
-                                <select name="{{ $filter['name'] }}" class="admin-select">
-                                    <option value="">Barchasi</option>
-                                    @foreach ($options as $optionValue => $optionLabel)
-                                        <option value="{{ $optionValue }}" @selected((string) request($filter['name']) === (string) $optionValue)>{{ $optionLabel }}</option>
-                                    @endforeach
-                                </select>
-                            @else
-                                <input type="text" name="{{ $filter['name'] }}" value="{{ request($filter['name']) }}" class="admin-input">
-                            @endif
-                        </label>
-                    @endforeach
-
-                    <div class="flex items-end gap-3">
-                        <button type="submit" class="admin-button">Filtrlash</button>
-                        <a href="{{ route('admin.resources.index', ['resource' => $resource['key']], false) }}" class="btn btn-ghost rounded-full text-stone-300">Tozalash</a>
-                    </div>
-                </form>
-
-                @if ($resource['create'])
-                    <a href="{{ route('admin.resources.create', ['resource' => $resource['key']], false) }}" class="admin-button whitespace-nowrap">Yangi {{ mb_strtolower($resource['singular']) }}</a>
-                @endif
-            </div>
-        </article>
-
-        <article class="admin-surface overflow-hidden p-0">
-            <div class="overflow-x-auto">
-                <table class="admin-table">
-                    <thead>
-                        <tr>
-                            @foreach ($resource['columns'] as $column)
-                                <th>{{ $column['label'] }}</th>
-                            @endforeach
-                            <th class="text-right">Harakatlar</th>
-                        </tr>
-                    </thead>
+        <article class="admin-surface">
+            <div class="admin-list-table-wrap">
+                <table class="admin-table admin-list-table">
+                    <caption class="sr-only">{{ $resource['label'] }}: {{ $records->total() }} ta yozuv</caption>
+                    <thead><tr>@foreach ($resource['columns'] as $column)<th scope="col">{{ $column['label'] }}</th>@endforeach<th scope="col" class="text-right">Amallar</th></tr></thead>
                     <tbody>
                         @forelse ($records as $record)
+                            @php
+                                $editUrl = route('admin.resources.edit', ['resource' => $resource['key'], 'record' => $record->getKey()], false);
+                                $imagePath = match ($resource['key']) { 'products' => $record->main_image, 'categories' => $record->image, 'portfolio-items' => $record->cover_image, default => null };
+                                $thumbnail = \App\Support\UploadedMedia::url($imagePath);
+                            @endphp
                             <tr>
                                 @foreach ($resource['columns'] as $column)
                                     @php
                                         $raw = data_get($record, $column['key']);
                                         $type = $column['type'] ?? 'text';
                                         $options = \App\Admin\Support\AdminResourceRegistry::options($column);
+                                        $primary = $loop->first;
                                     @endphp
-                                    <td>
-                                        @if ($type === 'money')
-                                            {{ number_format((float) $raw, 0, '.', ' ') }} so‘m
-                                        @elseif ($type === 'boolean')
-                                            <span class="admin-badge {{ $raw ? 'is-success' : 'is-muted' }}">{{ $raw ? 'Ha' : 'Yo‘q' }}</span>
-                                        @elseif ($type === 'badge')
-                                            <span class="admin-badge">{{ $options[$raw] ?? $raw }}</span>
-                                        @elseif ($type === 'datetime')
-                                            {{ $raw ? \Illuminate\Support\Carbon::parse($raw)->format('d.m.Y H:i') : '—' }}
-                                        @elseif ($type === 'date')
-                                            {{ $raw ? \Illuminate\Support\Carbon::parse($raw)->format('d.m.Y') : '—' }}
-                                        @else
-                                            {{ filled($raw) ? $raw : '—' }}
-                                        @endif
+                                    <td data-label="{{ $column['label'] }}" @class(['admin-primary-cell' => $primary])>
+                                        @if ($primary)<div class="admin-record-primary">@if ($thumbnail)<img class="admin-record-thumb" src="{{ $thumbnail }}" width="46" height="56" alt="" loading="lazy">@endif<a href="{{ $editUrl }}">@endif
+                                        @if ($type === 'money')<span class="admin-money">{{ number_format((float) $raw, 0, '.', ' ') }} so‘m</span>
+                                        @elseif ($type === 'boolean')<span class="admin-badge {{ $raw ? 'is-success' : 'is-muted' }}">{{ $raw ? 'Ha' : 'Yo‘q' }}</span>
+                                        @elseif ($type === 'badge')<span class="admin-badge" data-status="{{ $raw }}">{{ $options[$raw] ?? $raw }}</span>
+                                        @elseif ($type === 'datetime'){{ $raw ? \Illuminate\Support\Carbon::parse($raw)->format('d.m.Y H:i') : '—' }}
+                                        @elseif ($type === 'date'){{ $raw ? \Illuminate\Support\Carbon::parse($raw)->format('d.m.Y') : '—' }}
+                                        @else{{ filled($raw) ? $raw : '—' }}@endif
+                                        @if ($primary)</a></div>@endif
                                     </td>
                                 @endforeach
-                                <td>
-                                    <div class="flex justify-end gap-2">
-                                        <a href="{{ route('admin.resources.edit', ['resource' => $resource['key'], 'record' => $record->getKey()], false) }}" class="btn btn-ghost btn-sm rounded-full text-amber-100">Tahrirlash</a>
-                                        @if ($resource['delete'])
-                                            <form method="POST" action="{{ route('admin.resources.destroy', ['resource' => $resource['key'], 'record' => $record->getKey()], false) }}" onsubmit="return confirm('Rostdan ham o‘chirasizmi?');">
-                                                @csrf
-                                                @method('DELETE')
-                                                <button type="submit" class="btn btn-ghost btn-sm rounded-full text-rose-200">O‘chirish</button>
-                                            </form>
-                                        @endif
-                                    </div>
-                                </td>
+                                <td class="admin-actions-cell" data-label="Amallar"><div class="admin-row-actions">
+                                    <a href="{{ $editUrl }}" class="admin-row-edit" aria-label="{{ $resource['singular'] }} #{{ $record->getKey() }} — tahrirlash">Tahrirlash ↗</a>
+                                    @if ($resource['delete'])
+                                        <form method="POST" action="{{ route('admin.resources.destroy', ['resource' => $resource['key'], 'record' => $record->getKey()], false) }}" onsubmit="return confirm('Bu yozuvni o‘chirasizmi? Bu amalni qaytarib bo‘lmaydi.');">@csrf @method('DELETE')<button type="submit" class="admin-row-delete">O‘chirish</button></form>
+                                    @endif
+                                </div></td>
                             </tr>
                         @empty
-                            <tr>
-                                <td colspan="{{ count($resource['columns']) + 1 }}">
-                                    <div class="px-6 py-14 text-center">
-                                        <p class="font-serif text-3xl text-amber-50">Hozircha yozuv topilmadi</p>
-                                        <p class="mt-3 text-sm text-stone-300">Filtrlarni tozalab ko‘ring yoki yangi yozuv yarating.</p>
-                                    </div>
-                                </td>
-                            </tr>
+                            <tr><td class="admin-empty-cell" colspan="{{ count($resource['columns']) + 1 }}"><div class="admin-list-empty"><strong>{{ $hasFilters ? 'Mos yozuv topilmadi' : 'Hozircha yozuv yo‘q' }}</strong><p>{{ $hasFilters ? 'Qidiruv so‘zini o‘zgartiring yoki filtrlarni tozalang.' : 'Yangi yozuv qo‘shilganda shu yerda ko‘rinadi.' }}</p>@if ($hasFilters)<a href="{{ $listUrl }}" class="admin-button">Filtrlarni tozalash</a>@elseif ($allowCreate)<a href="{{ route('admin.resources.create', ['resource' => $resource['key']], false) }}" class="admin-button">Birinchi yozuvni qo‘shish</a>@endif</div></td></tr>
                         @endforelse
                     </tbody>
                 </table>
             </div>
-
-            <div class="border-t border-white/10 px-6 py-4">
-                {{ $records->links() }}
-            </div>
+            {{ $records->onEachSide(1)->links('admin.components.pagination') }}
         </article>
     </section>
 @endsection

@@ -1,0 +1,157 @@
+{
+  "passed": true,
+  "widths": [
+    {
+      "width": 320,
+      "documentWidth": 320,
+      "icon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "logos": [
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 72,
+          "height": 72,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 76,
+          "height": 76,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 100,
+          "height": 100,
+          "objectFit": "contain"
+        }
+      ],
+      "oldCroppedBrand": 0,
+      "hero": "/design/gulzoda/assets/approved-atelier-reference.png"
+    },
+    {
+      "width": 390,
+      "documentWidth": 390,
+      "icon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "logos": [
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 72,
+          "height": 72,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 76,
+          "height": 76,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 100,
+          "height": 100,
+          "objectFit": "contain"
+        }
+      ],
+      "oldCroppedBrand": 0,
+      "hero": "/design/gulzoda/assets/approved-atelier-reference.png"
+    },
+    {
+      "width": 768,
+      "documentWidth": 768,
+      "icon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "logos": [
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 72,
+          "height": 72,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 76,
+          "height": 76,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 100,
+          "height": 100,
+          "objectFit": "contain"
+        }
+      ],
+      "oldCroppedBrand": 0,
+      "hero": "/design/gulzoda/assets/approved-atelier-reference.png"
+    },
+    {
+      "width": 1024,
+      "documentWidth": 1024,
+      "icon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "logos": [
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 96,
+          "height": 96,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 88,
+          "height": 88,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 112,
+          "height": 112,
+          "objectFit": "contain"
+        }
+      ],
+      "oldCroppedBrand": 0,
+      "hero": "/design/gulzoda/assets/approved-atelier-reference.png"
+    },
+    {
+      "width": 1440,
+      "documentWidth": 1440,
+      "icon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "logos": [
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 96,
+          "height": 96,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 88,
+          "height": 88,
+          "objectFit": "contain"
+        },
+        {
+          "src": "/brand/gulzoda-logo.png",
+          "loaded": true,
+          "width": 112,
+          "height": 112,
+          "objectFit": "contain"
+        }
+      ],
+      "oldCroppedBrand": 0,
+      "hero": "/design/gulzoda/assets/approved-atelier-reference.png"
+    }
+  ],
+  "errors": [],
+  "databaseWrites": false
+}

@@ -1,0 +1,47 @@
+<?php
+
+return [
+    'phone_invalid' => 'Enter a phone number in the format +998 90 123 45 67.',
+    'product_missing' => 'This product is no longer available in the catalogue. Refresh your cart.',
+    'quantity_unavailable' => 'The requested quantity is unavailable. You can send a custom inquiry for this product.',
+    'request_changed' => 'This request number was already used with different details. Start a new request.',
+    'order_received' => 'Your order request has been saved. Price, availability and delivery details will be confirmed separately.',
+    'custom_received' => 'Your inquiry has been saved. The order will be confirmed after the embroidery details, price and timing are agreed.',
+    'feedback_received' => 'Your review has been saved. It will appear on the site after moderation.',
+    'image_storage_failed' => 'The sample image could not be saved.',
+    'attributes' => [
+        'customer_name' => 'Name', 'phone' => 'Phone number', 'telegram' => 'Telegram', 'instagram' => 'Instagram',
+        'address' => 'Address', 'notes' => 'Order description', 'items' => 'Cart', 'items.*.id' => 'Product',
+        'items.*.quantity' => 'Product quantity', 'client_request_id' => 'Request number', 'type' => 'Inquiry type',
+        'category' => 'Category', 'product_name' => 'Product name', 'material' => 'Material', 'size' => 'Size',
+        'color' => 'Colour', 'budget' => 'Budget', 'sample_image' => 'Sample image', 'city' => 'City',
+        'content' => 'Review text', 'rating' => 'Rating',
+    ],
+    'validation' => [
+        'required' => 'Please complete the :attribute field.',
+        'required_if' => 'Please complete the :attribute field.',
+        'string' => ':attribute must contain text.',
+        'integer' => ':attribute must be a whole number.',
+        'array' => ':attribute must be a list.',
+        'uuid' => 'The request number is invalid. Start a new request.',
+        'distinct' => 'Each product may appear only once in the cart.',
+        'in' => 'Choose a valid value for :attribute.',
+        'regex' => 'Enter a phone number in the format +998 90 123 45 67.',
+        'file' => 'Upload a file for :attribute.',
+        'image' => 'Upload a genuine sample image.',
+        'mimes' => 'The image must be a JPG, PNG or WebP file.',
+        'uploaded' => 'The image could not be uploaded. Check the file and try again.',
+        'dimensions' => 'The image width and height must not exceed 10000 pixels.',
+        'min' => [
+            'string' => ':attribute must contain at least :min characters.',
+            'numeric' => ':attribute must be at least :min.',
+            'array' => ':attribute must contain at least :min entries.',
+        ],
+        'max' => [
+            'string' => ':attribute must not exceed :max characters.',
+            'numeric' => ':attribute must not exceed :max.',
+            'array' => ':attribute must not contain more than :max entries.',
+            'file' => 'The sample image must not exceed 5 MB.',
+        ],
+    ],
+];

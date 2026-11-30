@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "14 DB products",
+    "Empty cart prevents request",
+    "Order saves with canonical receipt",
+    "Cart clears after confirmed save",
+    "Download contains reference",
+    "Custom form saves image and returns reference",
+    "Review awaits moderation",
+    "All submissions are in dedicated database",
+    "Attachment is private",
+    "Admin login works",
+    "Admin displays purchased product",
+    "Admin status persists",
+    "Admin can download sample",
+    "Admin moderation saves",
+    "Approved review appears publicly",
+    "No browser runtime errors"
+  ],
+  "errors": [],
+  "qa_records_removed": true
+}

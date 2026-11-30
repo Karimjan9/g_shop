@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-29",
+  "project": "gulzoda_shop",
+  "preview": "http://127.0.0.1:8016/",
+  "admin": "http://127.0.0.1:8016/admin",
+  "design": "Nafis atelye: approved cream, burgundy and gold composition with diagonal decorative banner",
+  "business": "Gulzoda embroidery products and atelier services; one owner",
+  "categories": [
+    "kiyimlar",
+    "suzanalar",
+    "yostiqlar",
+    "sumkalar",
+    "aksessuarlar"
+  ],
+  "collection": {
+    "products": 14,
+    "portfolio": 6,
+    "prices": "illustrative",
+    "availability": "made_to_order",
+    "ready_stock": 0
+  },
+  "page_groups": [
+    "Hero and five category photo tiles",
+    "Atelier, gallery and embroidery process",
+    "Portfolio and featured products",
+    "Searchable catalogue, category/price/material/availability filters, sorting and saved products",
+    "Persistent cart, product details, order steps and real submission forms",
+    "Moderated reviews, custom embroidery and FAQ",
+    "Contacts, working map embed, delivery and expanded footer"
+  ],
+  "data": {
+    "service": "App\\Support\\GulzodaStorefront",
+    "controller": "App\\Http\\Controllers\\HomeController",
+    "view": "resources/views/index.blade.php",
+    "runtime": "public/storefront/gulzoda.js",
+    "styles": "public/storefront/gulzoda.css",
+    "translations": "public/storefront/i18n.js",
+    "seed": "Database\\Seeders\\GulzodaCatalogSeeder",
+    "storefront_inventory": "Active database products with a canonical category and an existing local image; no static inventory fallback",
+    "locale_support": [
+      "uz",
+      "ru",
+      "en"
+    ]
+  },
+  "commerce": {
+    "orders": "POST /orders: database prices, availability and immutable item snapshots, atomic customer/order/items writes",
+    "custom": "POST /custom-orders: custom embroidery or consultation, optional private image up to 5 MB",
+    "feedback": "POST /feedback: pending moderation; public only after approval and publication date",
+    "retries": "UUID idempotency for orders and custom requests; stable unchanged retry, changed payload gets a new UUID",
+    "browser_failure": "Cart and form survive network errors; edits are guarded during submission",
+    "receipt": "Download and copy use saved server item prices and totals"
+  },
+  "management": {
+    "resources": 22,
+    "features": [
+      "Products and photos",
+      "Canonical categories",
+      "Portfolio",
+      "Order items/status/shipping",
+      "Custom requests and private sample downloads",
+      "Customers",
+      "Review moderation",
+      "User roles and last-admin protection",
+      "Banner and content editors",
+      "Gallery cards and image uploads",
+      "Contact/map settings",
+      "Delivery cards",
+      "General settings"
+    ],
+    "content": [
+      "gulzoda-hero",
+      "gulzoda-about",
+      "gulzoda-gallery",
+      "gulzoda-craft-process",
+      "gulzoda-order-steps",
+      "gulzoda-custom",
+      "gulzoda-faq",
+      "gulzoda-delivery",
+      "gulzoda-footer",
+      "gulzoda-contact",
+      "gulzoda-craft-gallery"
+    ]
+  },
+  "local_setup": {
+    "database": "gulzoda_shop, local MySQL",
+    "migrations": "applied",
+    "original_suzani_database": "unchanged",
+    "sessions": "gulzoda_shop_session",
+    "build": "Vite admin entry; storefront assets served directly from public/storefront",
+    "sample_contacts_and_reviews": true,
+    "remote_deployment": false,
+    "payment_provider": false,
+    "outbound_email_or_telegram": false,
+    "logo": "Current approved emblem retained; three new concepts await user selection"
+  },
+  "screenshots": [
+    "desktop-home.png",
+    "mobile-home.png",
+    "desktop-full.png"
+  ],
+  "photography_audit": "docs/assets/photography-placements.json",
+  "retail_price_references": "docs/catalog/market-price-references.json"
+}

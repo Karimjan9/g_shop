@@ -1,0 +1,664 @@
+{
+  "checked_on": "2026-11-30",
+  "read_only": true,
+  "checks": [
+    {
+      "name": "chosen-logo-byte-identical",
+      "pass": true,
+      "detail": "3d24a5d975edf807d0574c7e2725d260c406a527754b18ce716d48b85aceff4e"
+    },
+    {
+      "name": "login-1440-atelier-no-overflow",
+      "pass": true,
+      "detail": 1440
+    },
+    {
+      "name": "login-1440-atelier-logo-loads",
+      "pass": true,
+      "detail": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 248,
+            "y": 199.84375,
+            "width": 104,
+            "height": 104,
+            "right": 352,
+            "bottom": 303.84375
+          }
+        }
+      ]
+    },
+    {
+      "name": "login-1440-atelier-favicon-chosen",
+      "pass": true,
+      "detail": "http://127.0.0.1:8016/brand/gulzoda-logo.png"
+    },
+    {
+      "name": "login-1440-atelier-logo-contained",
+      "pass": true,
+      "detail": {
+        "x": 248,
+        "y": 199.84375,
+        "width": 104,
+        "height": 104,
+        "right": 352,
+        "bottom": 303.84375
+      }
+    },
+    {
+      "name": "login-1440-nocturne-no-overflow",
+      "pass": true,
+      "detail": 1440
+    },
+    {
+      "name": "login-1440-nocturne-logo-loads",
+      "pass": true,
+      "detail": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 248,
+            "y": 199.84375,
+            "width": 104,
+            "height": 104,
+            "right": 352,
+            "bottom": 303.84375
+          }
+        }
+      ]
+    },
+    {
+      "name": "login-1440-nocturne-favicon-chosen",
+      "pass": true,
+      "detail": "http://127.0.0.1:8016/brand/gulzoda-logo.png"
+    },
+    {
+      "name": "login-1440-nocturne-logo-contained",
+      "pass": true,
+      "detail": {
+        "x": 248,
+        "y": 199.84375,
+        "width": 104,
+        "height": 104,
+        "right": 352,
+        "bottom": 303.84375
+      }
+    },
+    {
+      "name": "login-390-atelier-no-overflow",
+      "pass": true,
+      "detail": 390
+    },
+    {
+      "name": "login-390-atelier-logo-loads",
+      "pass": true,
+      "detail": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 44,
+            "y": 91.84375,
+            "width": 80,
+            "height": 80,
+            "right": 124,
+            "bottom": 171.84375
+          }
+        }
+      ]
+    },
+    {
+      "name": "login-390-atelier-favicon-chosen",
+      "pass": true,
+      "detail": "http://127.0.0.1:8016/brand/gulzoda-logo.png"
+    },
+    {
+      "name": "login-390-atelier-logo-contained",
+      "pass": true,
+      "detail": {
+        "x": 44,
+        "y": 91.84375,
+        "width": 80,
+        "height": 80,
+        "right": 124,
+        "bottom": 171.84375
+      }
+    },
+    {
+      "name": "login-390-nocturne-no-overflow",
+      "pass": true,
+      "detail": 390
+    },
+    {
+      "name": "login-390-nocturne-logo-loads",
+      "pass": true,
+      "detail": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 44,
+            "y": 91.84375,
+            "width": 80,
+            "height": 80,
+            "right": 124,
+            "bottom": 171.84375
+          }
+        }
+      ]
+    },
+    {
+      "name": "login-390-nocturne-favicon-chosen",
+      "pass": true,
+      "detail": "http://127.0.0.1:8016/brand/gulzoda-logo.png"
+    },
+    {
+      "name": "login-390-nocturne-logo-contained",
+      "pass": true,
+      "detail": {
+        "x": 44,
+        "y": 91.84375,
+        "width": 80,
+        "height": 80,
+        "right": 124,
+        "bottom": 171.84375
+      }
+    },
+    {
+      "name": "admin-1440-atelier-no-overflow",
+      "pass": true,
+      "detail": 1440
+    },
+    {
+      "name": "admin-1440-atelier-logo-loads",
+      "pass": true,
+      "detail": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 24,
+            "y": 27,
+            "width": 84,
+            "height": 84,
+            "right": 108,
+            "bottom": 111
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin-1440-atelier-favicon-chosen",
+      "pass": true,
+      "detail": "http://127.0.0.1:8016/brand/gulzoda-logo.png"
+    },
+    {
+      "name": "admin-1440-atelier-logo-contained",
+      "pass": true,
+      "detail": {
+        "x": 24,
+        "y": 27,
+        "width": 84,
+        "height": 84,
+        "right": 108,
+        "bottom": 111
+      }
+    },
+    {
+      "name": "admin-1440-atelier-search-below-logo",
+      "pass": true,
+      "detail": {
+        "x": 16,
+        "y": 131,
+        "height": 38.59375
+      }
+    },
+    {
+      "name": "admin-1440-nocturne-no-overflow",
+      "pass": true,
+      "detail": 1440
+    },
+    {
+      "name": "admin-1440-nocturne-logo-loads",
+      "pass": true,
+      "detail": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 24,
+            "y": 27,
+            "width": 84,
+            "height": 84,
+            "right": 108,
+            "bottom": 111
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin-1440-nocturne-favicon-chosen",
+      "pass": true,
+      "detail": "http://127.0.0.1:8016/brand/gulzoda-logo.png"
+    },
+    {
+      "name": "admin-1440-nocturne-logo-contained",
+      "pass": true,
+      "detail": {
+        "x": 24,
+        "y": 27,
+        "width": 84,
+        "height": 84,
+        "right": 108,
+        "bottom": 111
+      }
+    },
+    {
+      "name": "admin-1440-nocturne-search-below-logo",
+      "pass": true,
+      "detail": {
+        "x": 16,
+        "y": 131,
+        "height": 38.59375
+      }
+    },
+    {
+      "name": "admin-390-atelier-menu-no-overflow",
+      "pass": true,
+      "detail": 390
+    },
+    {
+      "name": "admin-390-atelier-menu-logo-loads",
+      "pass": true,
+      "detail": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 24,
+            "y": 27,
+            "width": 84,
+            "height": 84,
+            "right": 108,
+            "bottom": 111
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin-390-atelier-menu-favicon-chosen",
+      "pass": true,
+      "detail": "http://127.0.0.1:8016/brand/gulzoda-logo.png"
+    },
+    {
+      "name": "admin-390-atelier-menu-logo-contained",
+      "pass": true,
+      "detail": {
+        "x": 24,
+        "y": 27,
+        "width": 84,
+        "height": 84,
+        "right": 108,
+        "bottom": 111
+      }
+    },
+    {
+      "name": "admin-390-atelier-menu-search-below-logo",
+      "pass": true,
+      "detail": {
+        "x": 16,
+        "y": 131,
+        "height": 38.59375
+      }
+    },
+    {
+      "name": "admin-390-nocturne-menu-no-overflow",
+      "pass": true,
+      "detail": 390
+    },
+    {
+      "name": "admin-390-nocturne-menu-logo-loads",
+      "pass": true,
+      "detail": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 24,
+            "y": 27,
+            "width": 84,
+            "height": 84,
+            "right": 108,
+            "bottom": 111
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin-390-nocturne-menu-favicon-chosen",
+      "pass": true,
+      "detail": "http://127.0.0.1:8016/brand/gulzoda-logo.png"
+    },
+    {
+      "name": "admin-390-nocturne-menu-logo-contained",
+      "pass": true,
+      "detail": {
+        "x": 24,
+        "y": 27,
+        "width": 84,
+        "height": 84,
+        "right": 108,
+        "bottom": 111
+      }
+    },
+    {
+      "name": "admin-390-nocturne-menu-search-below-logo",
+      "pass": true,
+      "detail": {
+        "x": 16,
+        "y": 131,
+        "height": 38.59375
+      }
+    },
+    {
+      "name": "favicon-http200",
+      "pass": true,
+      "detail": 200
+    }
+  ],
+  "reports": [
+    {
+      "name": "login-1440-atelier",
+      "url": "/login",
+      "theme": "atelier",
+      "width": 1440,
+      "documentWidth": 1440,
+      "favicon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "appleIcon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "logos": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 248,
+            "y": 199.84375,
+            "width": 104,
+            "height": 104,
+            "right": 352,
+            "bottom": 303.84375
+          }
+        }
+      ],
+      "search": null
+    },
+    {
+      "name": "login-1440-nocturne",
+      "url": "/login",
+      "theme": "nocturne",
+      "width": 1440,
+      "documentWidth": 1440,
+      "favicon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "appleIcon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "logos": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 248,
+            "y": 199.84375,
+            "width": 104,
+            "height": 104,
+            "right": 352,
+            "bottom": 303.84375
+          }
+        }
+      ],
+      "search": null
+    },
+    {
+      "name": "login-390-atelier",
+      "url": "/login",
+      "theme": "atelier",
+      "width": 390,
+      "documentWidth": 390,
+      "favicon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "appleIcon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "logos": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 44,
+            "y": 91.84375,
+            "width": 80,
+            "height": 80,
+            "right": 124,
+            "bottom": 171.84375
+          }
+        }
+      ],
+      "search": null
+    },
+    {
+      "name": "login-390-nocturne",
+      "url": "/login",
+      "theme": "nocturne",
+      "width": 390,
+      "documentWidth": 390,
+      "favicon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "appleIcon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "logos": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 44,
+            "y": 91.84375,
+            "width": 80,
+            "height": 80,
+            "right": 124,
+            "bottom": 171.84375
+          }
+        }
+      ],
+      "search": null
+    },
+    {
+      "name": "admin-1440-atelier",
+      "url": "/admin",
+      "theme": "atelier",
+      "width": 1440,
+      "documentWidth": 1440,
+      "favicon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "appleIcon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "logos": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 24,
+            "y": 27,
+            "width": 84,
+            "height": 84,
+            "right": 108,
+            "bottom": 111
+          }
+        }
+      ],
+      "search": {
+        "x": 16,
+        "y": 131,
+        "height": 38.59375
+      }
+    },
+    {
+      "name": "admin-1440-nocturne",
+      "url": "/admin",
+      "theme": "nocturne",
+      "width": 1440,
+      "documentWidth": 1440,
+      "favicon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "appleIcon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "logos": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 24,
+            "y": 27,
+            "width": 84,
+            "height": 84,
+            "right": 108,
+            "bottom": 111
+          }
+        }
+      ],
+      "search": {
+        "x": 16,
+        "y": 131,
+        "height": 38.59375
+      }
+    },
+    {
+      "name": "admin-390-atelier-menu",
+      "url": "/admin",
+      "theme": "atelier",
+      "width": 390,
+      "documentWidth": 390,
+      "favicon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "appleIcon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "logos": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 24,
+            "y": 27,
+            "width": 84,
+            "height": 84,
+            "right": 108,
+            "bottom": 111
+          }
+        }
+      ],
+      "search": {
+        "x": 16,
+        "y": 131,
+        "height": 38.59375
+      }
+    },
+    {
+      "name": "admin-390-nocturne-menu",
+      "url": "/admin",
+      "theme": "nocturne",
+      "width": 390,
+      "documentWidth": 390,
+      "favicon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "appleIcon": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+      "logos": [
+        {
+          "src": "http://127.0.0.1:8016/brand/gulzoda-logo.png",
+          "complete": true,
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "alt": "Gulzoda — kashtachilik atelyesi",
+          "objectFit": "contain",
+          "background": "rgb(255, 249, 239)",
+          "bounds": {
+            "x": 24,
+            "y": 27,
+            "width": 84,
+            "height": 84,
+            "right": 108,
+            "bottom": 111
+          }
+        }
+      ],
+      "search": {
+        "x": 16,
+        "y": 131,
+        "height": 38.59375
+      }
+    }
+  ],
+  "errors": [],
+  "failed": []
+}

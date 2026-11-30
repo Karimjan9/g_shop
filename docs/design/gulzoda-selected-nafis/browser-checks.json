@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "url": "http://127.0.0.1:8016/",
+  "groups": 7,
+  "categories": 5,
+  "products": 14,
+  "widths": [
+    {
+      "width": 320,
+      "scroll": 320,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "checks": [
+    "Laravel home 200",
+    "exact approved decorative banner",
+    "approved emblem",
+    "category and text search",
+    "price range",
+    "detail and multiple photographs",
+    "lightbox root asset URLs",
+    "cart quantity and totals",
+    "local order brief and download",
+    "test contact dialog",
+    "mobile menu"
+  ],
+  "additional_checks": [
+    "no debugbar in storefront",
+    "admin catalog bootstrap",
+    "safe name and description rendering",
+    "root image URL in lightbox",
+    "featured fallback for unfeatured catalog"
+  ]
+}

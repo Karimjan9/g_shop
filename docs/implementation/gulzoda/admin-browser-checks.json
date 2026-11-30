@@ -1,0 +1,757 @@
+{
+  "checked_on": "2026-11-30",
+  "read_only": true,
+  "loginReports": [
+    {
+      "width": 1440,
+      "documentWidth": 1440,
+      "height": 1000,
+      "requiredInputs": [
+        "login",
+        "password"
+      ],
+      "emptyFormValid": false,
+      "passwordFocus": {
+        "outline": "rgb(128, 8, 39) solid 2px",
+        "boxShadow": "none",
+        "borderColor": "rgb(128, 8, 39)"
+      }
+    },
+    {
+      "width": 390,
+      "documentWidth": 390,
+      "height": 844,
+      "requiredInputs": [
+        "login",
+        "password"
+      ],
+      "emptyFormValid": false,
+      "passwordFocus": {
+        "outline": "rgb(128, 8, 39) solid 2px",
+        "boxShadow": "none",
+        "borderColor": "rgb(128, 8, 39)"
+      }
+    }
+  ],
+  "reports": [
+    {
+      "name": "dashboard",
+      "url": "/admin",
+      "width": 1440,
+      "documentWidth": 1440,
+      "height": 1654,
+      "theme": "atelier",
+      "visibleFields": 0,
+      "brokenImages": [],
+      "actions": [],
+      "money": [],
+      "translationsVisible": false,
+      "save": null,
+      "paginationText": "",
+      "firstRowTop": null
+    },
+    {
+      "name": "products",
+      "url": "/admin/products",
+      "width": 1440,
+      "documentWidth": 1440,
+      "height": 1729,
+      "theme": "atelier",
+      "visibleFields": 4,
+      "brokenImages": [],
+      "actions": [
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 1244.9375,
+            "right": 1321.828125,
+            "width": 76.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 1244.9375,
+            "right": 1321.828125,
+            "width": 76.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 1244.9375,
+            "right": 1321.828125,
+            "width": 76.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 1244.9375,
+            "right": 1321.828125,
+            "width": 76.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 1244.9375,
+            "right": 1321.828125,
+            "width": 76.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 1244.9375,
+            "right": 1321.828125,
+            "width": 76.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 1244.9375,
+            "right": 1321.828125,
+            "width": 76.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 1244.9375,
+            "right": 1321.828125,
+            "width": 76.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 1244.9375,
+            "right": 1321.828125,
+            "width": 76.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 1244.9375,
+            "right": 1321.828125,
+            "width": 76.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 1244.9375,
+            "right": 1321.828125,
+            "width": 76.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 1244.9375,
+            "right": 1321.828125,
+            "width": 76.890625
+          }
+        }
+      ],
+      "money": [
+        {
+          "text": "2 350 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "220 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "820 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "1 980 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "295 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "990 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "680 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "1 850 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "180 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "320 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "950 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "1 650 000 so‘m",
+          "whiteSpace": "nowrap"
+        }
+      ],
+      "translationsVisible": false,
+      "save": null,
+      "paginationText": "1–12 / 14 ta yozuv\n\n← Oldingi\n1\n2\nKeyingi →",
+      "firstRowTop": 474.828125
+    },
+    {
+      "name": "product-edit",
+      "url": "/admin/products/9/edit",
+      "width": 1440,
+      "documentWidth": 1440,
+      "height": 3527,
+      "theme": "atelier",
+      "visibleFields": 25,
+      "brokenImages": [],
+      "actions": [],
+      "money": [],
+      "translationsVisible": false,
+      "save": {
+        "position": "sticky",
+        "top": 914,
+        "bottom": 988
+      },
+      "paginationText": "",
+      "firstRowTop": null
+    },
+    {
+      "name": "content-edit",
+      "url": "/admin/banners/1/edit",
+      "width": 1440,
+      "documentWidth": 1440,
+      "height": 2982,
+      "theme": "atelier",
+      "visibleFields": 12,
+      "brokenImages": [],
+      "actions": [],
+      "money": [],
+      "translationsVisible": false,
+      "save": {
+        "position": "sticky",
+        "top": 914,
+        "bottom": 988
+      },
+      "paginationText": "",
+      "firstRowTop": null
+    },
+    {
+      "name": "dashboard",
+      "url": "/admin",
+      "width": 390,
+      "documentWidth": 390,
+      "height": 2412,
+      "theme": "atelier",
+      "visibleFields": 0,
+      "brokenImages": [],
+      "actions": [],
+      "money": [],
+      "translationsVisible": false,
+      "save": null,
+      "paginationText": "",
+      "firstRowTop": null
+    },
+    {
+      "name": "products",
+      "url": "/admin/products",
+      "width": 390,
+      "documentWidth": 390,
+      "height": 5321,
+      "theme": "atelier",
+      "visibleFields": 4,
+      "brokenImages": [],
+      "actions": [
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 46,
+            "right": 132.890625,
+            "width": 86.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 46,
+            "right": 132.890625,
+            "width": 86.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 46,
+            "right": 132.890625,
+            "width": 86.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 46,
+            "right": 132.890625,
+            "width": 86.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 46,
+            "right": 132.890625,
+            "width": 86.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 46,
+            "right": 132.890625,
+            "width": 86.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 46,
+            "right": 132.890625,
+            "width": 86.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 46,
+            "right": 132.890625,
+            "width": 86.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 46,
+            "right": 132.890625,
+            "width": 86.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 46,
+            "right": 132.890625,
+            "width": 86.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 46,
+            "right": 132.890625,
+            "width": 86.890625
+          }
+        },
+        {
+          "text": "Tahrirlash ↗",
+          "color": "rgb(128, 8, 39)",
+          "rect": {
+            "x": 46,
+            "right": 132.890625,
+            "width": 86.890625
+          }
+        }
+      ],
+      "money": [
+        {
+          "text": "2 350 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "220 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "820 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "1 980 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "295 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "990 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "680 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "1 850 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "180 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "320 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "950 000 so‘m",
+          "whiteSpace": "nowrap"
+        },
+        {
+          "text": "1 650 000 so‘m",
+          "whiteSpace": "nowrap"
+        }
+      ],
+      "translationsVisible": false,
+      "save": null,
+      "paginationText": "1–12 / 14 ta yozuv\n\n← Oldingi\nKeyingi →",
+      "firstRowTop": 631.375
+    },
+    {
+      "name": "product-edit",
+      "url": "/admin/products/9/edit",
+      "width": 390,
+      "documentWidth": 390,
+      "height": 4407,
+      "theme": "atelier",
+      "visibleFields": 25,
+      "brokenImages": [],
+      "actions": [],
+      "money": [],
+      "translationsVisible": false,
+      "save": {
+        "position": "sticky",
+        "top": 744.5,
+        "bottom": 836
+      },
+      "paginationText": "",
+      "firstRowTop": null
+    },
+    {
+      "name": "content-edit",
+      "url": "/admin/banners/1/edit",
+      "width": 390,
+      "documentWidth": 390,
+      "height": 3009,
+      "theme": "atelier",
+      "visibleFields": 12,
+      "brokenImages": [],
+      "actions": [],
+      "money": [],
+      "translationsVisible": false,
+      "save": {
+        "position": "sticky",
+        "top": 744.5,
+        "bottom": 836
+      },
+      "paginationText": "",
+      "firstRowTop": null
+    }
+  ],
+  "checks": [
+    {
+      "name": "login-1440-autofocus-login",
+      "pass": true
+    },
+    {
+      "name": "login-1440-tab-password",
+      "pass": true
+    },
+    {
+      "name": "login-1440-password-shown",
+      "pass": true
+    },
+    {
+      "name": "login-1440-password-hidden",
+      "pass": true
+    },
+    {
+      "name": "login-1440-theme-toggle",
+      "pass": true
+    },
+    {
+      "name": "login-1440-no-overflow",
+      "pass": true
+    },
+    {
+      "name": "login-390-autofocus-login",
+      "pass": true
+    },
+    {
+      "name": "login-390-tab-password",
+      "pass": true
+    },
+    {
+      "name": "login-390-password-shown",
+      "pass": true
+    },
+    {
+      "name": "login-390-password-hidden",
+      "pass": true
+    },
+    {
+      "name": "login-390-theme-toggle",
+      "pass": true
+    },
+    {
+      "name": "login-390-no-overflow",
+      "pass": true
+    },
+    {
+      "name": "dashboard-1440-no-page-overflow",
+      "pass": true,
+      "detail": "1440px"
+    },
+    {
+      "name": "dashboard-1440-images-load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "products-1440-no-page-overflow",
+      "pass": true,
+      "detail": "1440px"
+    },
+    {
+      "name": "products-1440-images-load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "products-1440-actions-within-width",
+      "pass": true,
+      "detail": {
+        "text": "Tahrirlash ↗",
+        "color": "rgb(128, 8, 39)",
+        "rect": {
+          "x": 1244.9375,
+          "right": 1321.828125,
+          "width": 76.890625
+        }
+      }
+    },
+    {
+      "name": "products-1440-money-nowrap",
+      "pass": true,
+      "detail": {
+        "text": "2 350 000 so‘m",
+        "whiteSpace": "nowrap"
+      }
+    },
+    {
+      "name": "products-1440-no-raw-pagination",
+      "pass": true,
+      "detail": "1–12 / 14 ta yozuv\n\n← Oldingi\n1\n2\nKeyingi →"
+    },
+    {
+      "name": "product-edit-1440-no-page-overflow",
+      "pass": true,
+      "detail": "1440px"
+    },
+    {
+      "name": "product-edit-1440-images-load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "product-edit-1440-translations-initially-collapsed",
+      "pass": true,
+      "detail": false
+    },
+    {
+      "name": "product-edit-1440-save-sticky-visible",
+      "pass": true,
+      "detail": {
+        "position": "sticky",
+        "top": 914,
+        "bottom": 988
+      }
+    },
+    {
+      "name": "product-edit-1440-translations-expand",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "content-edit-1440-no-page-overflow",
+      "pass": true,
+      "detail": "1440px"
+    },
+    {
+      "name": "content-edit-1440-images-load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "dashboard-390-no-page-overflow",
+      "pass": true,
+      "detail": "390px"
+    },
+    {
+      "name": "dashboard-390-images-load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "products-390-no-page-overflow",
+      "pass": true,
+      "detail": "390px"
+    },
+    {
+      "name": "products-390-images-load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "products-390-actions-within-width",
+      "pass": true,
+      "detail": {
+        "text": "Tahrirlash ↗",
+        "color": "rgb(128, 8, 39)",
+        "rect": {
+          "x": 46,
+          "right": 132.890625,
+          "width": 86.890625
+        }
+      }
+    },
+    {
+      "name": "products-390-money-nowrap",
+      "pass": true,
+      "detail": {
+        "text": "2 350 000 so‘m",
+        "whiteSpace": "nowrap"
+      }
+    },
+    {
+      "name": "products-390-no-raw-pagination",
+      "pass": true,
+      "detail": "1–12 / 14 ta yozuv\n\n← Oldingi\nKeyingi →"
+    },
+    {
+      "name": "product-edit-390-no-page-overflow",
+      "pass": true,
+      "detail": "390px"
+    },
+    {
+      "name": "product-edit-390-images-load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "product-edit-390-translations-initially-collapsed",
+      "pass": true,
+      "detail": false
+    },
+    {
+      "name": "product-edit-390-save-sticky-visible",
+      "pass": true,
+      "detail": {
+        "position": "sticky",
+        "top": 744.5,
+        "bottom": 836
+      }
+    },
+    {
+      "name": "product-edit-390-translations-expand",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "content-edit-390-no-page-overflow",
+      "pass": true,
+      "detail": "390px"
+    },
+    {
+      "name": "content-edit-390-images-load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "mobile-menu-open",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "nav-search-matching-only",
+      "pass": true,
+      "detail": [
+        "\n                                    \n                \n            \n            \n    \nAtelye galereyasi\n                                "
+      ]
+    },
+    {
+      "name": "mobile-menu-escape",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "mobile-theme-toggle-visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "dark-theme-toggle",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "theme-persists",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "nav-search-no-match",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "issues": [],
+  "errors": []
+}

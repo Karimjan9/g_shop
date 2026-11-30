@@ -3,6 +3,8 @@
 use App\Http\Controllers\Admin\AuthController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\ResourceController;
+use App\Http\Controllers\CustomOrderController;
+use App\Http\Controllers\FeedbackController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\OrderController;
 use App\Support\Locales;
@@ -43,12 +45,15 @@ Route::post('/login', [AuthController::class, 'store'])
     ->middleware('throttle:login')
     ->name('login.attempt');
 
-Route::post('/orders', [OrderController::class, 'store'])->name('orders.store');
+Route::post('/orders', [OrderController::class, 'store'])->middleware('throttle:10,1,gulzoda-orders')->name('orders.store');
+Route::post('/custom-orders', [CustomOrderController::class, 'store'])->middleware('throttle:10,1,gulzoda-custom-orders')->name('custom-orders.store');
+Route::post('/feedback', [FeedbackController::class, 'store'])->middleware('throttle:3,1,gulzoda-feedback')->name('feedback.store');
 
 Route::prefix('admin')->name('admin.')->group(function (): void {
     Route::middleware(['auth', 'admin'])->group(function (): void {
         Route::get('/', DashboardController::class)->name('dashboard');
         Route::post('/logout', [AuthController::class, 'destroy'])->name('logout');
+        Route::get('/custom-orders/{customOrder}/sample-image', [CustomOrderController::class, 'sampleImage'])->name('custom-orders.sample-image');
 
         Route::get('/{resource}', [ResourceController::class, 'index'])->name('resources.index');
         Route::get('/{resource}/create', [ResourceController::class, 'create'])->name('resources.create');

@@ -1,0 +1,12 @@
+{
+  "command": "php artisan test --compact",
+  "tests_passed": 73,
+  "assertions": 705,
+  "failures": 0,
+  "errors": 0,
+  "database": "SQLite in memory",
+  "javascript_syntax": "passed",
+  "changed_PHP_style": "passed",
+  "git_diff_check": "passed",
+  "latest_change": "Managed craft photographs and colour-consultation image; source and price research records"
+}

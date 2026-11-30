@@ -203,6 +203,14 @@ html[data-theme="nocturne"] .admin-theme-toggle-label-dark {
     color: #fff8ef;
 }
 
+html[data-theme="atelier"] .admin-theme-toggle::before {
+    background: linear-gradient(135deg, #790d2d, #982d49);
+}
+
+html[data-theme="atelier"] .admin-theme-toggle-label-dark {
+    color: #72503e;
+}
+
 html[data-theme="nocturne"] .admin-theme-toggle {
     border-color: rgba(220, 229, 255, 0.12);
     background:
@@ -216,7 +224,7 @@ html[data-theme="nocturne"] .admin-theme-toggle::before {
 }
 
 .admin-sidebar {
-    position: relative;
+    position: fixed;
     overflow: hidden;
     background:
         linear-gradient(180deg, rgba(246, 236, 225, 0.98), rgba(233, 214, 196, 0.96)),
@@ -437,6 +445,25 @@ html[data-theme="nocturne"] .admin-auth-shell {
         linear-gradient(150deg, rgba(250, 242, 233, 0.98), rgba(235, 220, 204, 0.96));
 }
 
+html[data-theme="atelier"] .admin-auth-stage .text-amber-50 {
+    color: #790d2d !important;
+}
+
+html[data-theme="atelier"] .admin-auth-stage .text-stone-300,
+html[data-theme="atelier"] .admin-auth-stage .admin-auth-metric-copy {
+    color: #644a3c !important;
+}
+
+html[data-theme="atelier"] .admin-auth-stage [class*="text-amber-100"],
+html[data-theme="atelier"] .admin-auth-stage .admin-auth-metric-label {
+    color: #866044 !important;
+}
+
+html[data-theme="atelier"] .admin-auth-stage .admin-auth-metric {
+    border-color: rgba(121, 13, 45, 0.1);
+    background: rgba(255, 251, 246, 0.5);
+}
+
 html[data-theme="nocturne"] .admin-auth-stage {
     background:
         radial-gradient(circle at top left, rgba(108, 152, 255, 0.16), transparent 30%),
@@ -553,6 +580,8 @@ html[data-theme="atelier"] .admin-shell-header .text-amber-50 {
 }
 
 html[data-theme="atelier"] .admin-sidebar .text-stone-300,
+html[data-theme="atelier"] .admin-sidebar .text-stone-100,
+html[data-theme="atelier"] .admin-shell-header .text-stone-100,
 html[data-theme="atelier"] .admin-shell-header .text-stone-300,
 html[data-theme="atelier"] .admin-user-menu .text-stone-200,
 html[data-theme="atelier"] .admin-user-menu .text-stone-400 {
@@ -1914,6 +1943,12 @@ html[data-theme="atelier"] .admin-error {
 
     .admin-auth-quote-line {
         min-height: 4.3rem;
+    }
+}
+
+@media (max-width: 639px) {
+    .admin-shell-header .admin-theme-toggle {
+        display: none;
     }
 }
 

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-11-29",
+  "status": "downloaded_and_visually_verified",
+  "purpose": "Supplemental stock photographs for embroidery process/detail and accessory category design gaps.",
+  "usage_note": "These are externally sourced design references, not verified photographs of Gulzoda's products, staff or atelier. Live product inventory and the current website were not changed.",
+  "license_checked_on": "2026-11-29",
+  "license_source": "https://www.pexels.com/license/",
+  "files": [
+    {
+      "file": "kashta-detali-chambarakda.jpg",
+      "subject_uz": "Chambarakdagi och rang matoga tushirilgan rangli kashta va ip detali",
+      "category": null,
+      "recommended_roles": [
+        "service-detail",
+        "craft-texture"
+      ],
+      "source_title": "Intricate Hand Embroidery on Fabric Hoop",
+      "author": "Muhammad Khawar Nazir",
+      "source_url": "https://www.pexels.com/photo/intricate-hand-embroidery-on-fabric-hoop-35623927/",
+      "download_url": "https://images.pexels.com/photos/35623927/pexels-photo-35623927.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "notes": "Natural close-up showing detailed stitches in a hoop. Not a claim of Uzbek origin or work made by Gulzoda.",
+      "path": "resources/images/references/kashta-detali-chambarakda.jpg",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "downloaded_on": "2026-11-29",
+      "usage_status": "external_design_reference",
+      "attribution": "Muhammad Khawar Nazir / Pexels",
+      "changes": "Downloaded official Pexels CDN rendition at the width in download_url; no local image editing.",
+      "width": 1600,
+      "height": 901,
+      "bytes": 236809,
+      "sha256": "233bef2ec0bc23dd89ceafb51cdca7b840f99aea0eb6df2be18cb773b28a051a"
+    },
+    {
+      "file": "qolda-kashta-jarayoni.jpg",
+      "subject_uz": "Qo‘lda och rangli kashtali mato bilan ishlash jarayoni",
+      "category": null,
+      "recommended_roles": [
+        "custom-embroidery-service",
+        "process"
+      ],
+      "source_title": "Woman Hands Holding and Tying Fabrics",
+      "author": "Ayşe Aydın Atasoy",
+      "source_url": "https://www.pexels.com/photo/woman-hands-holding-and-tying-fabrics-18212291/",
+      "download_url": "https://images.pexels.com/photos/18212291/pexels-photo-18212291.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "notes": "Portrait, naturally lit handwork photograph with a dark background. Do not identify the person or setting as Gulzoda or Gulzoda's atelier.",
+      "path": "resources/images/references/qolda-kashta-jarayoni.jpg",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "downloaded_on": "2026-11-29",
+      "usage_status": "external_design_reference",
+      "attribution": "Ayşe Aydın Atasoy / Pexels",
+      "changes": "Downloaded official Pexels CDN rendition at the width in download_url; no local image editing.",
+      "width": 1600,
+      "height": 2515,
+      "bytes": 294894,
+      "sha256": "c54edfc358f00684b199f11bf3fc2beebccb4fde03eed278acec208a5d49ac3d"
+    },
+    {
+      "file": "aksessuar-gul-kashtali-xaltacha.jpg",
+      "subject_uz": "Och rang matoli, mayda gulli kashta tushirilgan bog‘ichli xaltacha",
+      "category": "aksessuarlar",
+      "recommended_roles": [
+        "category-reference",
+        "accessory-reference"
+      ],
+      "source_title": "Close-up of a Fabric Bag with Embroidered Flowers",
+      "author": "Valeria Boltneva",
+      "source_url": "https://www.pexels.com/photo/close-up-of-a-fabric-bag-with-embroidered-flowers-18555113/",
+      "download_url": "https://images.pexels.com/photos/18555113/pexels-photo-18555113.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "notes": "Natural fabric texture, cream background and floral handwork. A visual reference, not a confirmed Gulzoda sale item.",
+      "path": "resources/images/references/aksessuar-gul-kashtali-xaltacha.jpg",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "downloaded_on": "2026-11-29",
+      "usage_status": "external_design_reference",
+      "attribution": "Valeria Boltneva / Pexels",
+      "changes": "Downloaded official Pexels CDN rendition at the width in download_url; no local image editing.",
+      "width": 1200,
+      "height": 1799,
+      "bytes": 139944,
+      "sha256": "59c9779a1b0a671dd5990eb64762e85595ebdfeff2162ed0798854e101d04d22"
+    }
+  ]
+}

@@ -64,11 +64,19 @@
             <path d="M6.8 6.8a2.7 2.7 0 0 1 3.8 0l.6.6a1.6 1.6 0 0 1 0 2.3l-1 1a11 11 0 0 0 3.7 3.7l1-1a1.6 1.6 0 0 1 2.3 0l.6.6a2.7 2.7 0 0 1 0 3.8l-.6.6a3.4 3.4 0 0 1-3.5.9c-5.2-1.7-9.4-5.9-11.1-11a3.4 3.4 0 0 1 .9-3.6l.6-.6Z" />
             @break
 
+        @case('banners')
         @case('hero-banners')
             <path d="M4 18V7.5A2.5 2.5 0 0 1 6.5 5H17" />
             <path d="M20 19H8a2 2 0 0 1-2-2V8" />
             <path d="m10 12 1.8 1.8L15 10.5l3 3" />
             <circle cx="15.5" cy="8.5" r="1.2" />
+            @break
+
+        @case('delivery-settings')
+            <path d="M3 6h11v11H3z" />
+            <path d="M14 10h4l3 4v3h-7" />
+            <circle cx="7" cy="18" r="2" />
+            <circle cx="18" cy="18" r="2" />
             @break
 
         @case('portfolio-items')

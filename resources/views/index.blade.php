@@ -1,66 +1,38 @@
-<!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" data-theme="atelier">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-
-        <title>{{ config('app.name', 'Suzani Shop') }}</title>
-        <meta
-            name="description"
-            content="{{ __('home.meta_description') }}"
-        >
-        <meta name="csrf-token" content="{{ csrf_token() }}">
-        <meta name="theme-color" content="#f5efe6">
-        <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}">
-        <script>
-            (() => {
-                const storageKey = 'suzani-shop-theme';
-                let theme = 'atelier';
-
-                try {
-                    if (window.localStorage.getItem(storageKey) === 'nocturne') {
-                        theme = 'nocturne';
-                    }
-                } catch {}
-
-                document.documentElement.setAttribute('data-theme', theme);
-                document.documentElement.style.colorScheme = theme === 'nocturne' ? 'dark' : 'light';
-            })();
-        </script>
-
-        @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))
-            @vite(['resources/css/app.css', 'resources/js/app.js'])
-        @else
-            @include('partials.home-inline-styles')
-        @endif
-    </head>
-    <body class="site-shell">
-        <div class="site-ribbons" aria-hidden="true">
-            <span class="site-ribbon site-ribbon--left"></span>
-            <span class="site-ribbon site-ribbon--right"></span>
-        </div>
-
-        @include('partials.home.hero', ['hero' => $hero])
-
-        <main>
-            @include('partials.home.about', ['about' => $about])
-            @include('partials.home.portfolio', ['portfolio' => $portfolio])
-            @include('partials.home.products', ['catalog' => $catalog])
-            @include('partials.home.catalog', ['catalog' => $catalog])
-            @include('partials.home.cart', ['cart' => $cart])
-            @include('partials.home.testimonials', ['testimonials' => $testimonials])
-            @include('partials.home.cta', ['cta' => $cta, 'contact' => $contact])
-            @include('partials.home.contact', ['contact' => $contact])
-            @include('partials.home.delivery')
-        </main>
-
-        @include('partials.home.modals')
-        @include('partials.home.footer', ['footer' => $footer])
-
-        <script type="application/json" id="site-translations">@json(__('home.ui'))</script>
-
-        @if (! file_exists(public_path('build/manifest.json')) && ! file_exists(public_path('hot')))
-            @include('partials.home-inline-scripts')
-        @endif
-    </body>
+@php
+    if (app()->bound('debugbar')) {
+        app('debugbar')->disable();
+    }
+    $storefront['endpoints'] = [
+        'orders' => route('orders.store', [], false),
+        'custom_orders' => route('custom-orders.store', [], false),
+        'feedback' => route('feedback.store', [], false),
+        'language' => route('language.switch', ['locale' => '__locale__'], false),
+    ];
+@endphp
+<!doctype html>
+<html lang="{{ $storefront['locale'] }}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+    <meta name="description" content="{{ $storefront['content']['hero']['text'] }}">
+    <meta name="theme-color" content="#800827">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Gulzoda — {{ $storefront['content']['hero']['title'] }}">
+    <meta property="og:description" content="{{ $storefront['content']['hero']['text'] }}">
+    @if (!empty($storefront['products'][0]['images'][0]))
+        <meta property="og:image" content="{{ url($storefront['products'][0]['images'][0]) }}">
+    @endif
+    <link rel="canonical" href="{{ url('/') }}">
+    <title>Gulzoda — {{ $storefront['content']['hero']['title'] }}</title>
+    <link rel="icon" href="{{ asset('brand/gulzoda-logo.png') }}" type="image/png">
+    <link rel="apple-touch-icon" href="{{ asset('brand/gulzoda-logo.png') }}">
+    <link rel="stylesheet" href="{{ asset('storefront/gulzoda.css') }}?v={{ filemtime(public_path('storefront/gulzoda.css')) }}">
+    <script>window.GULZODA_STOREFRONT = {{ Illuminate\Support\Js::from($storefront) }};</script>
+    <script type="module" src="{{ asset('storefront/gulzoda.js') }}?v={{ filemtime(public_path('storefront/gulzoda.js')) }}"></script>
+</head>
+<body data-variant="1" data-selected="true">
+    <div id="app"></div>
+    <noscript><p>Gulzoda: JavaScript brauzeringizda yoqilgan bo‘lishi kerak.</p></noscript>
+</body>
 </html>

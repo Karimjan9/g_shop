@@ -1,0 +1,47 @@
+<?php
+
+return [
+    'phone_invalid' => 'Telefon raqamini +998 90 123 45 67 ko‘rinishida kiriting.',
+    'product_missing' => 'Mahsulot katalogda mavjud emas. Savatni yangilang.',
+    'quantity_unavailable' => 'Tanlangan miqdor mavjud emas. Mahsulot bo‘yicha maxsus so‘rov qoldirishingiz mumkin.',
+    'request_changed' => 'Bu so‘rov raqami boshqa ma’lumot bilan ishlatilgan. Yangi so‘rov yarating.',
+    'order_received' => 'Buyurtma so‘rovingiz saqlandi. Narx, mavjudlik va yetkazish tafsilotlari alohida tasdiqlanadi.',
+    'custom_received' => 'So‘rovingiz saqlandi. Kashta tafsilotlari, narx va muddat kelishilgach buyurtma tasdiqlanadi.',
+    'feedback_received' => 'Fikringiz saqlandi. Tekshiruvdan so‘ng saytda ko‘rsatiladi.',
+    'image_storage_failed' => 'Namuna suratini saqlash imkoni bo‘lmadi.',
+    'attributes' => [
+        'customer_name' => 'Ism', 'phone' => 'Telefon raqami', 'telegram' => 'Telegram', 'instagram' => 'Instagram',
+        'address' => 'Manzil', 'notes' => 'Buyurtma tavsifi', 'items' => 'Savat', 'items.*.id' => 'Mahsulot',
+        'items.*.quantity' => 'Mahsulot soni', 'client_request_id' => 'So‘rov raqami', 'type' => 'So‘rov turi',
+        'category' => 'Kategoriya', 'product_name' => 'Buyum nomi', 'material' => 'Mato', 'size' => 'O‘lcham',
+        'color' => 'Rang', 'budget' => 'Byudjet', 'sample_image' => 'Namuna surati', 'city' => 'Shahar',
+        'content' => 'Fikr matni', 'rating' => 'Baho',
+    ],
+    'validation' => [
+        'required' => ':attribute maydonini to‘ldiring.',
+        'required_if' => ':attribute maydonini to‘ldiring.',
+        'string' => ':attribute matn bo‘lishi kerak.',
+        'integer' => ':attribute butun son bo‘lishi kerak.',
+        'array' => ':attribute ro‘yxat bo‘lishi kerak.',
+        'uuid' => 'So‘rov raqami noto‘g‘ri. Yangi so‘rov yarating.',
+        'distinct' => 'Bir mahsulot savatda bir marta ko‘rsatilishi kerak.',
+        'in' => ':attribute uchun ro‘yxatdagi qiymatlardan birini tanlang.',
+        'regex' => 'Telefon raqamini +998 90 123 45 67 ko‘rinishida kiriting.',
+        'file' => ':attribute uchun fayl yuklang.',
+        'image' => 'Namuna uchun haqiqiy surat yuklang.',
+        'mimes' => 'Namuna JPG, PNG yoki WebP formatida bo‘lishi kerak.',
+        'uploaded' => 'Surat yuklanmadi. Faylni tekshiring va qayta urinib ko‘ring.',
+        'dimensions' => 'Suratning eni va bo‘yi 10000 pikseldan oshmasligi kerak.',
+        'min' => [
+            'string' => ':attribute kamida :min ta belgidan iborat bo‘lishi kerak.',
+            'numeric' => ':attribute kamida :min bo‘lishi kerak.',
+            'array' => ':attribute kamida :min ta elementdan iborat bo‘lishi kerak.',
+        ],
+        'max' => [
+            'string' => ':attribute :max ta belgidan oshmasligi kerak.',
+            'numeric' => ':attribute :max dan oshmasligi kerak.',
+            'array' => ':attribute :max tadan oshmasligi kerak.',
+            'file' => 'Namuna surati 5 MB dan oshmasligi kerak.',
+        ],
+    ],
+];

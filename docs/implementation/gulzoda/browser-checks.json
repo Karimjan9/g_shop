@@ -1,0 +1,250 @@
+{
+  "checks": [
+    "14 products, five categories, seven page groups",
+    "Every category filters its exact product count",
+    "SKU search, zero results, reset",
+    "Price filter and sorting",
+    "Material and availability filters",
+    "Saved products filter and browser persistence",
+    "Cart add, quantity, reload persistence, remove",
+    "Product photos, nested zoom, Escape closes only top dialog",
+    "Order type limits and hidden input states without submitting",
+    "Language navigation UZ",
+    "UZ layout 390",
+    "UZ layout 768",
+    "UZ layout 1024",
+    "UZ layout 1440",
+    "Language navigation RU",
+    "RU layout 390",
+    "RU layout 768",
+    "RU layout 1024",
+    "RU layout 1440",
+    "Language navigation EN",
+    "EN layout 390",
+    "EN layout 768",
+    "EN layout 1024",
+    "EN layout 1440",
+    "390px mobile menu opens and closes after anchor",
+    "390px product and cart dialogs fit the viewport",
+    "No JavaScript errors or mutation attempts"
+  ],
+  "failures": [],
+  "errors": [],
+  "httpErrors": [],
+  "mutations": [],
+  "layouts": [
+    {
+      "locale": "uz",
+      "width": 390,
+      "scrollWidth": 390,
+      "height": 13673,
+      "broken": []
+    },
+    {
+      "locale": "uz",
+      "width": 768,
+      "scrollWidth": 768,
+      "height": 14817,
+      "broken": []
+    },
+    {
+      "locale": "uz",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "height": 9903,
+      "broken": []
+    },
+    {
+      "locale": "uz",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "height": 10471,
+      "broken": []
+    },
+    {
+      "locale": "ru",
+      "width": 390,
+      "scrollWidth": 390,
+      "height": 13635,
+      "broken": []
+    },
+    {
+      "locale": "ru",
+      "width": 768,
+      "scrollWidth": 768,
+      "height": 14827,
+      "broken": []
+    },
+    {
+      "locale": "ru",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "height": 10046,
+      "broken": []
+    },
+    {
+      "locale": "ru",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "height": 10426,
+      "broken": []
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "scrollWidth": 390,
+      "height": 13470,
+      "broken": []
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "scrollWidth": 768,
+      "height": 14821,
+      "broken": []
+    },
+    {
+      "locale": "en",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "height": 10038,
+      "broken": []
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "height": 10491,
+      "broken": []
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "sku": "GZ-101",
+      "category": "kiyimlar",
+      "material": "",
+      "photos": 1,
+      "can_order": true,
+      "made_to_order": true
+    },
+    {
+      "id": "2",
+      "sku": "GZ-201",
+      "category": "suzanalar",
+      "material": "",
+      "photos": 1,
+      "can_order": true,
+      "made_to_order": true
+    },
+    {
+      "id": "3",
+      "sku": "GZ-301",
+      "category": "yostiqlar",
+      "material": "",
+      "photos": 1,
+      "can_order": true,
+      "made_to_order": true
+    },
+    {
+      "id": "4",
+      "sku": "GZ-401",
+      "category": "sumkalar",
+      "material": "",
+      "photos": 1,
+      "can_order": true,
+      "made_to_order": true
+    },
+    {
+      "id": "5",
+      "sku": "GZ-102",
+      "category": "kiyimlar",
+      "material": "",
+      "photos": 1,
+      "can_order": true,
+      "made_to_order": true
+    },
+    {
+      "id": "6",
+      "sku": "GZ-202",
+      "category": "suzanalar",
+      "material": "",
+      "photos": 1,
+      "can_order": true,
+      "made_to_order": true
+    },
+    {
+      "id": "7",
+      "sku": "GZ-402",
+      "category": "sumkalar",
+      "material": "",
+      "photos": 1,
+      "can_order": true,
+      "made_to_order": true
+    },
+    {
+      "id": "8",
+      "sku": "GZ-501",
+      "category": "aksessuarlar",
+      "material": "",
+      "photos": 1,
+      "can_order": true,
+      "made_to_order": true
+    },
+    {
+      "id": "9",
+      "sku": "GZ-203",
+      "category": "suzanalar",
+      "material": "",
+      "photos": 1,
+      "can_order": true,
+      "made_to_order": true
+    },
+    {
+      "id": "10",
+      "sku": "GZ-302",
+      "category": "yostiqlar",
+      "material": "",
+      "photos": 1,
+      "can_order": true,
+      "made_to_order": true
+    },
+    {
+      "id": "11",
+      "sku": "GZ-103",
+      "category": "kiyimlar",
+      "material": "",
+      "photos": 1,
+      "can_order": true,
+      "made_to_order": true
+    },
+    {
+      "id": "12",
+      "sku": "GZ-204",
+      "category": "suzanalar",
+      "material": "",
+      "photos": 1,
+      "can_order": true,
+      "made_to_order": true
+    },
+    {
+      "id": "13",
+      "sku": "GZ-403",
+      "category": "sumkalar",
+      "material": "",
+      "photos": 1,
+      "can_order": true,
+      "made_to_order": true
+    },
+    {
+      "id": "14",
+      "sku": "GZ-205",
+      "category": "suzanalar",
+      "material": "",
+      "photos": 2,
+      "can_order": true,
+      "made_to_order": true
+    }
+  ],
+  "materialNote": "No material data is supplied; only All is available."
+}

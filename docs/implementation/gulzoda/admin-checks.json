@@ -1,0 +1,54 @@
+{
+  "resources": {
+    "atelier-settings": {
+      "status": 200,
+      "title": "Atelye haqida tahrirlash | Gulzoda atelyesi",
+      "inputs": 13
+    },
+    "gallery-settings": {
+      "status": 200,
+      "title": "Atelye galereyasi tahrirlash | Gulzoda atelyesi",
+      "inputs": 18,
+      "initial_cards": 4,
+      "add_remove_restore": true,
+      "file_picker": true,
+      "advanced_translations_toggle": true,
+      "mobile": {
+        "width": 390,
+        "scroll": 390,
+        "overflow": false,
+        "heading_width": 193.65625,
+        "heading_height": 60,
+        "menu_toggle": true
+      }
+    },
+    "craft-process": {
+      "status": 200,
+      "title": "Kashta jarayoni tahrirlash | Gulzoda atelyesi",
+      "inputs": 18
+    },
+    "order-steps": {
+      "status": 200,
+      "title": "Buyurtma bosqichlari tahrirlash | Gulzoda atelyesi",
+      "inputs": 18
+    },
+    "custom-settings": {
+      "status": 200,
+      "title": "Maxsus kashta bloki tahrirlash | Gulzoda atelyesi",
+      "inputs": 11
+    },
+    "faq-settings": {
+      "status": 200,
+      "title": "Savol va javoblar tahrirlash | Gulzoda atelyesi",
+      "inputs": 18
+    },
+    "footer-settings": {
+      "status": 200,
+      "title": "Footer matnlari tahrirlash | Gulzoda atelyesi",
+      "inputs": 7
+    }
+  },
+  "errors": [],
+  "no_database_writes": true,
+  "resource_count": 21
+}

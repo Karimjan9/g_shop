@@ -1,0 +1,56 @@
+[
+  {
+    "variant": "nafis",
+    "width": 320,
+    "scroll": 320,
+    "overflow": false
+  },
+  {
+    "variant": "nafis",
+    "width": 768,
+    "scroll": 768,
+    "overflow": false
+  },
+  {
+    "variant": "nafis",
+    "width": 1024,
+    "scroll": 1024,
+    "overflow": false
+  },
+  {
+    "variant": "katalog",
+    "width": 320,
+    "scroll": 320,
+    "overflow": false
+  },
+  {
+    "variant": "katalog",
+    "width": 768,
+    "scroll": 768,
+    "overflow": false
+  },
+  {
+    "variant": "katalog",
+    "width": 1024,
+    "scroll": 1024,
+    "overflow": false
+  },
+  {
+    "variant": "atelye",
+    "width": 320,
+    "scroll": 320,
+    "overflow": false
+  },
+  {
+    "variant": "atelye",
+    "width": 768,
+    "scroll": 768,
+    "overflow": false
+  },
+  {
+    "variant": "atelye",
+    "width": 1024,
+    "scroll": 1024,
+    "overflow": false
+  }
+]

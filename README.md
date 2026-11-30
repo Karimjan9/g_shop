@@ -1,59 +1,69 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Gulzoda atelyesi
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Kashtachilik atelyesining katalogi, internet do‘koni va vizitka sayti. Tasdiqlangan **Nafis atelye** ko‘rinishi krem, bordo va oltin ranglarda ishlangan. Sayt faqat Gulzodaning buyumlari uchun; boshqa sotuvchilar yo‘q.
 
-## About Laravel
+Mahsulotlar beshta kategoriyaga ajratiladi: **Kiyimlar, Suzanalar, Yostiqlar, Sumkalar, Aksessuarlar**. Katalogda qidiruv, narx va kategoriya filtrlari, saralash, saqlanganlar, mahsulot rasmlari va savat mavjud. Interfeys o‘zbek, rus va ingliz tillarida ishlaydi.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Lokal ishga tushirish
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Talablar: PHP 8.2+, Composer, Node.js 18+, npm va SQLite yoki MySQL. Quyidagi PowerShell buyruqlari yangi lokal nusxa uchun:
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+```powershell
+composer install
+if (!(Test-Path .env)) { Copy-Item .env.example .env }
+php artisan key:generate
+if (!(Test-Path database/database.sqlite)) { New-Item -ItemType File database/database.sqlite }
+php artisan migrate
+php artisan db:seed
+php artisan storage:link
+npm ci
+npm run build
+php artisan serve --host=127.0.0.1 --port=8016
+```
 
-## Learning Laravel
+`.env.example` SQLite va `http://127.0.0.1:8016` uchun tayyorlangan. MySQL ishlatilsa, `.env` ichidagi `DB_*` qiymatlarini alohida Gulzoda bazasiga moslang. Mavjud loyiha uchun yangi kalit yaratish yoki bazani qayta yaratish kerak emas; migratsiya va build yetarli.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+Bosh sahifa: `http://127.0.0.1:8016/`. Admin kirish: `/login`, boshqaruv: `/admin`. Lokal seeder hali administrator bo‘lmasa `.env` dagi `ADMIN_NAME`, `ADMIN_LOGIN`, `ADMIN_EMAIL`, `ADMIN_PASSWORD` qiymatlari bilan hisob yaratadi. Namuna lokal sozlamalari `admin` / `admin12345`; mavjud administratorning ma’lumotlari o‘zgarmaydi. Production muhitida administrator oldindan yaratilgan bo‘lishi kerak.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Faqat tasdiqlangan Gulzoda kolleksiyasini qo‘shish uchun:
 
-## Laravel Sponsors
+```powershell
+php artisan db:seed --class=GulzodaCatalogSeeder
+```
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+Seeder 5 kategoriya, 14 namunaviy mahsulot, 6 portfolio ishi va sahifa bloklarini qo‘shadi. Takroriy ishga tushirish oldindan kiritilgan SKU/slug yoki admin tahrirlarini almashtirmaydi; mavjud yozuvlarni o‘chirmaydi.
 
-### Premium Partners
+## Boshqaruv va so‘rovlar
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+Admin orqali mahsulot nomi, narxi, suratlari, tarjimalari, mavjudligi, tayyorlash muddati va saralangan holati boshqariladi. Bosh sahifa faqat faol beshta kategoriya ichidagi faol, lokal surati mavjud mahsulotlarni chiqaradi. Tayyor mahsulotning ombor soni tekshiriladi; buyurtma asosidagi buyum alohida belgilanadi.
 
-## Contributing
+Savatdan yuborilgan so‘rov serverda buyurtma va mahsulot nusxalari bilan saqlanadi. Narx va jami summa serverdagi katalogdan olinadi. Maxsus kashta formasi esa buyum turi, mato, rang, o‘lcham, byudjet, izoh va ixtiyoriy namuna suratini maxsus so‘rov sifatida saqlaydi. Admin buyurtma va maxsus so‘rov holatini boshqaradi. So‘rov saqlanishi yakuniy narx, mavjudlik yoki yetkazishning tasdiqlanishini anglatmaydi.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Mijoz yuborgan fikr avval tasdiqlash navbatiga tushadi. Faqat admin tasdiqlagan va nashr vaqti kelgan fikrlar ommaviy sahifada ko‘rsatiladi. Shaxsiy telefon va admin izohlari ommaga chiqarilmaydi.
 
-## Code of Conduct
+Banner, atelye matni, galereya, kashta jarayoni, buyurtma bosqichlari, maxsus buyurtma bloki, FAQ, yetkazish va footer admin paneldagi alohida, oddiy formalar orqali tahrirlanadi. Galereyaga surat yuklash, kartalarni qo‘shish va olib tashlash mumkin. Tarjimalar va kengaytirilgan sozlamalar ham mavjud. Kalitlar `gulzoda-hero`, `gulzoda-about`, `gulzoda-gallery`, `gulzoda-craft-process`, `gulzoda-order-steps`, `gulzoda-custom`, `gulzoda-faq`, `gulzoda-delivery`, `gulzoda-footer`. Aloqa va xarita uchun `gulzoda-contact` hamda maxsus aloqa sozlamalari mavjud.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Admin panel krem-bordo uslubida, kompyuter va telefon uchun moslangan. 22 bo‘lim Savdo, Katalog, Sayt sahifalari, Sozlamalar va Qo‘shimcha guruhlariga ajratilgan; menyudan nom bo‘yicha qidirish mumkin. Ish stolida yangi buyurtmalar, kashta so‘rovlari va tasdiqlanmagan mijoz fikrlari alohida havolalar bilan ko‘rinadi. Ko‘rsatkichlar haqiqiy bazadan olinadi; buyurtmalar qiymati to‘langan tushum sifatida ko‘rsatilmaydi.
 
-## Security Vulnerabilities
+Mahsulot formasida asosiy ma’lumotlar, suratlar, narx va tafsilotlar ketma-ket joylashgan. Tarjimalar yig‘ilgan bo‘limda saqlanadi; xato bo‘lsa avtomatik ochiladi. Pastdagi saqlash paneli ekranda qoladi, saqlanmagan o‘zgarish bilan chiqishda ogohlantiradi. Telefonda ro‘yxatlar amallari ko‘rinadigan kartalarga aylanadi. Och/to‘q rang tanlovi saqlanadi. Livewire va Alpine yagona Vite paketidan ishlaydi; alohida dinamik Livewire JS manzili talab etilmaydi.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## Taqdimot ma’lumotlari
 
-## License
+14 mahsulotning dastlabki narxlari namunaviy. Ular omborda tayyor deb ko‘rsatilmaydi: boshlang‘ich holat — buyurtma asosida, tayyor zaxira 0. Tasdiqlangan mijoz fikrlari bo‘lmasa, ruxsat berilgan uchta fikr aniq namuna belgisi bilan ko‘rinadi. Aloqa, ish vaqti va Toshkent markazidagi xarita nuqtasi ham test ma’lumotlari; test telefon va ijtimoiy tarmoq tugmalari haqiqiy aloqa sifatida ishga tushmaydi.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Haqiqiy ma’lumotlar kiritilgach aloqa sozlamalaridagi test belgisini o‘chiring. `gulzoda.sample_prices` ommaviy sayt sozlamasi narxlar haqidagi namuna bildirishini boshqaradi. Fotosurat manbalari `public/design/gulzoda/assets/sources.json` va `resources/images/references/sources.json` da saqlangan. Tasdiqlangan dekorativ banner oldingi maketdan olingan; katalog suratlari haqiqiy buyumlarni ko‘rsatadi.
+
+Tasdiqlangan logo — libos va kashta timsolli **Meros** emblemasi. Asl PNG tahrirsiz `public/brand/gulzoda-logo.png` manzilida; bosh sahifa, aloqa, footer, admin, kirish sahifasi va brauzer belgisida ishlatiladi. Oldingi uchta taklif `/design/gulzoda/logos/` sahifasida saqlangan; birinchi variant tasdiqlangan deb belgilangan.
+
+Telegram, email yoki to‘lov provayderiga tashqi yuborish va ommaviy serverga deploy sozlanmagan. Buyurtmalar lokal loyiha bazasida ko‘rinadi. Server ulanish ma’lumotlari yoki `.codex/` papkasini ommaviy paketga qo‘shmang.
+
+## Tekshirish
+
+```powershell
+php artisan test
+npm run build
+```
+
+PHP testlari alohida xotiradagi SQLite bazasida ishlaydi. Yakuniy tekshiruv: 86 test, 867 assertion. Admin uchun 47 brauzer tekshiruvi va 9 qo‘shimcha o‘zaro ishlash tekshiruvi o‘tdi; haqiqiy dashboard yangilanishi, mobil menyu, ranglar va saqlanmagan o‘zgarishlar tekshirildi. To‘liq sahifa rasmlari, mobil/admin ko‘rinishlari va tekshiruv hisobotlari `docs/implementation/gulzoda/` ichida. Tanlangan dizayn va avvalgi uchta maket dalillari `docs/design/` ichida saqlangan.
+
+Kashta jarayoniga qo‘shilgan to‘rtta haqiqiy suratning manbalari `resources/images/references/additional/sources.json`, ularning mazmuni va sahifadagi joylashuvi `docs/assets/photography-placements.json` da. Jarayon suratlari katalog tovari sifatida qo‘shilmagan. Jarayon galereyasi `/admin/craft-gallery` orqali, rang tanlash surati esa maxsus kashta bloki orqali boshqariladi. Besh kategoriya bo‘yicha 12 ta boshqa do‘kon taklifi `docs/catalog/market-price-references.json` da qayd etilgan; sotuv birligi va o‘lchami alohida solishtirilgan. Gulzodaning narxlari hozircha namunaviy.

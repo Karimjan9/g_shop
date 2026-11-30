@@ -1,0 +1,113 @@
+{
+  "status": "nafis_selected_and_implemented",
+  "validation": {
+    "desktop_viewport": "1440x1000",
+    "mobile_viewport": "390x844",
+    "browser_checks": "browser-checks.json",
+    "mobile_layout_checks": "mobile-layout-checks.json",
+    "variants_passed": 3,
+    "original_and_copied_photo_hashes": "verified unchanged",
+    "javascript_syntax": "passed",
+    "responsive_widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "seven_groups_per_variant": true,
+    "map_tiles_and_test_content": "passed in Chrome"
+  },
+  "created_on": "2026-11-29",
+  "scope": "Three local browser-based full-page presentation variants, awaiting selection; the existing Laravel homepage is preserved.",
+  "purpose": "Demonstrate an internet shop, bazaar-style catalog browsing and an embroidery atelier business card to potential partners.",
+  "method": "Buildless HTML/CSS/JavaScript; local server; no hosting registration or deployment.",
+  "main_entry": "http://127.0.0.1:8016/",
+  "source_directory": "public/design/gulzoda",
+  "primary_business": "Kashtachilik",
+  "categories": [
+    "Kiyimlar",
+    "Suzanalar",
+    "Yostiqlar",
+    "Sumkalar",
+    "Aksessuarlar"
+  ],
+  "products": 14,
+  "image_policy": "Use supplied or sourced photographs of real photographed goods/processes. No generated raster mockups are used as page imagery.",
+  "image_inventory": "docs/assets/image-catalog.json",
+  "external_sources": "resources/images/references/sources.json",
+  "assets": "22 unique photographs copied byte-for-byte into public/design/gulzoda/assets; source originals remain unchanged.",
+  "interactive_features": [
+    "Five category filters",
+    "Product search",
+    "Price range filter",
+    "Price/name sorting",
+    "Saved products",
+    "Product detail dialog",
+    "Multiple photo navigation where source views exist",
+    "Image lightbox",
+    "Cart and quantity changes",
+    "Browser-local cart persistence",
+    "Custom embroidery brief",
+    "Validated customer/contact fields",
+    "Local order brief save",
+    "Text download and copy",
+    "Mobile navigation",
+    "FAQ accordions",
+    "Browser-local personal feedback with safe text rendering",
+    "Demo contact dialog",
+    "Interactive OpenStreetMap with a labeled test marker"
+  ],
+  "presentation_content": "User explicitly authorized test contact details and testimonials. Three illustrative reviews, a test phone/social handles, sample hours and a Tashkent sample map point are visibly labeled. Product prices are illustrative; no actual availability or successful server submission is claimed.",
+  "order_behavior": "Briefs are prepared and saved on the current device. No order is submitted to Laravel, Telegram or external services.",
+  "reference_structure": "docs/design/suzani-reference/review.json",
+  "variants": [
+    {
+      "id": "nafis",
+      "title": "Nafis atelye",
+      "layout": "Classical diagonal split banner with a real garment photo; atelier introduction early; gold-ruled centered headings; four-column shop cards.",
+      "url": "http://127.0.0.1:8016/design/gulzoda/nafis.html",
+      "full_page_screenshot": "nafis-desktop.png",
+      "mobile_screenshot": "nafis-mobile.png"
+    },
+    {
+      "id": "katalog",
+      "title": "Kashta katalogi",
+      "layout": "Three-product photo banner; catalog immediately after categories; bordered retail cards; denser portfolio and atelier composition.",
+      "url": "http://127.0.0.1:8016/design/gulzoda/katalog.html",
+      "full_page_screenshot": "katalog-desktop.png",
+      "mobile_screenshot": "katalog-mobile.png"
+    },
+    {
+      "id": "atelye",
+      "title": "Kashta galereyasi",
+      "layout": "Large embroidery photo with an inset cream text panel; large atelier imagery; mosaic portfolio; four-column catalog and complete store flow.",
+      "url": "http://127.0.0.1:8016/design/gulzoda/atelye.html",
+      "full_page_screenshot": "atelye-desktop.png",
+      "mobile_screenshot": "atelye-mobile.png"
+    }
+  ],
+  "revision": "Approved screenshot style, all seven requested groups, user-authorized test contact and review content.",
+  "approved_design_reference": "docs/design/gulzoda-hybrid-70-30/01-nafis-butik.png",
+  "page_groups": [
+    "Large banner and photo composition",
+    "Atelier introduction, gallery and embroidery process",
+    "Portfolio and featured products",
+    "Five categories, search, price filters and detailed catalog",
+    "Cart, order form and order steps",
+    "Labeled test customer testimonials and custom embroidery",
+    "Contact strip, real interactive test map, delivery and wide footer"
+  ],
+  "map": {
+    "provider": "OpenStreetMap",
+    "documentation": "https://wiki.openstreetmap.org/wiki/Export",
+    "test_marker": [
+      41.311,
+      69.279
+    ],
+    "is_actual_atelier_location": false
+  },
+  "comparison": "comparison-full.png",
+  "selected_variant": "nafis",
+  "selected_implementation": "docs/design/gulzoda-selected-nafis/selection.json"
+}

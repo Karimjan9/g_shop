@@ -1,0 +1,16 @@
+{
+    "database": "gulzoda_shop",
+    "products": 14,
+    "categories": 5,
+    "portfolio": 6,
+    "ready_stock": 0,
+    "made_to_order": 14,
+    "translated_product_descriptions": {
+        "ru": 14,
+        "en": 14
+    },
+    "qa_orders_remaining": 0,
+    "qa_custom_requests_remaining": 0,
+    "qa_reviews_remaining": 0,
+    "public_storage_link": true
+}

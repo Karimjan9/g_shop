@@ -1,0 +1,138 @@
+{
+  "reviewed_on": "2026-11-29",
+  "source_project": "../suzani_shop",
+  "local_url": "http://127.0.0.1:8015/",
+  "user_direction": "Run Suzani Shop and study its complete long homepage, section structure and visual variety as a reference for Gulzoda.",
+  "evidence": {
+    "browser": "Existing local Chrome via Playwright, desktop 1440x1000",
+    "http_status": 200,
+    "page_height_at_review": 19555,
+    "major_blocks_including_header_and_footer": 12,
+    "structure": "structure.json",
+    "full_page_screenshot": "desktop-full.png"
+  },
+  "observed_section_order": [
+    {
+      "section": "Header and hero",
+      "contents": [
+        "brand/navigation/languages/theme",
+        "large main textile photo with two detail photos",
+        "primary actions",
+        "statistics and promise cards"
+      ]
+    },
+    {
+      "section": "About",
+      "contents": [
+        "atelier story and highlights",
+        "photo gallery",
+        "materials and making process",
+        "reasons to choose"
+      ]
+    },
+    {
+      "section": "Portfolio",
+      "contents": [
+        "six project cards",
+        "image, project type, size/detail and description",
+        "full project viewer"
+      ]
+    },
+    {
+      "section": "Featured products",
+      "contents": [
+        "three featured cards",
+        "multi-photo image gallery",
+        "price and purchase entry"
+      ]
+    },
+    {
+      "section": "Catalog",
+      "contents": [
+        "photographic category cards and counts",
+        "search, category filters and sort",
+        "seven product cards at review",
+        "materials, sizes, colors and availability",
+        "product detail dialog"
+      ]
+    },
+    {
+      "section": "Cart and order form",
+      "contents": [
+        "selected items",
+        "quantity and total",
+        "customer contact and order notes"
+      ]
+    },
+    {
+      "section": "Order steps",
+      "contents": [
+        "four-step order process on a darker band"
+      ]
+    },
+    {
+      "section": "Testimonials",
+      "contents": [
+        "customer quote cards"
+      ]
+    },
+    {
+      "section": "Custom-order CTA",
+      "contents": [
+        "large text/photo composition",
+        "catalog and contact actions"
+      ]
+    },
+    {
+      "section": "Contact",
+      "contents": [
+        "phone/socials",
+        "address and hours",
+        "map panel",
+        "request form"
+      ]
+    },
+    {
+      "section": "Delivery",
+      "contents": [
+        "local shipping feature",
+        "international shipping cards",
+        "payment and address panels"
+      ]
+    },
+    {
+      "section": "Footer",
+      "contents": [
+        "large contact CTA",
+        "brand statement",
+        "page links",
+        "order links",
+        "contact and social links"
+      ]
+    }
+  ],
+  "visual_observations": [
+    "Variation comes from alternating large split compositions, three-column grids, paired panels, photo galleries, forms and a contrasting order-process band.",
+    "Large serif headings, warm light surfaces and narrow patterned side ribbons tie the many different sections together.",
+    "Portfolio and merchandise are presented in separate blocks; catalog cards contain substantially more detail than the earlier Gulzoda image mockups.",
+    "Materials, embroidery close-ups and multiple photographs per product provide depth beyond the first hero image."
+  ],
+  "gulzoda_application": {
+    "status": "reference_review_only; no application implementation or design selection changed",
+    "primary_business": "Kashtachilik",
+    "categories": [
+      "Kiyimlar",
+      "Suzanalar",
+      "Yostiqlar",
+      "Sumkalar",
+      "Aksessuarlar"
+    ],
+    "approved_palette": [
+      "#FBF7F0",
+      "#790D2D",
+      "#B78A45"
+    ],
+    "direction": "Use the rich long-page structure and varied section compositions together with the approved Gulzoda embroidery identity and audited image collection.",
+    "content_rule": "Customer reviews, atelier history/statistics, contact details and delivery promises from Suzani Shop are source-project content, not confirmed Gulzoda facts."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-11-29",
+  "file": "approved-atelier-reference.png",
+  "source_path": "docs/design/gulzoda-hybrid-70-30/01-nafis-butik.png",
+  "source_kind": "approved_generated_website_mockup",
+  "original_generator": "image_gen.imagegen",
+  "usage": "Decorative approved hero artwork and reference emblem, displayed through CSS cropping.",
+  "not_a_real_product_photograph": true,
+  "not_verified_gulzoda_inventory_or_atelier": true,
+  "changes": "Byte-identical copy. No raster crop, retouch, resampling, new generation or other bitmap editing. CSS only reveals selected regions.",
+  "width": 921,
+  "height": 1708,
+  "sha256": "d35213895a01d376721764337942685ae96b87fc15876b3798b3b913b773f4b9",
+  "hero_region": {
+    "x": 359,
+    "y": 107,
+    "width": 562,
+    "height": 291,
+    "mask": "polygon(19.8% 0, 100% 0, 100% 100%, 0 100%)",
+    "mask_purpose": "Exclude the original website heading and buttons to the left of the source photograph's diagonal edge."
+  },
+  "emblem_region": {
+    "x": 55,
+    "y": 0,
+    "width": 91,
+    "height": 87
+  }
+}

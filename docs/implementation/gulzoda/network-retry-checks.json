@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "requestsIntentionallyAborted": 3,
+  "cartPreserved": true,
+  "formPreserved": true,
+  "controlsReenabled": true,
+  "pendingCartMutationsBlocked": true,
+  "unchangedRetryKeyStable": true,
+  "changedPayloadNewKey": true,
+  "localizedError": "Belgilangan maydonlarni tekshirib qayta yuboring.\nJavob olinmadi. Shu so‘rovni qayta yuborishingiz mumkin; takroriy buyurtma yaratilmaydi.",
+  "errors": [],
+  "unexpected": []
+}

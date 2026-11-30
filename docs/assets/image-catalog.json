@@ -1,0 +1,591 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-11-29",
+  "status": "renamed_and_verified",
+  "scope": "Content-based renaming of all existing files in resources/images/about_us and resources/images/items.",
+  "naming": "ASCII Uzbek kebab-case. Exact duplicate copies are preserved with -nusxa suffix.",
+  "primary_business": "Kashtachilik",
+  "categories": [
+    "Kiyimlar",
+    "Suzanalar",
+    "Yostiqlar",
+    "Sumkalar",
+    "Aksessuarlar"
+  ],
+  "reference_audit": {
+    "current_filenames_referenced_by_application": false,
+    "current_resource_folders_referenced_by_application": false,
+    "public_assets": "Existing public/images/home assets and March filenames are separate and were preserved.",
+    "build_sync": "vite.config.js contains no automatic copy from resources/images; no live image URL changes are required for this renaming task."
+  },
+  "folder_note": "Folders are preserved. about_us currently contains product/reference photos, not verified atelier staff/process images.",
+  "source_note": "Existing user-supplied files. Rights and product ownership are not inferred from the folder names.",
+  "files": [
+    {
+      "original_path": "resources/images/about_us/photo_1_2026-11-29_19-07-44.jpg",
+      "path": "resources/images/about_us/yostiq-kashta-va-kok-ikat-ikki-tomon.jpg",
+      "subject_uz": "Yostiqning gulli old tomoni va ko‘k ikat naqshli orqa tomoni",
+      "category": "yostiqlar",
+      "recommended_roles": [
+        "category",
+        "product-reference"
+      ],
+      "notes": "600px wide; mixed embroidery/ikat views. Do not label the ikat side as hand embroidery.",
+      "duplicate_of": null,
+      "width": 600,
+      "height": 302,
+      "format": "JPEG",
+      "bytes": 43117,
+      "sha256": "d85944c5e8614a502526749eb4a94a586818cb72d45245d3bd55b0e7c9f34c9f",
+      "orientation": "landscape"
+    },
+    {
+      "original_path": "resources/images/about_us/photo_2_2026-11-29_19-07-44.jpg",
+      "path": "resources/images/about_us/sumka-krem-anor-gul-kashtali-eshikda.jpg",
+      "subject_uz": "Eshikda osilgan krem rangli, anor va gulli kashta tushirilgan sumka",
+      "category": "sumkalar",
+      "recommended_roles": [
+        "category",
+        "product-reference"
+      ],
+      "notes": "Square natural product photo.",
+      "duplicate_of": null,
+      "width": 1100,
+      "height": 1100,
+      "format": "JPEG",
+      "bytes": 171048,
+      "sha256": "4a46105be6106e37de9994fae96373940991b15236aa86743bd37279963ef924",
+      "orientation": "square"
+    },
+    {
+      "original_path": "resources/images/about_us/photo_3_2026-11-29_19-07-44.jpg",
+      "path": "resources/images/about_us/jaket-och-rang-gul-kashtali-modelda.jpg",
+      "subject_uz": "Model kiygan och rangli, ko‘k va qizg‘ish gul kashtali jaket",
+      "category": "kiyimlar",
+      "recommended_roles": [
+        "category",
+        "product-reference"
+      ],
+      "notes": "Person is an unidentified model, not identified as Gulzoda or an atelier employee.",
+      "duplicate_of": null,
+      "width": 853,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 172338,
+      "sha256": "b0221228fba9feb24264bbf968af94964cf26d148727f1b5e3edbae5b389dcde",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/about_us/photo_4_2026-11-29_19-07-44.jpg",
+      "path": "resources/images/about_us/yostiq-oq-qizil-kok-gul-kashtali-skameykada.jpg",
+      "subject_uz": "Yog‘och skameykadagi oq, qizil va ko‘k gulli kashtali yostiq",
+      "category": "yostiqlar",
+      "recommended_roles": [
+        "category",
+        "product-reference"
+      ],
+      "notes": "Lifestyle product photo.",
+      "duplicate_of": null,
+      "width": 1000,
+      "height": 1181,
+      "format": "JPEG",
+      "bytes": 196392,
+      "sha256": "0878f1fccbed07be75485a832b9eb5c8a19f628c372afad1c4dfa37ea6efbbb1",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/about_us/photo_5_2026-11-29_19-07-44.jpg",
+      "path": "resources/images/about_us/chopon-qora-rangli-gul-kashtali-ilgichda.jpg",
+      "subject_uz": "Ilgichda osilgan qora, rang-barang gul kashtali chopon",
+      "category": "kiyimlar",
+      "recommended_roles": [
+        "category",
+        "product-reference"
+      ],
+      "notes": "Natural hanging garment photo.",
+      "duplicate_of": null,
+      "width": 570,
+      "height": 688,
+      "format": "JPEG",
+      "bytes": 57554,
+      "sha256": "f9127563622bb9f8550dc34b87abe78c3c15619b9b1d68324dab47e87c2e3e92",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/about_us/photo_6_2026-11-29_19-07-44.jpg",
+      "path": "resources/images/about_us/sumka-krem-qizil-kok-gul-kashtali.jpg",
+      "subject_uz": "Krem rangli, qizil va ko‘k gul kashtali mato sumka",
+      "category": "sumkalar",
+      "recommended_roles": [
+        "category",
+        "product-reference"
+      ],
+      "notes": "Square product photo on light background.",
+      "duplicate_of": null,
+      "width": 1140,
+      "height": 1140,
+      "format": "JPEG",
+      "bytes": 239387,
+      "sha256": "8be7a721b570e2cae89941919d8216d65a93ab13a73e265a69c43e8a5f3eb7db",
+      "orientation": "square"
+    },
+    {
+      "original_path": "resources/images/about_us/photo_7_2026-11-29_19-07-44.jpg",
+      "path": "resources/images/about_us/sumka-krem-qizil-gul-kashtali.jpg",
+      "subject_uz": "Oqish krem rangli, qizil gullar va yashil novdalar kashtali sumka",
+      "category": "sumkalar",
+      "recommended_roles": [
+        "category",
+        "product-reference"
+      ],
+      "notes": "Portrait product photo on light background.",
+      "duplicate_of": null,
+      "width": 685,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 110690,
+      "sha256": "5d27bc4d1d6a164559f768db044f7dfc2d2d7566b8b0e7683b952eb9d47070a2",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/about_us/photo_8_2026-11-29_19-07-44.jpg",
+      "path": "resources/images/about_us/yostiq-krem-kok-anor-naqshli-divanda.jpg",
+      "subject_uz": "Divandagi krem rangli, ko‘k doira va anor naqshli yostiq",
+      "category": "yostiqlar",
+      "recommended_roles": [
+        "category",
+        "product-reference"
+      ],
+      "notes": "Low resolution portrait: suitable as small card/reference, not full-width hero.",
+      "duplicate_of": null,
+      "width": 335,
+      "height": 597,
+      "format": "JPEG",
+      "bytes": 37256,
+      "sha256": "8eda187ac276c7487d16643f3fceb8655cf5692414e83b83b103a9f1a9b128db",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/about_us/photo_9_2026-11-29_19-07-44.jpg",
+      "path": "resources/images/about_us/chopon-och-rang-kok-gul-naqshli.jpg",
+      "subject_uz": "Och rangli, yirik ko‘k gul va barg naqshli chopon",
+      "category": "kiyimlar",
+      "recommended_roles": [
+        "category",
+        "product-reference"
+      ],
+      "notes": "Low resolution portrait; neutral naqshli label avoids asserting a fabrication technique.",
+      "duplicate_of": null,
+      "width": 434,
+      "height": 652,
+      "format": "JPEG",
+      "bytes": 43772,
+      "sha256": "fb55eac034a74aa3ffe3cdff54bf3b749900928ff22a5b295726af85fbf27bae",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/about_us/photo_10_2026-11-29_19-07-44.jpg",
+      "path": "resources/images/about_us/yostiqlar-pushti-ikat-divanda.jpg",
+      "subject_uz": "Divandagi pushti, kulrang va sariq ikat naqshli yostiqlar",
+      "category": "yostiqlar",
+      "recommended_roles": [
+        "product-reference"
+      ],
+      "notes": "Visible pattern resembles ikat/print; do not claim hand embroidery without confirmation.",
+      "duplicate_of": null,
+      "width": 600,
+      "height": 800,
+      "format": "JPEG",
+      "bytes": 81486,
+      "sha256": "a49b83ac88d276fee3d0794a99915cddfb76205d5b814d3fad03df06557b65b5",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_3_2026-11-29_19-04-22.jpg",
+      "path": "resources/images/items/suzana-anor-naqshli-yolaklar-toplami.jpg",
+      "subject_uz": "Bir necha anor va gul kashtali uzun yo‘lak va matolar to‘plami",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "collection",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": null,
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 287084,
+      "sha256": "a0519bd7b68c6d187b784d150bf900547b30260c721e30a03e585af145b7faa6",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_3_2026-11-29_19-06-12.jpg",
+      "path": "resources/images/items/suzana-anor-naqshli-yolaklar-toplami-nusxa.jpg",
+      "subject_uz": "Bir necha anor va gul kashtali uzun yo‘lak va matolar to‘plami",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "collection",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": "resources/images/items/suzana-anor-naqshli-yolaklar-toplami.jpg",
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 287084,
+      "sha256": "a0519bd7b68c6d187b784d150bf900547b30260c721e30a03e585af145b7faa6",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_4_2026-11-29_19-04-22.jpg",
+      "path": "resources/images/items/suzana-och-rang-gul-va-qush-naqshli.jpg",
+      "subject_uz": "Och rangli, qizg‘ish gullar va qushlar naqshli suzana",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "floral-birds",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": null,
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 248962,
+      "sha256": "10eea854e7e261443eedb899f77f865d011cf39009c55882168941c89cf21050",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_4_2026-11-29_19-06-12.jpg",
+      "path": "resources/images/items/suzana-och-rang-gul-va-qush-naqshli-nusxa.jpg",
+      "subject_uz": "Och rangli, qizg‘ish gullar va qushlar naqshli suzana",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "floral-birds",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": "resources/images/items/suzana-och-rang-gul-va-qush-naqshli.jpg",
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 248962,
+      "sha256": "10eea854e7e261443eedb899f77f865d011cf39009c55882168941c89cf21050",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_5_2026-11-29_19-04-22.jpg",
+      "path": "resources/images/items/suzana-och-rang-anor-va-gul-naqshli.jpg",
+      "subject_uz": "Och rangli, anor va yirik gulli naqshli suzana",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "pomegranate-floral",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": null,
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 269323,
+      "sha256": "73bf3c7a766df4a0bd6193f4de8f44dcd2d23a72a2bea98e795afa096bc218fb",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_5_2026-11-29_19-06-12.jpg",
+      "path": "resources/images/items/suzana-och-rang-anor-va-gul-naqshli-nusxa.jpg",
+      "subject_uz": "Och rangli, anor va yirik gulli naqshli suzana",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "pomegranate-floral",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": "resources/images/items/suzana-och-rang-anor-va-gul-naqshli.jpg",
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 269323,
+      "sha256": "73bf3c7a766df4a0bd6193f4de8f44dcd2d23a72a2bea98e795afa096bc218fb",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_6_2026-11-29_19-04-22.jpg",
+      "path": "resources/images/items/suzana-daraxt-qush-va-hayvon-naqshli.jpg",
+      "subject_uz": "Daraxt, qushlar, hayvonlar va anor naqshlari tushirilgan katta suzana",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "tree-animals",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": null,
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 370709,
+      "sha256": "9d4cfb1f7f2a4b3a69096738cd8c0726149d98fe9c36cf66f4bcad2c0ded4f1c",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_6_2026-11-29_19-06-12.jpg",
+      "path": "resources/images/items/suzana-daraxt-qush-va-hayvon-naqshli-nusxa.jpg",
+      "subject_uz": "Daraxt, qushlar, hayvonlar va anor naqshlari tushirilgan katta suzana",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "tree-animals",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": "resources/images/items/suzana-daraxt-qush-va-hayvon-naqshli.jpg",
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 370709,
+      "sha256": "9d4cfb1f7f2a4b3a69096738cd8c0726149d98fe9c36cf66f4bcad2c0ded4f1c",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_7_2026-11-29_19-04-22.jpg",
+      "path": "resources/images/items/suzana-romb-va-gul-naqshli-devorda.jpg",
+      "subject_uz": "Oq devorga osilgan, rombsimon bo‘limlar va gullar naqshli suzana",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "diamond-wall",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": null,
+      "width": 1280,
+      "height": 766,
+      "format": "JPEG",
+      "bytes": 168065,
+      "sha256": "3054c91cb7bf8bae271c079d9ff8199a34d3dfdca43e1715348ca5c63034873b",
+      "orientation": "landscape"
+    },
+    {
+      "original_path": "resources/images/items/photo_7_2026-11-29_19-06-12.jpg",
+      "path": "resources/images/items/suzana-romb-va-gul-naqshli-devorda-nusxa.jpg",
+      "subject_uz": "Oq devorga osilgan, rombsimon bo‘limlar va gullar naqshli suzana",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "diamond-wall",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": "resources/images/items/suzana-romb-va-gul-naqshli-devorda.jpg",
+      "width": 1280,
+      "height": 766,
+      "format": "JPEG",
+      "bytes": 168065,
+      "sha256": "3054c91cb7bf8bae271c079d9ff8199a34d3dfdca43e1715348ca5c63034873b",
+      "orientation": "landscape"
+    },
+    {
+      "original_path": "resources/images/items/photo_8_2026-11-29_19-04-22.jpg",
+      "path": "resources/images/items/suzana-anor-va-barg-naqshli-yolak.jpg",
+      "subject_uz": "Anor, barg va gulli naqshli uzun kashtali yo‘lak",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "pomegranate-runner",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": null,
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 282365,
+      "sha256": "3200dc62643db974ec3518bf02708a63b211c31f6e52390fc68be0c0f6fd1f71",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_8_2026-11-29_19-06-12.jpg",
+      "path": "resources/images/items/suzana-anor-va-barg-naqshli-yolak-nusxa.jpg",
+      "subject_uz": "Anor, barg va gulli naqshli uzun kashtali yo‘lak",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "pomegranate-runner",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": "resources/images/items/suzana-anor-va-barg-naqshli-yolak.jpg",
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 282365,
+      "sha256": "3200dc62643db974ec3518bf02708a63b211c31f6e52390fc68be0c0f6fd1f71",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_9_2026-11-29_19-04-22.jpg",
+      "path": "resources/images/items/suzana-gul-qush-va-anor-naqshli-yaqin.jpg",
+      "subject_uz": "Gul, qush va anor kashtali matoning yaqin ko‘rinishi",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "floral-birds-detail",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": null,
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 330576,
+      "sha256": "9db1a2d8b2467a9a97939bd3548c6d68285d44cf120bb647982ee9011162cd48",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_9_2026-11-29_19-06-12.jpg",
+      "path": "resources/images/items/suzana-gul-qush-va-anor-naqshli-yaqin-nusxa.jpg",
+      "subject_uz": "Gul, qush va anor kashtali matoning yaqin ko‘rinishi",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "floral-birds-detail",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": "resources/images/items/suzana-gul-qush-va-anor-naqshli-yaqin.jpg",
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 330576,
+      "sha256": "9db1a2d8b2467a9a97939bd3548c6d68285d44cf120bb647982ee9011162cd48",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_10_2026-11-29_19-04-22.jpg",
+      "path": "resources/images/items/suzana-romb-naqshli-yolak-umumiy.jpg",
+      "subject_uz": "Rombsimon bo‘limlarda gullar va anorlar tushirilgan uzun yo‘lakning umumiy ko‘rinishi",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "diamond-runner",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": null,
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 295230,
+      "sha256": "d89b8d535d41a9cdc619de45f3d1ab8563761ac1560811dd6aae11a70b9b0b78",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_10_2026-11-29_19-06-12.jpg",
+      "path": "resources/images/items/suzana-romb-naqshli-yolak-umumiy-nusxa.jpg",
+      "subject_uz": "Rombsimon bo‘limlarda gullar va anorlar tushirilgan uzun yo‘lakning umumiy ko‘rinishi",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "diamond-runner",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": "resources/images/items/suzana-romb-naqshli-yolak-umumiy.jpg",
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 295230,
+      "sha256": "d89b8d535d41a9cdc619de45f3d1ab8563761ac1560811dd6aae11a70b9b0b78",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_11_2026-11-29_19-04-22.jpg",
+      "path": "resources/images/items/suzana-romb-naqshli-yolak-yaqin.jpg",
+      "subject_uz": "Rombsimon bo‘limlarda gullar va anorlar tushirilgan uzun yo‘lakning yaqin ko‘rinishi",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "diamond-runner",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": null,
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 348759,
+      "sha256": "80fcae436791e3d0c437cfb93bbdadc984a72cf770ba2e4d24db0c8373e2dcdf",
+      "orientation": "portrait"
+    },
+    {
+      "original_path": "resources/images/items/photo_11_2026-11-29_19-06-12.jpg",
+      "path": "resources/images/items/suzana-romb-naqshli-yolak-yaqin-nusxa.jpg",
+      "subject_uz": "Rombsimon bo‘limlarda gullar va anorlar tushirilgan uzun yo‘lakning yaqin ko‘rinishi",
+      "category": "suzanalar",
+      "recommended_roles": [
+        "category",
+        "product",
+        "portfolio"
+      ],
+      "series": "diamond-runner",
+      "notes": "Natural indoor phone photograph. Keep full original; crop only in layout if appropriate.",
+      "duplicate_of": "resources/images/items/suzana-romb-naqshli-yolak-yaqin.jpg",
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 348759,
+      "sha256": "80fcae436791e3d0c437cfb93bbdadc984a72cf770ba2e4d24db0c8373e2dcdf",
+      "orientation": "portrait"
+    }
+  ],
+  "supplemental_sources": "resources/images/references/sources.json",
+  "summary": {
+    "renamed_files": 28,
+    "unique_images": 19,
+    "duplicate_copies_preserved": 9
+  },
+  "supplemental_summary": {
+    "downloaded": 3,
+    "folder": "resources/images/references",
+    "license": "Pexels License",
+    "status": "external_reference_only"
+  },
+  "category_coverage": {
+    "kiyimlar": 3,
+    "suzanalar": 9,
+    "yostiqlar": 4,
+    "sumkalar": 3,
+    "aksessuarlar": 0
+  },
+  "category_coverage_note": "Counts unique user-supplied photographs, not confirmed products. Accessories have one additional stock reference in resources/images/references.",
+  "quality_notes": [
+    "Preserved all supplied images byte-for-byte, including nine exact duplicate copies.",
+    "Photos in about_us show products/reference compositions, not verified workshop/staff.",
+    "Some supplied pillow/garment images are 335-600px wide; use as small references/cards rather than full-width hero images.",
+    "Ikat-pattern pillow imagery is named by visible pattern; hand embroidery is not asserted.",
+    "Supplemental source photos remain separate and carry explicit authors and source/license links."
+  ]
+}

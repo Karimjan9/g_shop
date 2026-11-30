@@ -1,0 +1,56 @@
+{
+  "status": "selected_and_implemented_locally",
+  "selected_on": "2026-11-29",
+  "variant": "Nafis atelye",
+  "main_url": "http://127.0.0.1:8016/",
+  "preview_url": "http://127.0.0.1:8016/design/gulzoda/nafis.html",
+  "laravel_view": "resources/views/index.blade.php",
+  "styles": [
+    "public/design/gulzoda/approved.css",
+    "public/design/gulzoda/selected.css",
+    "public/design/gulzoda/approved-artwork.css"
+  ],
+  "approved_reference": "docs/design/gulzoda-hybrid-70-30/01-nafis-butik.png",
+  "artwork_source": "public/design/gulzoda/assets/approved-artwork-source.json",
+  "artwork_note": "The exact approved generated banner artwork and emblem are shown through CSS crop. The source bitmap is unchanged. This is decorative artwork, not a real catalog product or stock claim.",
+  "catalog_note": "Real photographed products retained. Compatible admin-managed products can bootstrap the catalog. Until then the approved 14 presentation products and five canonical categories remain.",
+  "page_groups": [
+    "Banner and photo composition",
+    "Atelier, gallery and craft process",
+    "Portfolio and featured products",
+    "Five categories, search and filtered catalog",
+    "Cart, order form and steps",
+    "Labeled test testimonials and custom embroidery",
+    "Contact, map, delivery and wide footer"
+  ],
+  "order_behavior": "Order briefs stay on the current device; the frontend does not submit to Laravel or Telegram.",
+  "test_data": [
+    "illustrative prices",
+    "phone and social handles",
+    "test map location and hours",
+    "sample testimonials"
+  ],
+  "validation": {
+    "laravel_suite": {
+      "tests": 10,
+      "assertions": 54,
+      "status": "passed"
+    },
+    "focused_homepage_recheck": {
+      "tests": 3,
+      "assertions": 16,
+      "status": "passed"
+    },
+    "browser": "browser-checks.json",
+    "admin_bootstrap": "passed with absolute image URLs, featured fallback and safe text rendering",
+    "debugbar": "disabled for this storefront only",
+    "javascript_syntax": "passed"
+  },
+  "screenshots": [
+    "desktop-hero.png",
+    "desktop-full.png",
+    "mobile-hero.png",
+    "mobile-full.png"
+  ],
+  "deployment": "Local preview only; remote server and credentials unchanged."
+}

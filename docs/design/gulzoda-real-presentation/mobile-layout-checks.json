@@ -1,0 +1,35 @@
+{
+  "checked_on": "2026-11-29",
+  "reports": [
+    {
+      "id": "nafis",
+      "variant": "1",
+      "width": 390,
+      "overflow": false,
+      "height": 13322,
+      "gallery_height": 510,
+      "visible_gallery_items": 6,
+      "broken_images": 0
+    },
+    {
+      "id": "katalog",
+      "variant": "2",
+      "width": 390,
+      "overflow": false,
+      "height": 13401,
+      "gallery_height": 510,
+      "visible_gallery_items": 6,
+      "broken_images": 0
+    },
+    {
+      "id": "atelye",
+      "variant": "3",
+      "width": 390,
+      "overflow": false,
+      "height": 13494,
+      "gallery_height": 750,
+      "visible_gallery_items": 6,
+      "broken_images": 0
+    }
+  ]
+}

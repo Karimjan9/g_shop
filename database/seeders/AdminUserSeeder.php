@@ -25,10 +25,10 @@ class AdminUserSeeder extends Seeder
         }
 
         $user = User::query()->create([
-            'name' => 'Administrator',
-            'login' => 'admin',
-            'email' => 'admin@suzani-shop.local',
-            'password' => 'admin12345',
+            'name' => config('gulzoda.admin.name'),
+            'login' => config('gulzoda.admin.login'),
+            'email' => config('gulzoda.admin.email'),
+            'password' => config('gulzoda.admin.password'),
         ]);
 
         $user->syncRoles([$adminRole]);

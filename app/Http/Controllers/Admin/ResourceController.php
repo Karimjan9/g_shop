@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Admin\Support\AdminResourceRegistry;
+use App\Models\User;
 use App\Support\Locales;
 use App\Support\UploadedMedia;
 use Illuminate\Database\Eloquent\Builder;
@@ -13,14 +14,31 @@ use Illuminate\Http\UploadedFile;
 use Illuminate\Routing\Controller;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Carbon;
+use Illuminate\Support\Collection;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
+use Illuminate\Validation\Rule;
+use Illuminate\Validation\ValidationException;
 use Illuminate\View\View;
+use Throwable;
 
 class ResourceController extends Controller
 {
+    private array $newMediaPaths = [];
+
+    private array $mediaToDelete = [];
+
     public function index(Request $request, string $resource): View
     {
         $resource = AdminResourceRegistry::find($resource);
+        $filterRules = ['search' => ['nullable', 'string', 'max:255']];
+        foreach ($resource['filters'] as $filter) {
+            $filterRules[$filter['name']] = ['nullable', 'string', 'max:255'];
+            if (($filter['type'] ?? 'text') === 'select') {
+                $filterRules[$filter['name']][] = Rule::in(array_map('strval', array_keys(AdminResourceRegistry::options($filter))));
+            }
+        }
+        $request->validate($filterRules);
         $modelClass = $resource['model'];
         $query = $modelClass::query();
 
@@ -31,6 +49,7 @@ class ResourceController extends Controller
         if (isset($resource['scope']) && is_callable($resource['scope'])) {
             $query = $this->invokeCallback($resource['scope'], [$query, $request]) ?? $query;
         }
+        $canCreate = $resource['create'] && (! ($resource['singleton'] ?? false) || ! (clone $query)->exists());
 
         $this->applySearch($query, $resource, $request->string('search')->toString());
         $this->applyFilters($query, $resource, $request);
@@ -48,13 +67,18 @@ class ResourceController extends Controller
             'pageTitle' => $resource['label'],
             'pageDescription' => $resource['description'],
             'currentPage' => $resource['key'],
+            'canCreate' => $canCreate,
         ]);
     }
 
-    public function create(string $resource): View
+    public function create(string $resource): View|RedirectResponse
     {
         $resource = AdminResourceRegistry::find($resource);
         abort_unless($resource['create'], 404);
+
+        if ($record = $this->existingSingleton($resource)) {
+            return redirect()->to(route('admin.resources.edit', ['resource' => $resource['key'], 'record' => $record->getKey()], false));
+        }
 
         return view('admin.resources.form', [
             'resource' => $resource,
@@ -71,8 +95,12 @@ class ResourceController extends Controller
         $resource = AdminResourceRegistry::find($resource);
         abort_unless($resource['create'], 404);
 
+        if ($this->existingSingleton($resource)) {
+            throw ValidationException::withMessages(['title' => 'Bu bo‘lim mavjud. Mavjud yozuvni tahrirlang.']);
+        }
+
         $modelClass = $resource['model'];
-        $record = new $modelClass();
+        $record = new $modelClass;
 
         return $this->persist($request, $resource, $record, true);
     }
@@ -106,7 +134,10 @@ class ResourceController extends Controller
         abort_unless($resource['delete'], 404);
 
         $record = $this->resolveRecord($resource, $record);
+        $this->protectAdministrator($record, deleting: true);
+        $media = $this->recordMedia($resource, $record);
         $record->delete();
+        $media->each(fn (mixed $path) => $this->deleteManagedMedia($path));
 
         return redirect()
             ->to(route('admin.resources.index', ['resource' => $resource['key']], false))
@@ -115,19 +146,40 @@ class ResourceController extends Controller
 
     private function persist(Request $request, array $resource, Model $record, bool $creating): RedirectResponse
     {
-        $payload = $this->validatedPayload($request, $resource, $record->exists ? $record : null);
+        $this->newMediaPaths = [];
+        $this->mediaToDelete = [];
 
-        $fillableNames = collect(AdminResourceRegistry::fieldNames($resource))
-            ->reject(fn (string $field): bool => in_array($field, ['role'], true))
-            ->values()
-            ->all();
+        try {
+            DB::transaction(function () use ($request, $resource, $record): void {
+                $payload = $this->validatedPayload($request, $resource, $record->exists ? $record : null);
+                $this->protectAdministrator($record, $payload);
 
-        $record->fill(Arr::only($payload, $fillableNames));
-        $record->save();
+                if (array_key_exists('sort_order', $payload) && $payload['sort_order'] === null) {
+                    $payload['sort_order'] = $record->getAttribute('sort_order') ?? 0;
+                }
 
-        if (isset($resource['after_save']) && is_callable($resource['after_save'])) {
-            $this->invokeCallback($resource['after_save'], [$record, $payload, $request]);
+                $fillableNames = collect(array_merge(AdminResourceRegistry::fieldNames($resource), $resource['persist_fields'] ?? []))
+                    ->reject(fn (string $field): bool => $field === 'role')
+                    ->values()->all();
+
+                $record->fill(Arr::only($payload, $fillableNames));
+                $record->save();
+
+                if (isset($resource['after_save']) && is_callable($resource['after_save'])) {
+                    $this->invokeCallback($resource['after_save'], [$record, $payload, $request]);
+                }
+            });
+        } catch (Throwable $exception) {
+            foreach ($this->newMediaPaths as $path) {
+                $this->deleteManagedMedia($path);
+            }
+
+            throw $exception;
         }
+
+        $retained = $this->recordMedia($resource, $record)->all();
+        collect($this->mediaToDelete)->unique()->reject(fn ($path) => in_array($path, $retained, true))
+            ->each(fn ($path) => $this->deleteManagedMedia($path));
 
         return redirect()
             ->to(route('admin.resources.edit', ['resource' => $resource['key'], 'record' => $record->getKey()], false))
@@ -148,6 +200,46 @@ class ResourceController extends Controller
         }
 
         return $query->findOrFail($id);
+    }
+
+    private function existingSingleton(array $resource): ?Model
+    {
+        if (! ($resource['singleton'] ?? false)) {
+            return null;
+        }
+
+        $modelClass = $resource['model'];
+        $query = $modelClass::query();
+        if (isset($resource['scope'])) {
+            $query = $this->invokeCallback($resource['scope'], [$query]) ?? $query;
+        }
+
+        return $query->first();
+    }
+
+    private function protectAdministrator(Model $record, array $payload = [], bool $deleting = false): void
+    {
+        if (! $record instanceof User || ! $record->exists) {
+            return;
+        }
+
+        $removingAdmin = $deleting || (($payload['role'] ?? 'admin') !== 'admin' && $record->hasRole('admin'));
+
+        if (! $removingAdmin) {
+            return;
+        }
+
+        if ($record->getKey() === auth()->id()) {
+            throw ValidationException::withMessages([
+                'role' => 'Joriy admin akkauntini o‘chirish yoki admin huquqini olib tashlash mumkin emas.',
+            ]);
+        }
+
+        if ($record->hasRole('admin') && ! User::role('admin')->whereKeyNot($record->getKey())->exists()) {
+            throw ValidationException::withMessages([
+                'role' => 'Kamida bitta admin akkaunti qolishi kerak.',
+            ]);
+        }
     }
 
     private function formData(array $resource, ?Model $record): array
@@ -215,6 +307,20 @@ class ResourceController extends Controller
             if (($field['type'] ?? 'text') === 'translations') {
                 $rules[$name.'.*'] = ['nullable', 'array'];
                 $rules[$name.'.*.meta'] = ['nullable', 'array'];
+                foreach ($field['fields'] ?? [] as $translationField) {
+                    $rules[$name.'.*.'.$translationField['name']] = ['nullable', 'string', ($translationField['type'] ?? 'text') === 'textarea' ? 'max:10000' : 'max:255'];
+                }
+                foreach ($field['meta_fields'] ?? [] as $translationField) {
+                    $rules[$name.'.*.meta.'.$translationField['name']] = ['nullable', 'string', ($translationField['type'] ?? 'text') === 'textarea' ? 'max:10000' : 'max:255'];
+                }
+            }
+
+            if (($field['type'] ?? 'text') === 'list_items') {
+                $rules[$name.'.*'] = ['array'];
+                $rules[$name.'.*._remove'] = ['nullable', 'boolean'];
+                foreach ($field['fields'] as $childField) {
+                    $rules[$name.'.*.'.$childField['name']] = $childField['rules'];
+                }
             }
         }
 
@@ -233,6 +339,7 @@ class ResourceController extends Controller
                 'images' => $this->storeUploadedImages($request, $record, $name),
                 'json' => blank($data[$name] ?? null) ? [] : json_decode($data[$name], true, 512, JSON_THROW_ON_ERROR),
                 'translations' => $this->cleanTranslations($data[$name] ?? [], $field),
+                'list_items' => $this->prepareListItems($request, $record, $field, $data[$name] ?? []),
                 'array_lines' => collect(preg_split('/\r\n|\r|\n/', (string) ($data[$name] ?? '')))
                     ->map(fn (string $item): string => trim($item))
                     ->filter()
@@ -276,6 +383,68 @@ class ResourceController extends Controller
                 $builder->orWhere($column, 'like', '%'.$search.'%');
             }
         });
+    }
+
+    private function prepareListItems(Request $request, ?Model $record, array $field, array $input): array
+    {
+        $name = $field['name'];
+        $existing = Arr::wrap(data_get($record?->meta, 'items', $field['default_items'] ?? []));
+        $rows = [];
+
+        foreach ($input as $index => $values) {
+            if (filter_var($values['_remove'] ?? false, FILTER_VALIDATE_BOOLEAN)) {
+                continue;
+            }
+
+            $row = [];
+            foreach ($field['fields'] as $child) {
+                $childName = $child['name'];
+                $row[$childName] = $child['type'] === 'image'
+                    ? ($request->file($name.'.'.$index.'.'.$childName) ?? ($existing[$index][$childName] ?? null))
+                    : trim((string) ($values[$childName] ?? ''));
+            }
+
+            if (collect($row)->every(fn (mixed $value): bool => blank($value))) {
+                continue;
+            }
+
+            foreach ($field['fields'] as $child) {
+                if (blank($row[$child['name']])) {
+                    throw ValidationException::withMessages([$name.'.'.$index.'.'.$child['name'] => ($index + 1).'-karta: '.$child['label'].' maydonini to‘ldiring.']);
+                }
+            }
+            $rows[$index] = $row;
+        }
+
+        if ($rows === []) {
+            throw ValidationException::withMessages([$name => 'Kamida bitta to‘liq karta qo‘shing.']);
+        }
+
+        $retained = [];
+        foreach ($rows as $index => &$row) {
+            foreach ($field['fields'] as $child) {
+                if ($child['type'] !== 'image') {
+                    continue;
+                }
+                $key = $child['name'];
+                if ($row[$key] instanceof UploadedFile) {
+                    $row[$key] = $this->storeImageFile($row[$key], $name);
+                }
+                $retained[] = $row[$key];
+            }
+        }
+        unset($row);
+
+        foreach ($existing as $row) {
+            foreach ($field['fields'] as $child) {
+                $path = $child['type'] === 'image' ? ($row[$child['name']] ?? null) : null;
+                if ($path && ! in_array($path, $retained, true)) {
+                    $this->mediaToDelete[] = $path;
+                }
+            }
+        }
+
+        return array_values($rows);
     }
 
     private function cleanTranslations(mixed $translations, array $field): array
@@ -322,6 +491,7 @@ class ResourceController extends Controller
 
             if (($filter['type'] ?? 'text') === 'text') {
                 $query->where($filter['name'], 'like', '%'.$value.'%');
+
                 continue;
             }
 
@@ -342,13 +512,13 @@ class ResourceController extends Controller
 
         if ($request->hasFile($name)) {
             $newPath = $this->storeImageFile($request->file($name), $name);
-            $this->deleteManagedMedia($currentValue);
+            $this->mediaToDelete[] = $currentValue;
 
             return $newPath;
         }
 
         if ($request->boolean($this->clearFieldName($name))) {
-            $this->deleteManagedMedia($currentValue);
+            $this->mediaToDelete[] = $currentValue;
 
             return null;
         }
@@ -365,7 +535,7 @@ class ResourceController extends Controller
 
         if ($request->hasFile($name)) {
             foreach ($existing as $path) {
-                $this->deleteManagedMedia($path);
+                $this->mediaToDelete[] = $path;
             }
 
             return collect(Arr::wrap($request->file($name)))
@@ -377,7 +547,7 @@ class ResourceController extends Controller
 
         if ($request->boolean($this->clearFieldName($name))) {
             foreach ($existing as $path) {
-                $this->deleteManagedMedia($path);
+                $this->mediaToDelete[] = $path;
             }
 
             return [];
@@ -388,12 +558,31 @@ class ResourceController extends Controller
 
     private function storeImageFile(UploadedFile $file, string $name): string
     {
-        return $file->store('admin-uploads/'.$name, 'public');
+        $path = $file->store('admin-uploads/'.$name, 'public');
+        $this->newMediaPaths[] = $path;
+
+        return $path;
+    }
+
+    private function recordMedia(array $resource, Model $record): Collection
+    {
+        return collect(AdminResourceRegistry::fields($resource))->flatMap(function (array $field) use ($record): array {
+            if (in_array($field['type'], ['image', 'images'], true)) {
+                return Arr::wrap($this->currentFieldValue($record, $field['name']));
+            }
+            if ($field['type'] === 'list_items') {
+                return collect(Arr::wrap(data_get($record->meta, 'items', [])))->flatMap(function ($row) use ($field): array {
+                    return collect($field['fields'])->where('type', 'image')->map(fn ($child) => $row[$child['name']] ?? null)->filter()->all();
+                })->all();
+            }
+
+            return [];
+        })->filter()->unique()->values();
     }
 
     private function deleteManagedMedia(mixed $path): void
     {
-        if (! is_string($path) || ! UploadedMedia::isManaged($path)) {
+        if (! is_string($path) || ! UploadedMedia::isManaged($path) || str_contains($path, '..') || str_contains($path, '\\')) {
             return;
         }
 

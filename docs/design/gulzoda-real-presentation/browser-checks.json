@@ -1,0 +1,332 @@
+{
+  "checked_on": "2026-11-29",
+  "reports": [
+    {
+      "variant": "nafis",
+      "http_status": 200,
+      "desktop": {
+        "height": 9591,
+        "overflow": false,
+        "groups": [
+          "1-banner",
+          "2-atelier-gallery-process",
+          "3-portfolio-featured",
+          "4-search-filter-catalog",
+          "5-cart-order-steps",
+          "6-reviews-custom",
+          "7-contact-map-delivery"
+        ],
+        "testimonials": 3,
+        "cards": 14,
+        "categories": [
+          "Kiyimlar",
+          "Suzanalar",
+          "Yostiqlar",
+          "Sumkalar",
+          "Aksessuarlar"
+        ],
+        "broken": [],
+        "sections": [
+          {
+            "id": "bosh-sahifa",
+            "title": "Kashtali liboslar\nva nafis buyumlar"
+          },
+          {
+            "id": "atelye",
+            "title": "Atelye haqida"
+          },
+          {
+            "id": "kashta-jarayoni",
+            "title": "Kashta jarayoni"
+          },
+          {
+            "id": "ishlarimiz",
+            "title": "Ishlarimiz"
+          },
+          {
+            "id": "tanlanganlar",
+            "title": "Saralangan mahsulotlar"
+          },
+          {
+            "id": "katalog",
+            "title": "Katalog"
+          },
+          {
+            "id": "jarayon",
+            "title": "Buyurtma bosqichlari"
+          },
+          {
+            "id": "buyurtma",
+            "title": "Savat va buyurtma tafsilotlari"
+          },
+          {
+            "id": "mijoz-fikrlari",
+            "title": "Mijoz fikrlari"
+          },
+          {
+            "id": "maxsus-kashta",
+            "title": "Maxsus kashta buyurtmasi"
+          },
+          {
+            "id": "savollar",
+            "title": "Tanlashdan oldin"
+          },
+          {
+            "id": "aloqa",
+            "title": "Aloqa va manzil"
+          },
+          {
+            "id": "yetkazish",
+            "title": "Yetkazib berish"
+          }
+        ]
+      },
+      "mobile": {
+        "width": 390,
+        "overflow": false
+      },
+      "checks": [
+        "all seven groups",
+        "five categories",
+        "search",
+        "empty state/reset",
+        "sort",
+        "price filter",
+        "favorites",
+        "product dialog",
+        "photo next",
+        "lightbox/escape",
+        "cart/quantity/total",
+        "local order brief",
+        "text download",
+        "cart persistence",
+        "mobile menu",
+        "three labeled sample testimonials",
+        "local review and HTML escaping",
+        "demo contact dialog",
+        "OpenStreetMap tile loading"
+      ],
+      "download_name": "gulzoda-GZ-6051869.txt",
+      "page_errors": [],
+      "missing_assets": []
+    },
+    {
+      "variant": "katalog",
+      "http_status": 200,
+      "desktop": {
+        "height": 9322,
+        "overflow": false,
+        "groups": [
+          "1-banner",
+          "4-search-filter-catalog",
+          "3-portfolio-featured",
+          "2-atelier-gallery-process",
+          "5-cart-order-steps",
+          "6-reviews-custom",
+          "7-contact-map-delivery"
+        ],
+        "testimonials": 3,
+        "cards": 14,
+        "categories": [
+          "Kiyimlar",
+          "Suzanalar",
+          "Yostiqlar",
+          "Sumkalar",
+          "Aksessuarlar"
+        ],
+        "broken": [],
+        "sections": [
+          {
+            "id": "bosh-sahifa",
+            "title": "Milliy naqshlar.\nSizga mos tanlov."
+          },
+          {
+            "id": "katalog",
+            "title": "Katalog"
+          },
+          {
+            "id": "tanlanganlar",
+            "title": "Saralangan mahsulotlar"
+          },
+          {
+            "id": "ishlarimiz",
+            "title": "Ishlarimiz"
+          },
+          {
+            "id": "atelye",
+            "title": "Atelye haqida"
+          },
+          {
+            "id": "kashta-jarayoni",
+            "title": "Kashta jarayoni"
+          },
+          {
+            "id": "jarayon",
+            "title": "Buyurtma bosqichlari"
+          },
+          {
+            "id": "buyurtma",
+            "title": "Savat va buyurtma tafsilotlari"
+          },
+          {
+            "id": "mijoz-fikrlari",
+            "title": "Mijoz fikrlari"
+          },
+          {
+            "id": "maxsus-kashta",
+            "title": "Maxsus kashta buyurtmasi"
+          },
+          {
+            "id": "savollar",
+            "title": "Tanlashdan oldin"
+          },
+          {
+            "id": "aloqa",
+            "title": "Aloqa va manzil"
+          },
+          {
+            "id": "yetkazish",
+            "title": "Yetkazib berish"
+          }
+        ]
+      },
+      "mobile": {
+        "width": 390,
+        "overflow": false
+      },
+      "checks": [
+        "all seven groups",
+        "five categories",
+        "search",
+        "empty state/reset",
+        "sort",
+        "price filter",
+        "favorites",
+        "product dialog",
+        "photo next",
+        "lightbox/escape",
+        "cart/quantity/total",
+        "local order brief",
+        "text download",
+        "cart persistence",
+        "mobile menu",
+        "three labeled sample testimonials",
+        "local review and HTML escaping",
+        "demo contact dialog",
+        "OpenStreetMap tile loading"
+      ],
+      "download_name": "gulzoda-GZ-6076264.txt",
+      "page_errors": [],
+      "missing_assets": []
+    },
+    {
+      "variant": "atelye",
+      "http_status": 200,
+      "desktop": {
+        "height": 9962,
+        "overflow": false,
+        "groups": [
+          "1-banner",
+          "2-atelier-gallery-process",
+          "3-portfolio-featured",
+          "4-search-filter-catalog",
+          "6-reviews-custom",
+          "5-cart-order-steps",
+          "7-contact-map-delivery"
+        ],
+        "testimonials": 3,
+        "cards": 14,
+        "categories": [
+          "Kiyimlar",
+          "Suzanalar",
+          "Yostiqlar",
+          "Sumkalar",
+          "Aksessuarlar"
+        ],
+        "broken": [],
+        "sections": [
+          {
+            "id": "bosh-sahifa",
+            "title": "Har bir kashtada\nnafislik bor."
+          },
+          {
+            "id": "atelye",
+            "title": "Atelye haqida"
+          },
+          {
+            "id": "kashta-jarayoni",
+            "title": "Kashta jarayoni"
+          },
+          {
+            "id": "ishlarimiz",
+            "title": "Ishlarimiz"
+          },
+          {
+            "id": "tanlanganlar",
+            "title": "Saralangan mahsulotlar"
+          },
+          {
+            "id": "katalog",
+            "title": "Katalog"
+          },
+          {
+            "id": "mijoz-fikrlari",
+            "title": "Mijoz fikrlari"
+          },
+          {
+            "id": "maxsus-kashta",
+            "title": "Maxsus kashta buyurtmasi"
+          },
+          {
+            "id": "savollar",
+            "title": "Tanlashdan oldin"
+          },
+          {
+            "id": "jarayon",
+            "title": "Buyurtma bosqichlari"
+          },
+          {
+            "id": "buyurtma",
+            "title": "Savat va buyurtma tafsilotlari"
+          },
+          {
+            "id": "aloqa",
+            "title": "Aloqa va manzil"
+          },
+          {
+            "id": "yetkazish",
+            "title": "Yetkazib berish"
+          }
+        ]
+      },
+      "mobile": {
+        "width": 390,
+        "overflow": false
+      },
+      "checks": [
+        "all seven groups",
+        "five categories",
+        "search",
+        "empty state/reset",
+        "sort",
+        "price filter",
+        "favorites",
+        "product dialog",
+        "photo next",
+        "lightbox/escape",
+        "cart/quantity/total",
+        "local order brief",
+        "text download",
+        "cart persistence",
+        "mobile menu",
+        "three labeled sample testimonials",
+        "local review and HTML escaping",
+        "demo contact dialog",
+        "OpenStreetMap tile loading"
+      ],
+      "download_name": "gulzoda-GZ-6114649.txt",
+      "page_errors": [],
+      "missing_assets": []
+    }
+  ]
+}

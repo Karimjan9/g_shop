@@ -17,6 +17,7 @@ class Feedback extends Model
         'city',
         'content',
         'rating',
+        'category_slug',
         'is_approved',
         'is_featured',
         'admin_notes',

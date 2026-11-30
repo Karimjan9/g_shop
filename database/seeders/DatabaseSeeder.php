@@ -16,10 +16,7 @@ class DatabaseSeeder extends Seeder
     {
         $this->call([
             AdminUserSeeder::class,
-            CategorySeeder::class,
-            ProductSeeder::class,
-            PortfolioItemSeeder::class,
-            ContentBlockSeeder::class,
+            GulzodaCatalogSeeder::class,
         ]);
     }
 }

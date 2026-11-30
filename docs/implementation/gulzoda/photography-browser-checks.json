@@ -1,0 +1,70 @@
+{
+  "checks": [
+    "Three managed craft photo cards",
+    "New image used: chambarakda-kashta-tikish-qollar.jpg",
+    "New image used: gulli-xoch-kashta-tagliklar-va-qaychi.jpg",
+    "New image used: qolda-gul-kashtalash-jarayoni.jpg",
+    "New image used: rangli-kashta-iplar-qutisi.jpg",
+    "No new stock claimed from process photos",
+    "Craft photo enlarges with its semantic caption",
+    "All seven source photographs are credited",
+    "No JavaScript errors"
+  ],
+  "layouts": [
+    {
+      "locale": "uz",
+      "width": 390,
+      "scrollWidth": 390,
+      "broken": []
+    },
+    {
+      "locale": "uz",
+      "width": 768,
+      "scrollWidth": 768,
+      "broken": []
+    },
+    {
+      "locale": "uz",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "broken": []
+    },
+    {
+      "locale": "ru",
+      "width": 390,
+      "scrollWidth": 390,
+      "broken": []
+    },
+    {
+      "locale": "ru",
+      "width": 768,
+      "scrollWidth": 768,
+      "broken": []
+    },
+    {
+      "locale": "ru",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "broken": []
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "scrollWidth": 390,
+      "broken": []
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "scrollWidth": 768,
+      "broken": []
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "broken": []
+    }
+  ],
+  "errors": []
+}

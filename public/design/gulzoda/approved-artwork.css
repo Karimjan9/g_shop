@@ -1,0 +1,78 @@
+/* Approved decorative artwork, displayed without changing the source bitmap.
+   Coordinates and provenance: assets/approved-artwork-source.json.
+   Set --approved-art-height (or an explicit height) on the outer element.
+   The nested crop uses cover sizing. Its diagonal mask excludes all baked UI.
+*/
+.approved-hero-art {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: var(--approved-art-height, 400px);
+  min-height: var(--approved-art-min-height, 0);
+  overflow: hidden;
+  isolation: isolate;
+  container-type: size;
+  background: var(--approved-art-background, #fbf7f0);
+}
+
+.approved-hero-art__crop {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100%, calc(var(--approved-art-height, 400px) * 562 / 291));
+  width: max(100cqw, calc(100cqh * 562 / 291));
+  aspect-ratio: 562 / 291;
+  overflow: hidden;
+  transform: translate(-50%, -50%);
+  clip-path: polygon(19.8% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.approved-hero-art__crop > img {
+  position: absolute;
+  inset: auto;
+  top: calc(-100% * 107 / 291);
+  left: calc(-100% * 359 / 562);
+  display: block;
+  width: calc(100% * 921 / 562);
+  height: calc(100% * 1708 / 291);
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: fill;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Exact small emblem from the same approved design reference. */
+.approved-brand-art {
+  position: relative;
+  display: inline-block;
+  flex: 0 0 auto;
+  width: var(--approved-brand-width, 76px);
+  aspect-ratio: 91 / 87;
+  overflow: hidden;
+  vertical-align: middle;
+  isolation: isolate;
+}
+
+.approved-brand-art > img {
+  position: absolute;
+  inset: auto;
+  top: 0;
+  left: calc(-100% * 55 / 91);
+  display: block;
+  width: calc(100% * 921 / 91);
+  height: calc(100% * 1708 / 87);
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: fill;
+  pointer-events: none;
+  user-select: none;
+}
