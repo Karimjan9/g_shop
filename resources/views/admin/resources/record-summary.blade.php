@@ -22,7 +22,18 @@
                                 <p class="mt-1 text-xs text-stone-400">{{ $item->category_label }}</p>
                             </td>
                             <td>
-                                {{ collect([$item->material, $item->size, $item->color])->filter()->join(' · ') ?: '—' }}
+                                @php($selectedOptions = is_array($item->selected_options) ? $item->selected_options : [])
+                                @if ($selectedOptions !== [])
+                                    <dl class="admin-order-options" aria-label="Xaridor tanlagan variantlar">
+                                        @foreach (['material' => 'Material', 'size' => 'O‘lcham', 'color' => 'Rang', 'method' => 'Bajarish usuli'] as $optionGroup => $optionLabel)
+                                            @if (is_string($selectedOptions[$optionGroup]['label'] ?? null))
+                                                <div><dt>{{ $optionLabel }}:</dt><dd>{{ $selectedOptions[$optionGroup]['label'] }}</dd></div>
+                                            @endif
+                                        @endforeach
+                                    </dl>
+                                @else
+                                    {{ collect([$item->material, $item->size, $item->color])->filter()->join(' · ') ?: '—' }}
+                                @endif
                                 @if ($item->availability)<p class="mt-1 text-xs text-stone-400">{{ $item->availability }}{{ $item->lead_time ? ' · '.$item->lead_time : '' }}</p>@endif
                             </td>
                             <td>{{ number_format((float) $item->unit_price, 0, '.', ' ') }} so‘m</td>

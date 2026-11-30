@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-30",
+  "preview": "http://127.0.0.1:8016/",
+  "purpose": "Separate checkout from public feedback and give each form a layout suited to its task.",
+  "section_sequence": ["bosh-sahifa", "atelye", "kashta-jarayoni", "ishlarimiz", "tanlanganlar", "katalog", "jarayon", "buyurtma", "maxsus-kashta", "savollar", "aloqa", "yetkazish", "mijoz-fikrlari"],
+  "page_groups": 7,
+  "checkout": {
+    "layout": "Dedicated cart summary and grouped contact, delivery and order-note fields.",
+    "modes": "Catalogue order, custom embroidery and consultation retain their existing request types. Custom fields are enabled only for custom orders; consultation shows contacts and an optional question.",
+    "summary": "Sticky on desktop; stacked on mobile. Custom and consultation modes show relevant inquiry guidance instead of the cart."
+  },
+  "feedback": {
+    "layout": "Testimonials and one compact feedback form are the last homepage section, immediately above the footer, as requested in the later placement update.",
+    "rating": "Five native keyboard-operable radio stars; one rating value, live caption and correct reset after submission.",
+    "fields": "Name, category, optional city and a neutral review text field; publication follows moderation.",
+    "placement_followup": "1440px and 390px browser checks confirm a single reviews section and form directly above the footer, seven page groups, no section overflow or JavaScript errors, and working four-star selection. No business POSTs. Evidence: .codex/reviews-position/."
+  },
+  "implementation": ["public/storefront/forms.js", "public/storefront/forms-layout.css", "public/storefront/gulzoda.js", "public/storefront/i18n.js"],
+  "checks": {
+    "php": {"passed": 20, "assertions": 162, "scope": "Homepage, catalogue order, custom inquiry and feedback submission tests; isolated SQLite."},
+    "root_browser": {"widths": [320, 390, 768, 1440], "form_overflow": 0, "javascript_errors": 0, "rating_serialization": "4 selected stars submit one rating value of 4."},
+    "independent_browser": {"passed": 32, "combinations": ["uz/390", "uz/1440", "ru/390", "en/1440"], "javascript_errors": 0, "mocked_responses": 24, "actual_business_posts": 0, "scope": "Section separation, unique IDs, stars and keyboard, reset, validation recovery, canonical receipt, custom request with reference metadata and consultation field exclusion."},
+    "syntax": "Node syntax checks passed for the storefront, form rendering and translation modules.",
+    "evidence": ".codex/forms-layout/"
+  },
+  "data_changes": "No business database records, photographs, pricing, server or deployment settings changed."
+}

@@ -19,7 +19,7 @@ const demoProducts = [
   {id:'GZ-103',name:'Ko‘k naqshli chopon',category:'kiyimlar',price:820000,images:['chopon-och-rang-kok-gul-naqshli.jpg'],description:'Och rang matoda yirik ko‘k gullar va barglardan tuzilgan uzun chopon.'},
   {id:'GZ-204',name:'Romb naqshli devor suzanasi',category:'suzanalar',price:1980000,images:['suzana-romb-va-gul-naqshli-devorda.jpg'],description:'Rombsimon bo‘limlar, yirik gul medalyonlari va naqshli hoshiyadan iborat devor bezagi.'},
   {id:'GZ-403',name:'Qizil gulli kashtali sumka',category:'sumkalar',price:295000,images:['sumka-krem-qizil-gul-kashtali.jpg'],description:'Qizil gullar va yashil novdalar bilan bezatilgan och rangli mato sumka.'},
-  {id:'GZ-205',name:'Kashtali uzun yo‘lak',category:'suzanalar',price:990000,images:['suzana-romb-naqshli-yolak-umumiy.jpg','suzana-romb-naqshli-yolak-yaqin.jpg'],description:'Uzun shakldagi kashtali matoda gul va anorli rombsimon kompozitsiya. Ikki yaqin ko‘rinishda ko‘ring.'}
+  {id:'GZ-205',name:'Romb va anor naqshli kashtali mato',category:'suzanalar',price:990000,images:['suzana-romb-naqshli-yolak-umumiy.jpg','suzana-romb-naqshli-yolak-yaqin.jpg'],description:'Och rangli to‘rtburchak matoda rombsimon bo‘limlar, gul va anor naqshlari hamda kashtali hoshiya. Suratlarda matoning umumiy va yaqin ko‘rinishlari berilgan.'}
 ];
 // Only a server-provided Gulzoda collection can replace the presentation products.
 const suppliedProducts = Array.isArray(globalThis.GULZODA_CATALOG_PRODUCTS) ? globalThis.GULZODA_CATALOG_PRODUCTS : [];

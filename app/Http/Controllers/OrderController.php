@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\Order;
 use App\Models\Product;
 use App\Support\CustomerContact;
+use App\Support\ProductOptions;
 use App\Support\SubmissionKey;
 use Illuminate\Database\QueryException;
 use Illuminate\Http\JsonResponse;
@@ -26,17 +27,42 @@ class OrderController extends Controller
             'address' => ['nullable', 'string', 'max:255'],
             'notes' => ['nullable', 'string', 'max:2000'],
             'items' => ['required', 'array', 'min:1', 'max:50'],
-            'items.*.id' => ['required', 'integer', 'min:1', 'distinct'],
+            'items.*.id' => ['required', 'integer', 'min:1'],
             'items.*.quantity' => ['required', 'integer', 'min:1', 'max:99'],
-        ], trans('storefront.validation'), trans('storefront.attributes'));
+            'items.*.options' => ['sometimes', 'array:material,size,color,method', 'max:4'],
+            'items.*.options.*' => ['required', 'string', 'max:64', 'regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/D'],
+        ], [
+            ...trans('storefront.validation'),
+            'items.*.options.array' => trans('storefront.options_invalid'),
+            'items.*.options.*.regex' => trans('storefront.options_invalid'),
+        ], trans('storefront.attributes'));
 
         $validated['phone'] = CustomerContact::normalizePhone($validated['phone']);
-        $validated['items'] = array_map(fn (array $item): array => [
-            'id' => (int) $item['id'],
-            'quantity' => (int) $item['quantity'],
-        ], $validated['items']);
+        $validated['items'] = array_map(function (array $item): array {
+            $normalized = ['id' => (int) $item['id'], 'quantity' => (int) $item['quantity']];
+            if (! empty($item['options'])) {
+                ksort($item['options']);
+                $normalized['options'] = $item['options'];
+            }
+
+            return $normalized;
+        }, $validated['items']);
+        $seenLines = [];
+        foreach ($validated['items'] as $index => $item) {
+            $lineKey = $item['id'].'|'.json_encode($item['options'] ?? [], JSON_THROW_ON_ERROR);
+            if (isset($seenLines[$lineKey])) {
+                throw ValidationException::withMessages([
+                    "items.$index.id" => trans('storefront.options_duplicate'),
+                    'items.'.$seenLines[$lineKey].'.id' => trans('storefront.options_duplicate'),
+                ]);
+            }
+            $seenLines[$lineKey] = $index;
+        }
         $fingerprintPayload = $validated;
-        usort($fingerprintPayload['items'], fn (array $a, array $b): int => $a['id'] <=> $b['id']);
+        usort($fingerprintPayload['items'], fn (array $a, array $b): int => ($a['id'] <=> $b['id']) ?: strcmp(
+            json_encode($a['options'] ?? [], JSON_THROW_ON_ERROR),
+            json_encode($b['options'] ?? [], JSON_THROW_ON_ERROR),
+        ));
         $key = $validated['client_request_id'] ?? null;
         $hash = SubmissionKey::fingerprint($fingerprintPayload);
 
@@ -54,6 +80,10 @@ class OrderController extends Controller
                     ->keyBy('id');
 
                 $snapshots = [];
+                $productQuantities = [];
+                foreach ($validated['items'] as $item) {
+                    $productQuantities[$item['id']] = ($productQuantities[$item['id']] ?? 0) + $item['quantity'];
+                }
 
                 foreach ($validated['items'] as $index => $item) {
                     $product = $products->get((int) $item['id']);
@@ -66,13 +96,22 @@ class OrderController extends Controller
                     }
 
                     $quantity = (int) $item['quantity'];
+                    $aggregateQuantity = $productQuantities[$product->id];
                     $madeToOrder = $product->is_made_to_order || $product->availability_mode === Product::AVAILABILITY_MADE_TO_ORDER;
 
-                    if (! $madeToOrder && ($product->stock_status === Product::STOCK_OUT || $quantity > $product->stock_quantity)) {
+                    if ($aggregateQuantity > 99) {
+                        throw ValidationException::withMessages([
+                            "items.$index.quantity" => trans('storefront.quantity_limit'),
+                        ]);
+                    }
+
+                    if (! $madeToOrder && ($product->stock_status === Product::STOCK_OUT || $aggregateQuantity > $product->stock_quantity)) {
                         throw ValidationException::withMessages([
                             "items.$index.quantity" => trans('storefront.quantity_unavailable'),
                         ]);
                     }
+
+                    $selectedOptions = ProductOptions::selection($product, $item['options'] ?? [], "items.$index.options");
 
                     $images = array_values(array_unique(array_filter(array_merge(
                         [$product->main_image],
@@ -86,9 +125,10 @@ class OrderController extends Controller
                         'image_label' => 'Asosiy surat',
                         'short_description' => $product->short_description,
                         'full_description' => $product->full_description,
-                        'material' => $product->material,
-                        'size' => $product->size,
-                        'color' => $product->color,
+                        'material' => $selectedOptions['material']['label'] ?? $product->material,
+                        'size' => $selectedOptions['size']['label'] ?? $product->size,
+                        'color' => $selectedOptions['color']['label'] ?? $product->color,
+                        'selected_options' => $selectedOptions,
                         'availability' => $madeToOrder ? 'Buyurtma asosida' : 'Mavjud',
                         'lead_time' => $product->production_time,
                         'images' => $images,
@@ -148,6 +188,7 @@ class OrderController extends Controller
                 'quantity' => (int) $item->quantity,
                 'price' => (int) $item->unit_price,
                 'total' => (int) $item->total_price,
+                'selected_options' => (object) ($item->selected_options ?? []),
             ])->values(),
         ], $status);
     }

@@ -5,8 +5,10 @@ import '../scss/workspace.scss';
 import '../scss/login.scss';
 import { Livewire, Alpine } from '../../vendor/livewire/livewire/dist/livewire.esm';
 import { initDropdowns } from 'flowbite';
+import { productVariantEditor } from './admin/product-variants';
 
 window.Alpine = Alpine;
+Alpine.data('productVariantEditor', productVariantEditor);
 Livewire.start();
 
 let adminSwiperDependenciesPromise;

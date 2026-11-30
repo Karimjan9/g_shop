@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-30",
+  "preview": "http://127.0.0.1:8016/",
+  "purpose": "Give long translated hero copy more room and prevent any text or button from covering the photograph.",
+  "findings": {
+    "runtime_baseline": "Fresh RU/EN root pages passed the previous alignment fix, with no measured overlap.",
+    "historical_preview_baseline": "Nafis loaded only the older selected styles, leaving the copy and media boxes overlapping by about 173px. The prototype itself remains Uzbek-only.",
+    "cache": "The runtime hero stylesheet had an unversioned import. It now loads directly with its own filemtime query. The static Nafis page also links the current stylesheet with an updated version."
+  },
+  "implementation": {
+    "layout": "Real CSS grid tracks: 52% for copy and 48% for media after the 24px gap. Media uses normal relative positioning and stretches to the row instead of overlapping an absolute column.",
+    "copy": "Wider title column, wrapping within its track, content-driven height and usable wrapped actions.",
+    "alignment": "Hero and category row retain identical responsive container edges.",
+    "mobile": "A single column places the photograph below the copy, with its existing 300px height.",
+    "artwork": "The approved image and its source crop coordinates were preserved.",
+    "files": ["public/storefront/hero-layout.css", "public/storefront/gulzoda.css", "resources/views/index.blade.php", "public/design/gulzoda/nafis.html"]
+  },
+  "verification": {
+    "php": {"passed": 3, "assertions": 20, "scope": "SelectedHomepageTest, isolated SQLite."},
+    "browser": {
+      "passed": 10,
+      "combinations": "RU and EN sessions: root at 1440, 1024 and 390px; Nafis at 1440 and 1024px. Nafis intentionally retains its existing Uzbek prototype content.",
+      "desktop_separation": "Copy and every child, including heading, description and both actions, end at least 20px before the media box; measured minimum gap is 24px.",
+      "container_edges": "Hero and category edges match exactly.",
+      "javascript_errors": 0,
+      "business_posts": 0,
+      "screenshots": "Root EN1440 and RU1024 were visually reviewed; the approved image and all five category photographs loaded."
+    },
+    "syntax": "git diff --check passed.",
+    "evidence": ".codex/hero-no-overlap/baseline.json and final.json"
+  },
+  "data_scope": "No business records, catalogue prices, image files, server settings or deployment configuration changed."
+}

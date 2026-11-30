@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-30",
+  "preview": "http://127.0.0.1:8016/#savollar",
+  "purpose": "Replace short FAQ replies with practical, readable guidance after reviewing similar embroidered-textile stores.",
+  "research": "docs/content/gulzoda-faq/references.json",
+  "content": {
+    "locales": ["uz", "ru", "en"],
+    "questions_per_locale": 8,
+    "paragraphs_per_answer": 2,
+    "topics": ["Ordering from the catalogue", "Adapting a reference pattern", "Material, size and colour", "Production schedule", "Prices and payment arrangements", "Delivery and collection", "Product-specific care", "Requesting changes or cancellation"],
+    "management": "The existing admin FAQ editor continues to manage questions, answers, translations and visibility. New installations receive the expanded defaults."
+  },
+  "presentation": {
+    "question_font_px": {"desktop": 18, "tablet_and_phone": 17},
+    "answer_font_px": 16,
+    "answer_line_height": 1.85,
+    "interaction": "The first answer is initially open. Native details and summary preserve keyboard operation and allow several answers to remain open.",
+    "layout": "Two columns on desktop, one column on small screens, with an introduction and a consultation link using the existing form flow.",
+    "rendering": "Plain answer text is escaped and separated into actual paragraph elements. Hiding the FAQ also removes its footer anchor."
+  },
+  "local_data_update": {
+    "database": "gulzoda_shop",
+    "block": "gulzoda-faq",
+    "guard": "A transaction compared each locale with the saved previous default before replacing it; any managed content would be preserved.",
+    "updated_locales": ["uz", "ru", "en"],
+    "other_block_fields_preserved": true,
+    "backup": ".codex/faq-copy/before.json"
+  },
+  "checks": {
+    "php": {"passed": 30, "assertions": 358, "scope": "GulzodaStorefrontTest and AdminPageContentTest; isolated SQLite."},
+    "browser": {
+      "passed": 11,
+      "combinations": ["uz/320", "uz/390", "uz/768", "uz/1440", "ru/390", "ru/1440", "en/390", "en/1440"],
+      "scope": "Eight entries, substantial paragraphs, readable typography, wrapping, no section overflow, valid anchors, first-open state, click and keyboard interaction, consultation flow and admin visibility.",
+      "javascript_errors": 0,
+      "writing_requests": 0
+    },
+    "syntax": "FAQ PHP files and storefront JavaScript syntax passed; git diff --check passed.",
+    "evidence": ".codex/faq-copy/"
+  },
+  "scope": "Only FAQ copy, presentation and its existing local content block changed in this task. No order, customer, product, photograph, price or deployment settings changed."
+}

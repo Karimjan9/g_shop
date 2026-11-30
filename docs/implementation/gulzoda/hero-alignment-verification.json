@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-30",
+  "followup": "docs/implementation/gulzoda/hero-no-overlap-verification.json supersedes the initial 44/56 positioning below with a separate 52/48 grid and versioned CSS links on both preview URLs.",
+  "preview": "http://127.0.0.1:8016/#bosh-sahifa",
+  "purpose": "Align the chosen hero banner with the category row and keep translated copy clear of the photograph.",
+  "cause": "The prototype hero used a 1440px container while the category row used 1240px. The hero copy also reapplied the viewport's outside margin as internal padding, and its width overlapped the absolutely positioned media.",
+  "implementation": {
+    "files": ["public/storefront/hero-layout.css", "public/storefront/gulzoda.css"],
+    "container": "The hero now follows the category row's 1240px maximum width and the same 64px, 40px and 32px total responsive gutters.",
+    "copy": "Removed the repeated left offset, reserved a separate 44% desktop copy column with 24px right padding and constrained title and action widths. Height remains content-driven.",
+    "media": "The 56% desktop media column retains a diagonal edge. Mobile content and media use the full shared container width.",
+    "typography": "Adjusted desktop title sizing to fit the translated content; retained the existing mobile title scale.",
+    "narrow_screen_followup": "The 320px Russian check also exposed a pre-existing process-grid min-content overflow. Mobile process columns now use minmax(0,1fr), and their text wraps inside each card."
+  },
+  "root_measurement": {
+    "locale": "ru",
+    "viewport_width": 1550,
+    "before": {"hero_left": 55, "hero_right": 1495, "category_left": 155, "category_right": 1395, "copy_text_left": 210},
+    "after": {"hero_left": 155, "hero_right": 1395, "category_left": 155, "category_right": 1395, "copy_text_left": 155, "title_right": 676.6, "media_left": 700.6},
+    "result": "Both container edges match exactly and the Russian text stays inside its own column."
+  },
+  "verification": {
+    "browser_report": ".codex/hero-alignment/qa.json",
+    "browser": {
+      "unique_cases": 13,
+      "combinations": ["uz/1440", "uz/390", "ru/1440", "ru/390", "en/1440", "en/390", "uz/1024", "ru/1024", "uz/768", "ru/768", "uz/320", "ru/320", "ru/1550"],
+      "alignment": "All 13 cases have matching hero and category container edges; translated text and buttons remain in their own column.",
+      "initial_result": "12 complete passes. RU320 passed the hero checks but revealed the separate process-grid overflow.",
+      "followup": "Three targeted checks passed after fixing that overflow: RU320, RU390 and UZ320. Document width matches viewport width, both container-edge deltas are zero, and process titles remain inside their cards.",
+      "followup_report": ".codex/hero-alignment/followup.json",
+      "javascript_errors": 0,
+      "business_posts": 0,
+      "artwork": "Original and public approved artwork hashes match their provenance. All five category photographs loaded before final screenshots."
+    },
+    "syntax": "git diff --check passed.",
+    "scope": "CSS-only runtime change; no PHP, JavaScript behavior, database records, artwork bitmap or historical prototypes changed."
+  }
+}

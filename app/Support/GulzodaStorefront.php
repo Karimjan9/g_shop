@@ -12,6 +12,7 @@ use Illuminate\Support\Arr;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
+use Illuminate\Validation\ValidationException;
 
 class GulzodaStorefront
 {
@@ -62,6 +63,12 @@ class GulzodaStorefront
 
                 $madeToOrder = $product->is_made_to_order || $product->availability_mode === Product::AVAILABILITY_MADE_TO_ORDER;
 
+                try {
+                    $variantOptions = ProductOptions::groups($product, $locale);
+                } catch (ValidationException) {
+                    return null;
+                }
+
                 return [
                     'id' => (string) $product->getKey(), 'sku' => $product->sku,
                     'name' => $product->translated('name', $locale),
@@ -78,6 +85,7 @@ class GulzodaStorefront
                     'size' => $product->translated('size', $locale, ''),
                     'color' => $product->translated('color', $locale, ''),
                     'method' => $product->translated('craftsmanship_method', $locale, ''),
+                    'variant_options' => $variantOptions,
                     'lead_time' => $product->translated('production_time', $locale, ''),
                     'stock_quantity' => (int) $product->stock_quantity,
                     'stock_status' => $product->stock_status,

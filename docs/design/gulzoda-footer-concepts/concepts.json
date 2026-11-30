@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-30",
+  "purpose": "Three working footer concepts for the user to compare before choosing the main site's footer.",
+  "gallery": "http://127.0.0.1:8016/design/gulzoda/footers/",
+  "default": "Meros was explicitly selected by the user and is now the default footer on the main page. Selection controls appear only on the historical query-based previews.",
+  "selected": {"id": "meros", "date": "2026-11-30", "url": "http://127.0.0.1:8016/#sayt-footer", "verification": "Query-free root passed at 1440px and 390px: one Meros footer, no preview controls, reviews immediately above it, no overflow or JavaScript errors, working cart and consultation actions. Evidence: .codex/footer-selected/qa.json."},
+  "concepts": [
+    {
+      "id": "meros",
+      "name": "Meros",
+      "preview": "http://127.0.0.1:8016/?footer=meros#footer-preview-controls",
+      "image": "public/design/gulzoda/footers/meros.png",
+      "composition": "Burgundy background, original gold embroidery border, large editorial invitation, cream logo frame and practical navigation columns."
+    },
+    {
+      "id": "nafis",
+      "name": "Nafis",
+      "preview": "http://127.0.0.1:8016/?footer=nafis#footer-preview-controls",
+      "image": "public/design/gulzoda/footers/nafis.png",
+      "composition": "Ivory background, centered approved emblem and headline, a horizontal five-category ribbon and three editorial information columns."
+    },
+    {
+      "id": "imzo",
+      "name": "Imzo",
+      "preview": "http://127.0.0.1:8016/?footer=imzo#footer-preview-controls",
+      "image": "public/design/gulzoda/footers/imzo.png",
+      "composition": "Asymmetric introduction and burgundy consultation card, broad navigation rows and a large GULZODA wordmark."
+    }
+  ],
+  "shared": {
+    "locales": ["uz", "ru", "en"],
+    "data": "All concepts reuse the current approved logo, managed footer title and description, translated categories, visibility flags, contact settings and sample-data notice.",
+    "interactions": "Category links filter the real catalogue. Cart, consultation, image credits and test-contact buttons use the existing storefront handlers.",
+    "assets": "No new product or atelier photographs. Embroidery ornament is original inline SVG; public PNGs are screenshots of the actual working footer components."
+  },
+  "implementation": ["public/storefront/footer-variants.js", "public/storefront/footer-variants-copy.js", "public/storefront/footer-variants.css", "public/design/gulzoda/footers/index.html"],
+  "verification": {
+    "php": {"passed": 3, "assertions": 20, "scope": "SelectedHomepageTest, isolated SQLite."},
+    "visual_cases": "15 passed: all three variants in UZ at 1440/390/320px, RU at 1440px and EN at 390px.",
+    "interactions": "All three variants passed cart, category filtering, consultation, image-credits and test-contact interactions. Hidden-section links and the unchanged default footer also passed.",
+    "followup": "Three footer bottom-text checks and the gallery passed. Metadata is 14px and inherits the theme colour; Meros bottom-text contrast is 8.58:1. All public screenshots were refreshed.",
+    "gallery": "All three PNGs and live-preview links load, with no horizontal overflow at 1440px or 390px.",
+    "tooling_note": "The initial gallery-only timeout came from a QA selector expecting a PNG URL without the version query. The corrected selector and image-decode check passed in followup.json.",
+    "javascript_errors": 0,
+    "business_posts": 0,
+    "evidence": ".codex/footer-variants/qa.json and followup.json"
+  }
+}

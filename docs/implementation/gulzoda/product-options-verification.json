@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-30",
+  "preview": "http://127.0.0.1:8016/",
+  "scope": "Selectable material, size, colour and embroidery technique in the approved Nafis product detail design.",
+  "data": {
+    "product_column": "variant_options",
+    "order_item_column": "selected_options",
+    "migration": "2026_11_30_090000_add_product_variant_options.php",
+    "option_groups": ["material", "size", "color", "method"],
+    "sample_choices": "Proposed preferences for 14 made-to-order presentation products, not verified specifications or ready stock of the photographs.",
+    "pricing": "Server canonical base price. The atelier confirms final price and details; choices do not fabricate price modifiers.",
+    "seed_upgrade": "Only recognized unchanged samples with null choices are populated. Empty arrays and managed changes are preserved."
+  },
+  "behavior": [
+    "Native keyboard-operable radio choices, colour swatches, live selection summary, missing-choice feedback and sticky close control.",
+    "Stable option IDs persist across UZ/RU/EN, reload and cart edits. Identical selections merge; different selections remain separate lines.",
+    "The product detail remove-from-cart button deletes only the exact displayed selection, including its entire line quantity. Other products and variant lines remain. A sole cart variant is preselected when reopening; multiple variants require an explicit selection.",
+    "Legacy or retired cart selections require review. Quantity limits apply across all selections of a product.",
+    "Catalog search and material filters include the offered choices. Custom requests receive selected or known static details.",
+    "Orders validate option IDs against server-owned choices and save canonical historical snapshots, also shown in admin and downloaded copies.",
+    "Admin supports adding, removing and restoring choices, optional translations and colour samples without editing JSON."
+  ],
+  "verification": {
+    "php": {"passed": 117, "assertions": 1043},
+    "admin_build": "npm run build passed",
+    "admin_browser": {"passed": 17, "widths": [390, 1440], "javascript_errors": 0},
+    "storefront_browser": {"passed": 61, "locales": ["uz", "ru", "en"], "widths": [390, 1440], "javascript_errors": 0, "unintended_writes": 0},
+    "real_local_order": "Two variants of one product, identical-selection merging, canonical snapshot persistence, lost-response retry with the same UUID, receipt download and admin inspection passed.",
+    "cleanup": "The tagged QA order, its line items and the isolated QA customer were removed.",
+    "legacy_pending_request": "Mocked old non-variant order with reordered cart retains its UUID and omits empty options; no actual POST.",
+    "detail_removal_edges": "Legacy non-variant quantity removal, keeping other products, badge updates, open dialog, focus and re-adding passed. Removal is blocked during submission; mocked requests only.",
+    "detail_removal_browser": {"passed": 32, "locales": ["uz", "ru", "en"], "widths": [390, 1440], "javascript_errors": 0, "actual_order_posts": 0, "evidence": ".codex/cart-removal/"},
+    "local_evidence": [".codex/product-options/", ".codex/product-variants/"]
+  }
+}

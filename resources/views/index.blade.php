@@ -28,6 +28,8 @@
     <link rel="icon" href="{{ asset('brand/gulzoda-logo.png') }}" type="image/png">
     <link rel="apple-touch-icon" href="{{ asset('brand/gulzoda-logo.png') }}">
     <link rel="stylesheet" href="{{ asset('storefront/gulzoda.css') }}?v={{ filemtime(public_path('storefront/gulzoda.css')) }}">
+    <link rel="stylesheet" href="{{ asset('storefront/hero-layout.css') }}?v={{ filemtime(public_path('storefront/hero-layout.css')) }}">
+    <link rel="stylesheet" href="{{ asset('storefront/footer-variants.css') }}?v={{ filemtime(public_path('storefront/footer-variants.css')) }}">
     <script>window.GULZODA_STOREFRONT = {{ Illuminate\Support\Js::from($storefront) }};</script>
     <script type="module" src="{{ asset('storefront/gulzoda.js') }}?v={{ filemtime(public_path('storefront/gulzoda.js')) }}"></script>
 </head>

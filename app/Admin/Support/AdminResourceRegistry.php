@@ -13,6 +13,7 @@ use App\Models\PortfolioItem;
 use App\Models\Product;
 use App\Models\SiteSetting;
 use App\Models\User;
+use App\Support\ProductOptions;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Http\Request;
@@ -166,6 +167,15 @@ class AdminResourceRegistry
                     ],
                 ],
                 'model' => Product::class,
+                'mutate_before_save' => function (array $data, ?Model $record, Request $request): array {
+                    if ($request->exists('variant_options') || $request->boolean('variant_options_present')) {
+                        $data['variant_options'] = ProductOptions::normalize($data['variant_options'] ?? []);
+                    } else {
+                        unset($data['variant_options']);
+                    }
+
+                    return $data;
+                },
                 'defaults' => ['is_active' => true, 'stock_status' => Product::STOCK_IN, 'availability_mode' => Product::AVAILABILITY_AVAILABLE, 'stock_quantity' => 1, 'gallery' => []],
                 'with' => ['category'],
                 'search' => ['name', 'slug', 'sku', 'material', 'color'],
@@ -216,6 +226,7 @@ class AdminResourceRegistry
                             ['name' => 'color', 'label' => 'Rang', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
                             ['name' => 'craftsmanship_method', 'label' => 'Hunar usuli', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
                             ['name' => 'production_time', 'label' => 'Tayyorlash vaqti', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'variant_options', 'label' => 'Mahsulot variantlari', 'type' => 'variant_options', 'rules' => ['nullable', 'array'], 'column_span' => 2],
                             ['name' => 'price', 'label' => 'Narx', 'type' => 'number', 'rules' => ['required', 'numeric', 'min:0'], 'step' => '0.01'],
                             ['name' => 'old_price', 'label' => 'Eski narx', 'type' => 'number', 'rules' => ['nullable', 'numeric', 'min:0'], 'step' => '0.01'],
                             ['name' => 'stock_quantity', 'label' => 'Soni', 'type' => 'number', 'rules' => ['nullable', 'integer', 'min:0']],
@@ -871,9 +882,10 @@ class AdminResourceRegistry
             ['name' => 'is_active', 'label' => 'Bo‘lim faol', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
         ];
 
+        $deliveryLabels = ['Atelyedan olish', 'Yetkazib berish', 'To‘lov va qaytarish'];
         for ($index = 0; $index < 3; $index++) {
-            $fields[] = ['name' => 'delivery_title_'.$index, 'label' => ($index + 1).'-karta sarlavhasi', 'type' => 'text', 'rules' => ['required', 'string', 'max:255']];
-            $fields[] = ['name' => 'delivery_text_'.$index, 'label' => ($index + 1).'-karta matni', 'type' => 'textarea', 'rules' => ['required', 'string', 'max:4000'], 'rows' => 4];
+            $fields[] = ['name' => 'delivery_title_'.$index, 'label' => $deliveryLabels[$index].' — sarlavha', 'type' => 'text', 'rules' => ['required', 'string', 'max:255']];
+            $fields[] = ['name' => 'delivery_text_'.$index, 'label' => $deliveryLabels[$index].' — matn', 'type' => 'textarea', 'rules' => ['required', 'string', 'max:4000'], 'rows' => 4];
         }
 
         return self::resource('delivery-settings', [
@@ -885,7 +897,7 @@ class AdminResourceRegistry
             'persist_fields' => ['type', 'key', 'meta', 'sort_order'],
             'defaults' => ['title' => 'Yetkazish va to‘lov', 'subtitle' => 'BUYURTMA TAFSILOTLARI', 'is_active' => true],
             'columns' => [['key' => 'title', 'label' => 'Bo‘lim'], ['key' => 'is_active', 'label' => 'Faol', 'type' => 'boolean']],
-            'page_map' => [['title' => 'Yetkazib berish', 'description' => 'Sahifa oxiridagi uchta ma’lumot kartasi.', 'path' => '/#yetkazish', 'state' => 'live']],
+            'page_map' => [['title' => 'Yetkazib berish', 'description' => 'Yetkazish va atelyedan olish panellari, to‘lov shartlari. Quyidagi uch matn shu joylarda chiqadi.', 'path' => '/#yetkazish', 'state' => 'live']],
             'prepare_form_data' => function (?Model $record, array $data): array {
                 $items = data_get($record?->meta, 'items', config('gulzoda.content.delivery', []));
 

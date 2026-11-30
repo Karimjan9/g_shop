@@ -18,6 +18,31 @@ class GulzodaStorefrontTest extends TestCase
 {
     use RefreshDatabase;
 
+    public function test_sample_order_choices_are_translated_and_seeding_preserves_an_admin_opt_out(): void
+    {
+        $this->seed(GulzodaCatalogSeeder::class);
+        $product = Product::where('sku', 'GZ-301')->sole();
+        $uz = collect(app(GulzodaStorefront::class)->data('uz')['products'])->firstWhere('id', (string) $product->id);
+        $en = collect(app(GulzodaStorefront::class)->data('en')['products'])->firstWhere('id', (string) $product->id);
+        $this->assertSame(['material', 'size', 'color', 'method'], array_keys($uz['variant_options']));
+        $this->assertSame('Paxta', $uz['variant_options']['material'][0]['label']);
+        $this->assertSame('Cotton', $en['variant_options']['material'][0]['label']);
+        $this->assertSame('cotton', $en['variant_options']['material'][0]['id']);
+        $this->assertSame('#F1E7D5', $en['variant_options']['color'][0]['swatch']);
+
+        $product->update(['variant_options' => []]);
+        $this->seed(GulzodaCatalogSeeder::class);
+        $this->assertSame([], $product->fresh()->variant_options);
+
+        $product->update(['variant_options' => null]);
+        $this->seed(GulzodaCatalogSeeder::class);
+        $this->assertNotEmpty($product->fresh()->variant_options);
+
+        $product->refresh()->update(['variant_options' => null, 'name' => 'Admin mahsuloti']);
+        $this->seed(GulzodaCatalogSeeder::class);
+        $this->assertNull($product->fresh()->variant_options);
+    }
+
     public function test_craft_photographs_are_managed_illustrations_and_never_become_sale_inventory(): void
     {
         $this->seed(GulzodaCatalogSeeder::class);

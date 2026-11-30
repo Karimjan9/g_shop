@@ -2,8 +2,8 @@
 
 namespace App\Models;
 
-use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class OrderItem extends Model
 {
@@ -21,6 +21,7 @@ class OrderItem extends Model
         'availability',
         'lead_time',
         'images',
+        'selected_options',
         'unit_price',
         'quantity',
         'total_price',
@@ -30,6 +31,7 @@ class OrderItem extends Model
     {
         return [
             'images' => 'array',
+            'selected_options' => 'array',
         ];
     }
 

@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-30",
+  "preview": "http://127.0.0.1:8016/#yetkazish",
+  "purpose": "Rebuild the delivery section with the visual depth of Suzani Shop while retaining Gulzoda's cream, burgundy and gold identity.",
+  "reference": {
+    "project": "../suzani_shop",
+    "view": "resources/views/partials/home/delivery.blade.php",
+    "review": "Ran the local project on port 8015 and inspected its delivery section. The temporary reference server was stopped after review.",
+    "applied": "A framed board, illustrated transport and collection panels, a separate payment information strip and clear supporting details.",
+    "evidence": ".codex/delivery-redesign/suzani-reference.png"
+  },
+  "design": {
+    "structure": ["Introduction with floral divider", "Illustrated delivery panel with cost and timing factors", "Illustrated atelier collection panel with practical notes", "Managed payment and return terms", "Three details to agree before collection", "Delivery consultation action"],
+    "illustrations": "Original decorative inline SVG scenes; no carrier branding or photographs of an alleged Gulzoda location.",
+    "typography": "16px main text; at least 14px supporting labels and details.",
+    "responsive": "Asymmetric desktop panels, horizontal tablet panels and stacked phone panels.",
+    "locales": ["uz", "ru", "en"]
+  },
+  "management": {
+    "content": "The existing three managed delivery items remain the source for collection, shipping and payment titles and text.",
+    "admin": "Field labels and the page description now identify those roles. Existing field names, payload and translations remain compatible.",
+    "visibility": "Disabling delivery hides its footer anchor; disabling contacts hides the collection contact link; disabling the order section hides the consultation action.",
+    "interaction": "The delivery action uses the existing consultation form and focus flow. The contact link leads to the contact section."
+  },
+  "checks": {
+    "php": {"passed": 15, "assertions": 165, "scope": "SelectedHomepageTest and AdminPageContentTest, isolated SQLite."},
+    "browser": {
+      "passed": 12,
+      "combinations": ["uz/320", "uz/390", "uz/768", "uz/1024", "uz/1440", "ru/390", "ru/1440", "en/390", "en/1440"],
+      "scope": "Managed copy placement, typography, component bounds, illustrations, consultation field exclusion, keyboard operation, contact navigation and visibility controls.",
+      "javascript_errors": 0,
+      "writing_requests": 0
+    },
+    "copy_followup": {"passed": 4, "scope": "Final delivery timing copy, font and wrapping in all three languages at 390px and Uzbek at 1440px; refreshed screenshots."},
+    "syntax": "Storefront JavaScript and the PHP admin registry syntax checks passed; git diff --check passed.",
+    "evidence": ".codex/delivery-redesign/"
+  },
+  "data_scope": "No business records, product photographs, prices, carrier agreements, shipping promises, payment integrations or deployment settings were changed."
+}

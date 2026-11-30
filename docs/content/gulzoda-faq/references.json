@@ -1,0 +1,10 @@
+{
+  "checked_on": "2026-11-30",
+  "purpose": "Research the depth and topics of customer-facing help for embroidered textiles, then write original Gulzoda FAQ copy around the implemented shop and enquiry flows.",
+  "references": [
+    {"name": "Suze Studio — FAQs", "url": "https://suzestudio.co.uk/pages/faqs", "observed": "Detailed prose answers about textile care, pricing and bespoke enquiries rather than one-line replies.", "application": "Readable paragraph answers and a product-specific care question. Its antique-textile claims and cleaning rules are not generalised to Gulzoda products."},
+    {"name": "ANNKA Design — Suzani Square Cushion", "url": "https://www.annka.design/ueruen-sayfasi/suzani-square-cushion-20", "observed": "Custom size and pattern requests ask for product codes and dimensions before quoting price and production time.", "application": "Explain what to include in a custom request and how dimensions, design, price and timing are agreed."},
+    {"name": "Textile Cultures — Hand-Embroidered Pillows", "url": "https://www.textilecultures.com/collections/hand-embroidered-pillows", "observed": "Product guidance separates measurements, material and construction details, care, made-to-order choices and shipping information.", "application": "Cover material and size choices, care and collection/delivery as distinct customer questions. Its prices, carriers, free-shipping thresholds and return terms are not Gulzoda policies."}
+  ],
+  "copy_rules": ["Original UZ/RU/EN copy; no verbatim passages.", "Base instructions on Gulzoda's current catalogue, variants, cart, request numbers, custom enquiry and consultation forms.", "Do not invent verified materials, ready stock, firm completion dates, payment integration, shipping coverage or return terms.", "Confirm product-specific production, delivery, pricing and care details with the atelier."]
+}

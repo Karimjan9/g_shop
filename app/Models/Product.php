@@ -3,9 +3,9 @@
 namespace App\Models;
 
 use App\Models\Concerns\HasTranslations;
+use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
-use Illuminate\Database\Eloquent\Model;
 
 class Product extends Model
 {
@@ -47,6 +47,7 @@ class Product extends Model
         'view_count',
         'main_image',
         'gallery',
+        'variant_options',
         'translations',
     ];
 
@@ -54,6 +55,7 @@ class Product extends Model
     {
         return [
             'gallery' => 'array',
+            'variant_options' => 'array',
             'translations' => 'array',
             'is_made_to_order' => 'boolean',
             'custom_order_available' => 'boolean',

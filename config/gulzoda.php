@@ -1,5 +1,7 @@
 <?php
 
+$faq = require __DIR__.'/gulzoda-faq.php';
+
 return [
     'brand' => 'Gulzoda',
     'admin' => [
@@ -70,8 +72,8 @@ return [
             'en' => 'A light fabric bag decorated with red flowers and green branches.',
         ],
         'GZ-205' => [
-            'ru' => 'Ромбовидная композиция с цветами и гранатами на длинной вышитой ткани. Доступны два близких ракурса.',
-            'en' => 'A diamond-shaped composition of flowers and pomegranates on a long embroidered textile. View it from two close angles.',
+            'ru' => 'На светлом прямоугольном полотне — ромбовидные секции, цветы, гранаты и вышитая кайма. Показаны общий вид и крупный план.',
+            'en' => 'A light rectangular textile with diamond-shaped sections, flowers, pomegranates and an embroidered border. Shown in an overall view and a close-up.',
         ],
     ],
     'contact' => [
@@ -137,12 +139,7 @@ return [
             ['title' => 'Yetkazib berish', 'text' => 'Hududingiz, buyum hajmi va tashuvchi bo‘yicha narx hamda muddat buyurtma tasdiqlanishidan oldin aytiladi.'],
             ['title' => 'To‘lov va qaytarish', 'text' => 'To‘lov usuli va qaytarish shartlari buyum turi hamda individual ishlovga qarab oldindan kelishiladi.'],
         ],
-        'faq' => [
-            ['question' => 'Suratdagi naqshni boshqa buyumga ishlash mumkinmi?', 'answer' => 'Buyum turi, mato va naqsh o‘lchamiga qarab imkoniyatini birga ko‘rib chiqamiz.'],
-            ['question' => 'Maxsus buyurtma qancha vaqtda tayyorlanadi?', 'answer' => 'Muddat naqsh murakkabligi, buyum soni va atelyening bandligiga qarab so‘rovdan keyin kelishiladi.'],
-            ['question' => 'Katalogdagi narxlar yakuniymi?', 'answer' => 'Taqdimot belgisi bor mahsulotlarda narx namunaviy. Yakuniy narx va mavjudlik buyurtma tasdiqlanishidan oldin aniqlanadi.'],
-            ['question' => 'Rang va o‘lchamni o‘zgartirish mumkinmi?', 'answer' => 'Maxsus buyurtma formasida istagingizni yozing. Mos mato, rang va o‘lcham alohida kelishiladi.'],
-        ],
+        'faq' => $faq['uz'],
         'footer' => ['title' => 'Gulzoda atelyesi', 'text' => 'Kashtali liboslar, uy bezaklari va maxsus kashta buyurtmalari.'],
     ],
     // Only used as explicitly labelled examples until approved feedback exists.
@@ -186,12 +183,7 @@ return [
                     ['title' => 'Доставка', 'text' => 'Стоимость и сроки зависят от региона, размера изделия и перевозчика и согласуются до подтверждения.'],
                     ['title' => 'Оплата и возврат', 'text' => 'Способ оплаты и условия возврата согласуются с учётом индивидуальной работы.'],
                 ],
-                'faq' => [
-                    ['question' => 'Можно перенести узор на другое изделие?', 'answer' => 'Обсудим возможность с учётом ткани, размера и вида изделия.'],
-                    ['question' => 'Сколько времени занимает индивидуальный заказ?', 'answer' => 'Срок согласуется после заявки и зависит от сложности, количества и загрузки ателье.'],
-                    ['question' => 'Цена в каталоге окончательная?', 'answer' => 'Изделия с отметкой примера имеют демонстрационные цены. Итоговая цена и наличие уточняются до подтверждения.'],
-                    ['question' => 'Можно изменить цвет и размер?', 'answer' => 'Опишите пожелания в форме индивидуального заказа. Материал, цвет и размер согласуются отдельно.'],
-                ],
+                'faq' => $faq['ru'],
                 'footer' => ['title' => 'Ателье Gulzoda', 'text' => 'Вышитая одежда, декор для дома и индивидуальная вышивка.'],
             ],
             'demo_reviews' => [
@@ -234,12 +226,7 @@ return [
                     ['title' => 'Delivery', 'text' => 'Cost and timing depend on your region, the piece and the carrier and are agreed before confirmation.'],
                     ['title' => 'Payment and returns', 'text' => 'Payment method and return terms are agreed in advance with individual work taken into account.'],
                 ],
-                'faq' => [
-                    ['question' => 'Can a pattern be used on another piece?', 'answer' => 'We will discuss the possibilities based on the fabric, size and type of piece.'],
-                    ['question' => 'How long does a custom order take?', 'answer' => 'Lead time is agreed after your request based on complexity, quantity and the atelier schedule.'],
-                    ['question' => 'Are catalogue prices final?', 'answer' => 'Items labelled as samples have demonstration prices. Final pricing and availability are confirmed before acceptance.'],
-                    ['question' => 'Can the colour and size be changed?', 'answer' => 'Describe your wishes in the custom-order form. Fabric, colour and size are agreed individually.'],
-                ],
+                'faq' => $faq['en'],
                 'footer' => ['title' => 'Gulzoda atelier', 'text' => 'Embroidered clothing, home décor and custom embroidery.'],
             ],
             'demo_reviews' => [

@@ -27,6 +27,7 @@
             ['title' => 'Asosiy ma’lumot', 'description' => 'Mahsulotni xaridor oson topishi uchun nomi, kategoriyasi va qisqa tavsifini yozing.', 'names' => ['category_id', 'name', 'short_description', 'slug', 'sku']],
             ['title' => 'Suratlar', 'description' => 'Asosiy surat kartochkada chiqadi. Galereyaga aynan shu buyumning boshqa rakurslarini qo‘shing.', 'names' => ['main_image', 'gallery']],
             ['title' => 'Narx va mavjudlik', 'description' => 'Narx so‘mda kiritiladi. Tayyor zaxira va buyurtma asosida tayyorlash holatini alohida belgilang.', 'names' => ['price', 'old_price', 'stock_quantity', 'stock_status', 'availability_mode', 'is_made_to_order', 'custom_order_available', 'delivery_available', 'is_active', 'is_featured']],
+            ['title' => 'Xaridor tanlaydigan variantlar', 'description' => 'Material, o‘lcham, rang va bajarish usulidan tanlovlar yarating. Variantlar mahsulotning umumiy narxini o‘zgartirmaydi.', 'names' => ['variant_options']],
             ['title' => 'Mahsulot tafsilotlari', 'description' => 'Material, o‘lcham va bajarish usuli xaridorga tanlashda yordam beradi.', 'names' => ['material', 'size', 'color', 'craftsmanship_method', 'production_time', 'full_description', 'product_story']],
         ])->map(function (array $section) use ($allFields): array {
             $section['fields'] = collect($section['names'])->map(fn (string $name): mixed => $allFields->get($name))->filter()->all();
@@ -305,6 +306,8 @@
                                     <input id="{{ $name }}" name="{{ $name }}" type="datetime-local" value="{{ $value }}" class="admin-input" @required($isRequired) @if ($hasFieldErrors) aria-invalid="true" @endif @if ($describedBy) aria-describedby="{{ $describedBy }}" @endif>
                                 @elseif ($type === 'list_items')
                                     @include('admin.resources.list-items')
+                                @elseif ($type === 'variant_options')
+                                    @include('admin.resources.variant-options')
                                 @elseif ($type === 'translations')
                                     @php
                                         $translationLocales = ['ru' => 'Русский', 'en' => 'English'];

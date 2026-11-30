@@ -9,6 +9,15 @@ return [
     'custom_received' => 'So‘rovingiz saqlandi. Kashta tafsilotlari, narx va muddat kelishilgach buyurtma tasdiqlanadi.',
     'feedback_received' => 'Fikringiz saqlandi. Tekshiruvdan so‘ng saytda ko‘rsatiladi.',
     'image_storage_failed' => 'Namuna suratini saqlash imkoni bo‘lmadi.',
+    'variant_invalid' => 'Mahsulot variantlari tuzilishini tekshiring.',
+    'variant_format_invalid' => 'Variant kodi kichik lotin harflari, raqam va chiziqdan iborat bo‘lsin; rang kodi #RRGGBB ko‘rinishida bo‘lsin.',
+    'variant_duplicate' => 'Bir guruh ichidagi variant kodlari takrorlanmasin.',
+    'variant_swatch_color_only' => 'Rang namunasini faqat rang variantiga qo‘shish mumkin.',
+    'options_invalid' => 'Mahsulot uchun ko‘rsatilgan variantlardan tanlang.',
+    'options_required' => 'Mahsulotning barcha variantlarini tanlang.',
+    'options_unavailable' => 'Bu mahsulot variantlari hozir tanlash uchun mavjud emas. Atelyega so‘rov qoldiring.',
+    'options_duplicate' => 'Bir xil mahsulot va variantlar uchun sonini bitta savat qatorida o‘zgartiring.',
+    'quantity_limit' => 'Bir mahsulotning barcha variantlari bo‘yicha jami soni 99 donadan oshmasin.',
     'attributes' => [
         'customer_name' => 'Ism', 'phone' => 'Telefon raqami', 'telegram' => 'Telegram', 'instagram' => 'Instagram',
         'address' => 'Manzil', 'notes' => 'Buyurtma tavsifi', 'items' => 'Savat', 'items.*.id' => 'Mahsulot',
@@ -16,6 +25,7 @@ return [
         'category' => 'Kategoriya', 'product_name' => 'Buyum nomi', 'material' => 'Mato', 'size' => 'O‘lcham',
         'color' => 'Rang', 'budget' => 'Byudjet', 'sample_image' => 'Namuna surati', 'city' => 'Shahar',
         'content' => 'Fikr matni', 'rating' => 'Baho',
+        'items.*.options' => 'Mahsulot variantlari', 'items.*.options.*' => 'Tanlangan variant',
     ],
     'validation' => [
         'required' => ':attribute maydonini to‘ldiring.',

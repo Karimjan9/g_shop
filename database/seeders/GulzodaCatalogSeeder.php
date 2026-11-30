@@ -43,6 +43,14 @@ class GulzodaCatalogSeeder extends Seeder
             if ($existing) {
                 if ($existing->sku === $sku && $existing->slug === $slug) {
                     $this->fillMissingTranslations($existing, ['name' => $name, 'short_description' => $description, 'full_description' => $description], $translations);
+                    // Upgrade only unchanged presentation samples. An empty array
+                    // is an explicit admin choice to offer no selectable options.
+                    if ($existing->variant_options === null && $existing->is_made_to_order
+                        && $existing->name === $name && $existing->short_description === $description
+                        && $existing->main_image === $config['asset_path'].$images[0]
+                        && $existing->category_id === $categories[$category]->id) {
+                        $existing->update(['variant_options' => config('gulzoda-options.'.$category, [])]);
+                    }
                 }
 
                 continue;
@@ -59,6 +67,7 @@ class GulzodaCatalogSeeder extends Seeder
                 'availability_mode' => Product::AVAILABILITY_MADE_TO_ORDER,
                 'is_made_to_order' => true, 'custom_order_available' => true,
                 'delivery_available' => true,
+                'variant_options' => config('gulzoda-options.'.$category, []),
                 'translations' => $translations,
             ]);
         }
@@ -167,7 +176,7 @@ class GulzodaCatalogSeeder extends Seeder
             ['GZ-103', 'Ko‘k naqshli chopon', 'kiyimlar', 820000, ['chopon-och-rang-kok-gul-naqshli.jpg'], 'Och rang matoda yirik ko‘k gullar va barglardan tuzilgan uzun chopon.', false, 'Чапан с синим узором', 'Blue-pattern chapan'],
             ['GZ-204', 'Romb naqshli devor suzanasi', 'suzanalar', 1980000, ['suzana-romb-va-gul-naqshli-devorda.jpg'], 'Rombsimon bo‘limlar, yirik gul medalyonlari va naqshli hoshiyadan iborat devor bezagi.', false, 'Настенное сюзане с ромбами', 'Diamond-pattern wall suzani'],
             ['GZ-403', 'Qizil gulli kashtali sumka', 'sumkalar', 295000, ['sumka-krem-qizil-gul-kashtali.jpg'], 'Qizil gullar va yashil novdalar bilan bezatilgan och rangli mato sumka.', false, 'Вышитая сумка с красными цветами', 'Red floral embroidered bag'],
-            ['GZ-205', 'Kashtali uzun yo‘lak', 'suzanalar', 990000, ['suzana-romb-naqshli-yolak-umumiy.jpg', 'suzana-romb-naqshli-yolak-yaqin.jpg'], 'Uzun shakldagi kashtali matoda gul va anorli rombsimon kompozitsiya. Ikki yaqin ko‘rinishda ko‘ring.', false, 'Длинная вышитая дорожка', 'Long embroidered runner'],
+            ['GZ-205', 'Romb va anor naqshli kashtali mato', 'suzanalar', 990000, ['suzana-romb-naqshli-yolak-umumiy.jpg', 'suzana-romb-naqshli-yolak-yaqin.jpg'], 'Och rangli to‘rtburchak matoda rombsimon bo‘limlar, gul va anor naqshlari hamda kashtali hoshiya. Suratlarda matoning umumiy va yaqin ko‘rinishlari berilgan.', false, 'Вышитое полотно с ромбами и гранатами', 'Embroidered textile with diamond and pomegranate motifs'],
         ];
     }
 }

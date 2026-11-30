@@ -9,6 +9,15 @@ return [
     'custom_received' => 'Your inquiry has been saved. The order will be confirmed after the embroidery details, price and timing are agreed.',
     'feedback_received' => 'Your review has been saved. It will appear on the site after moderation.',
     'image_storage_failed' => 'The sample image could not be saved.',
+    'variant_invalid' => 'Check the product option structure.',
+    'variant_format_invalid' => 'Option IDs must use lowercase Latin letters, digits and hyphens; colour swatches must use #RRGGBB.',
+    'variant_duplicate' => 'Option IDs must be unique within each group.',
+    'variant_swatch_color_only' => 'A colour swatch may only be added to a colour option.',
+    'options_invalid' => 'Choose from the options offered for this product.',
+    'options_required' => 'Select every product option.',
+    'options_unavailable' => 'Options for this product are currently unavailable. Send an inquiry to the atelier.',
+    'options_duplicate' => 'Adjust the quantity of the same product and options in one cart line.',
+    'quantity_limit' => 'The total quantity of one product across all options must not exceed 99.',
     'attributes' => [
         'customer_name' => 'Name', 'phone' => 'Phone number', 'telegram' => 'Telegram', 'instagram' => 'Instagram',
         'address' => 'Address', 'notes' => 'Order description', 'items' => 'Cart', 'items.*.id' => 'Product',
@@ -16,6 +25,7 @@ return [
         'category' => 'Category', 'product_name' => 'Product name', 'material' => 'Material', 'size' => 'Size',
         'color' => 'Colour', 'budget' => 'Budget', 'sample_image' => 'Sample image', 'city' => 'City',
         'content' => 'Review text', 'rating' => 'Rating',
+        'items.*.options' => 'Product options', 'items.*.options.*' => 'Selected option',
     ],
     'validation' => [
         'required' => 'Please complete the :attribute field.',
