@@ -1,0 +1,201 @@
+{
+  "date": "2026-11-30",
+  "preview": "http://127.0.0.1:8016/",
+  "purpose": "Replace repetitive decorative product photographs with distinct real subject-appropriate category, atelier and gallery photographs.",
+  "new_photographs_placed": 11,
+  "placements": [
+    {
+      "file": "ochiq-havoda-gul-kashtalash-qollar.jpg",
+      "subject_uz": "Ochiq havoda yog‘och chambarakdagi oq matoga sariq-oq gul kashtalash",
+      "selector": "#atelye .large-photo",
+      "source_url": "https://www.pexels.com/photo/person-doing-embroidery-on-white-cloth-10542570/",
+      "author": "Mohamed Rizly",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "sha256": "48185414db18a9366501b27b8d91241a017a8d17fe8294a6dd5ada38aa317752",
+      "public_url": "/design/gulzoda/assets/ochiq-havoda-gul-kashtalash-qollar.jpg"
+    },
+    {
+      "file": "sham-yonida-qizil-gul-kashtalash.jpg",
+      "subject_uz": "Sham va choy yonida chambarakka qizil gul kashtalayotgan qo‘l",
+      "selector": "#atelye .atelier-ribbon button:nth-child(1)",
+      "source_url": "https://www.pexels.com/photo/close-up-shot-of-a-person-doing-embroidery-8048272/",
+      "author": "hello aesthe",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "sha256": "094767dcb2056118a31b738393cbcae251a12a0e24652d43f895eda0faa1e533",
+      "public_url": "/design/gulzoda/assets/sham-yonida-qizil-gul-kashtalash.jpg"
+    },
+    {
+      "file": "qizil-yengdagi-gul-kashta-detali.jpg",
+      "subject_uz": "Qizil libos yengidagi yashil va och rangli gulli kashta detali",
+      "selector": "#atelye .atelier-ribbon button:nth-child(2)",
+      "source_url": "https://www.pexels.com/photo/detailed-embroidery-on-red-fabric-with-ring-35502483/",
+      "author": "Sam Clickx",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "sha256": "36c4436944640465b9bbaef77e5e841e3655b10f311dc9e7cc58b23b7f64d53d",
+      "public_url": "/design/gulzoda/assets/qizil-yengdagi-gul-kashta-detali.jpg"
+    },
+    {
+      "file": "rangli-gullar-kashtalangan-mato-detali.jpg",
+      "subject_uz": "Turli rangli matolardagi to‘q sariq, qizil va oltin rangli gul-novda kashtalari",
+      "selector": "#atelye .detail-photo",
+      "source_url": "https://www.pexels.com/photo/colorful-floral-embroidered-patterned-fabric-37334094/",
+      "author": "Prasang Yadav",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "sha256": "ecd8181e0eefedd2641410c35e41c118d0c47a5b8dfe80449c64cacc23b556ff",
+      "public_url": "/design/gulzoda/assets/rangli-gullar-kashtalangan-mato-detali.jpg"
+    },
+    {
+      "file": "qora-matoda-qizil-gul-kashta.jpg",
+      "subject_uz": "Qora matoda qizil-pushti ip bilan tikilgan gul va barg kashtalari",
+      "selector": "#atelye .atelier-ribbon button:nth-child(3)",
+      "source_url": "https://www.pexels.com/photo/floral-ornament-on-black-cloth-6045284/",
+      "author": "Skylar Kang",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "sha256": "6c449223873cbee2b90b6104a52a332a490046af25b721d491d1b29238e8e796",
+      "public_url": "/design/gulzoda/assets/qora-matoda-qizil-gul-kashta.jpg"
+    },
+    {
+      "file": "pushti-orxideya-kashtasi-asboblar.jpg",
+      "subject_uz": "Yog‘och chambarakdagi pushti orxideya xoch kashtasi va bezakli ish stoli",
+      "selector": "#atelye .atelier-ribbon button:nth-child(4)",
+      "source_url": "https://www.pexels.com/photo/flower-embroidered-on-fabric-11343772/",
+      "author": "Olga Kalinina",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "sha256": "4d4f5629975894831b0496c3ece1d21eab1bc6d9f4e5694337ecf8f0d001ad84",
+      "public_url": "/design/gulzoda/assets/pushti-orxideya-kashtasi-asboblar.jpg"
+    },
+    {
+      "file": "buxoro-zardozi-chopon.jpg",
+      "subject_uz": "Buxorodagi ko‘k baxmal marosim choponi; oldi, yenglari va etagida zardo‘zi bezaklar",
+      "selector": "[data-filter-category=\"kiyimlar\"] img",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Manteau_brod%C3%A9_de_c%C3%A9r%C3%A9monie_(Boukhara,_Ouzb%C3%A9kistan)_(5676363385).jpg",
+      "author": "Jean-Pierre Dalbéra",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "2b62e70ca490164da54b8c98ae00423b297ce92ce2b39b773b769e26d4fc12d2",
+      "public_url": "/design/gulzoda/assets/buxoro-zardozi-chopon.jpg"
+    },
+    {
+      "file": "rangli-suzana-gul-naqshlari.jpg",
+      "subject_uz": "Qora fonda beshta romb, rangli gul shoxlari va oq hoshiyali kashta bilan bezatilgan suzana",
+      "selector": "[data-filter-category=\"suzanalar\"] img",
+      "source_url": "https://commons.wikimedia.org/wiki/File:So%27zana4.jpg",
+      "author": "Miss Kamola",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "00425530069e2785c25107fb3b6d3166e4b69b843dfad845f024ae9cf9c59c08",
+      "public_url": "/design/gulzoda/assets/rangli-suzana-gul-naqshlari.jpg"
+    },
+    {
+      "file": "turkcha-kashtali-yostiq.jpg",
+      "subject_uz": "Qizil kresloda turgan, krem matoga oltin va rangli geometrik kashta tushirilgan turkcha bezak yostiq",
+      "selector": "[data-filter-category=\"yostiqlar\"] img",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Turkish_pillow.JPG",
+      "author": "Anton Lefterov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "9623491f50e33af532b895d75f169709660a2a8030e89a77b4aadf014a20de75",
+      "public_url": "/design/gulzoda/assets/turkcha-kashtali-yostiq.jpg"
+    },
+    {
+      "file": "buxoro-kashtali-sumkalar.jpg",
+      "subject_uz": "Buxorodagi kashta ustaxonasida osilgan qizil, qora, binafsha va yashil suzana uslubidagi kashtali sumkalar",
+      "selector": "[data-filter-category=\"sumkalar\"] img",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boukhara-Sacs_suzani.jpg",
+      "author": "Ji-Elle",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "7437fb01c845e901c959f4bf1d701580f5a1499329f8fa5bbe442dfbdacd8329",
+      "public_url": "/design/gulzoda/assets/buxoro-kashtali-sumkalar.jpg"
+    },
+    {
+      "file": "qoraqalpoq-kashtali-doppilar.jpg",
+      "subject_uz": "Tokchadagi ikki kashtali do‘ppi: bordo fonda oltin-oq naqshlar va qora-oq rangli xoch kashta",
+      "selector": "[data-filter-category=\"aksessuarlar\"] img",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Handmade_Karakalpak_Embroidered_Hats_Details.jpg",
+      "author": "Damirovna",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "967300ce0c339a168835288c2bd049fd7c32d24aae533b9d87a62be9108f3bd0",
+      "public_url": "/design/gulzoda/assets/qoraqalpoq-kashtali-doppilar.jpg"
+    }
+  ],
+  "provenance": {
+    "resource_manifests": [
+      "resources/images/references/diversity/sources.json",
+      "resources/images/references/textile-diversity/sources.json"
+    ],
+    "public_manifest": "public/design/gulzoda/assets/sources.json",
+    "public_credit_module": "public/storefront/photo-credits.js",
+    "credit_entries": 18,
+    "bitmap_changes": "None. All eleven public files match downloaded resource bytes and their SHA256; only existing CSS cover framing is used.",
+    "usage": "External photos illustrate categories, embroidery and details. Source and individual license links are in the UZ/RU/EN image-credit dialog. They are not new sale products or identified as Gulzoda staff or premises.",
+    "origin": "The cushion photograph is Turkish and is used only as a generic embroidered-cushion category illustration; no Uzbek origin claim is attached."
+  },
+  "repetition": {
+    "scope": "Visible photographic placements on the default homepage; approved decorative hero artwork and logo excluded. Count distinct SHA256 values, not just filenames.",
+    "placements": 40,
+    "unique_before": 21,
+    "unique_after": 30,
+    "maximum_uses_before": 6,
+    "maximum_uses_after": 3,
+    "remaining_reuse": "The same actual product can appear in portfolio, featured products and searchable catalogue. Decorative category/atelier images no longer reuse those catalogue photographs."
+  },
+  "implementation": {
+    "category_images": "Validated dedicated category photographs take precedence, with the product photograph as fallback.",
+    "managed_content": "Only unchanged known sample about-image/detail-image fields and four gallery rows were replaced in the local Gulzoda database, including matching RU/EN captions. Other managed fields were preserved. The earlier snapshot is in ignored .codex/photo-diversity/.",
+    "unchanged": "All fourteen catalog product image identities, prices, inventory, portfolios, approved hero artwork, logo, server and deployment settings."
+  },
+  "verification": {
+    "php": {
+      "tests": 18,
+      "assertions": 213,
+      "suite": "GulzodaStorefrontTest",
+      "result": "passed"
+    },
+    "javascript": "Syntax checks passed for gulzoda.js, photo-credits.js and i18n.js.",
+    "browser": {
+      "cases_passed": 6,
+      "locales": [
+        "uz",
+        "ru",
+        "en"
+      ],
+      "widths": [
+        1440,
+        390
+      ],
+      "checks": [
+        "All main photographs loaded, including lazy images",
+        "Eleven distinct new image hashes",
+        "Four gallery lightboxes and translated captions",
+        "Eighteen source/license pairs including five Commons entries",
+        "Fourteen product photographs unchanged",
+        "Checkout immediately before delivery and reviews above footer",
+        "No horizontal overflow or JavaScript errors"
+      ],
+      "business_posts": 0
+    },
+    "evidence": [
+      ".codex/photo-diversity/final-qa.json",
+      ".codex/photo-diversity/after-inventory.json",
+      ".codex/photo-diversity/top-1440.png",
+      ".codex/photo-diversity/about-1440.png",
+      ".codex/photo-diversity/top-390.png",
+      ".codex/photo-diversity/about-390.png"
+    ]
+  },
+  "catalogue_followup": {
+    "date": "2026-11-30",
+    "report": "docs/assets/catalogue-real-photography.json",
+    "new_photos": 15,
+    "catalogue_products": 23,
+    "portfolio_images_shared_with_catalogue": 0
+  }
+}

@@ -1,0 +1,564 @@
+﻿{
+    "date":  "2026-11-30",
+    "url":  "http://127.0.0.1:8016/admin",
+    "changes":  [
+                    "Five single-level accordion groups; all 22 resource links are unique.",
+                    "Nine site editors follow the page order without nested dropdowns.",
+                    "Isolated workspace-menu styles remove the legacy active-row translation.",
+                    "Consistent menu and destination labels, 14px text, 256px desktop sidebar and 44px mobile targets.",
+                    "Search normalizes Uzbek apostrophes, accepts reversed word order, opens matching groups and restores the previous group after clearing."
+                ],
+    "php":  {
+                "assertions":  480,
+                "suites":  [
+                               "AdminWorkspaceNavigationTest",
+                               "AdminDashboardUsabilityTest",
+                               "AdminPageContentTest",
+                               "AdminSingletonEditorTest",
+                               "AdminPageTranslationEditorTest"
+                           ],
+                "passed":  34
+            },
+    "vite_build":  "passed",
+    "browser":  {
+                    "checks":  [
+                                   {
+                                       "name":  "Only five primary dropdowns and no nested dropdowns",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "All 22 resource links exist exactly once",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "Current footer group opens and marks exact current page",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "Active row remains aligned on hover without transform",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "savdo: opens only its direct links and closes sibling groups",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "savdo: Enter closes group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "savdo: Space opens group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "katalog: opens only its direct links and closes sibling groups",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "katalog: Enter closes group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "katalog: Space opens group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "sayt-sahifalari: opens only its direct links and closes sibling groups",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "sayt-sahifalari: Enter closes group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "sayt-sahifalari: Space opens group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "sozlamalar: opens only its direct links and closes sibling groups",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "sozlamalar: Enter closes group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "sozlamalar: Space opens group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "qoshimcha: opens only its direct links and closes sibling groups",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "qoshimcha: Enter closes group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "qoshimcha: Space opens group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "Search supports reversed words",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "Search normalizes plain Uzbek apostrophe",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "Dropdown stays open and announces disabled while search is active",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "Cross-entry search produces honest no-results message",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "Unmatched search shows useful no-results message",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "Clear restores previous catalogue group and search focus",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "orders: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "orders: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Buyurtmalar",
+                                                       "heading":  "Buyurtmalar"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "custom-orders: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "custom-orders: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Kashta so‘rovlari",
+                                                       "heading":  "Kashta so‘rovlari"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "customers: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "customers: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Mijozlar",
+                                                       "heading":  "Mijozlar"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "feedback: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "feedback: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Mijoz fikrlari",
+                                                       "heading":  "Mijoz fikrlari"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "products: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "products: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Mahsulotlar",
+                                                       "heading":  "Mahsulotlar"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "categories: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "categories: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Kategoriyalar",
+                                                       "heading":  "Kategoriyalar"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "portfolio-items: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "portfolio-items: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Ishlarimiz",
+                                                       "heading":  "Ishlarimiz"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "banners: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "banners: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Bosh banner",
+                                                       "heading":  "Bosh banner"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "atelier-settings: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "atelier-settings: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Atelye haqida",
+                                                       "heading":  "Atelye haqida"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "gallery-settings: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "gallery-settings: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Atelye galereyasi",
+                                                       "heading":  "Atelye galereyasi"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "craft-process: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "craft-process: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Kashta bosqichlari",
+                                                       "heading":  "Kashta bosqichlari"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "craft-gallery: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "craft-gallery: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Jarayon suratlari",
+                                                       "heading":  "Jarayon suratlari"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "order-steps: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "order-steps: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Buyurtma bosqichlari",
+                                                       "heading":  "Buyurtma bosqichlari"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "custom-settings: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "custom-settings: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Maxsus kashta bloki",
+                                                       "heading":  "Maxsus kashta bloki"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "faq-settings: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "faq-settings: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Savol va javoblar",
+                                                       "heading":  "Savol va javoblar"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "footer-settings: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "footer-settings: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Sayt pastki qismi",
+                                                       "heading":  "Sayt pastki qismi"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "contact-settings: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "contact-settings: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Aloqa va xarita",
+                                                       "heading":  "Aloqa va xarita"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "delivery-settings: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "delivery-settings: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Yetkazib berish",
+                                                       "heading":  "Yetkazib berish"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "users: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "users: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Foydalanuvchilar",
+                                                       "heading":  "Foydalanuvchilar"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "site-settings: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "site-settings: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Umumiy sozlamalar",
+                                                       "heading":  "Umumiy sozlamalar"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "content-blocks: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "content-blocks: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Kengaytirilgan kontent",
+                                                       "heading":  "Kengaytirilgan kontent"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "notification-logs: real sidebar link opens correct editor/list and current group",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "notification-logs: sidebar label equals page heading",
+                                       "passed":  true,
+                                       "details":  {
+                                                       "menuLabel":  "Bildirishnomalar",
+                                                       "heading":  "Bildirishnomalar"
+                                                   }
+                                   },
+                                   {
+                                       "name":  "Dark theme applies without navigation changes",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "320: mobile menu opens as modal and focuses search",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "320: no horizontal document overflow",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "320: sidebar rows fit inside sidebar",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "320: search reaches site content directly",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "320: keyboard focus wraps inside mobile menu",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "320: Escape closes, makes menu inert and restores trigger focus",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "320: backdrop closes menu",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "390: mobile menu opens as modal and focuses search",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "390: no horizontal document overflow",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "390: sidebar rows fit inside sidebar",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "390: search reaches site content directly",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "390: keyboard focus wraps inside mobile menu",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "390: Escape closes, makes menu inert and restores trigger focus",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "390: backdrop closes menu",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "768: mobile menu opens as modal and focuses search",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "768: no horizontal document overflow",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "768: sidebar rows fit inside sidebar",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "768: search reaches site content directly",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "768: keyboard focus wraps inside mobile menu",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "768: Escape closes, makes menu inert and restores trigger focus",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "768: backdrop closes menu",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "1024: desktop sidebar is visible and accessible",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "1024: no horizontal document overflow",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "1024: sidebar rows fit inside sidebar",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "1024: search reaches site content directly",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "1440: desktop sidebar is visible and accessible",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "1440: no horizontal document overflow",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "1440: sidebar rows fit inside sidebar",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "1440: search reaches site content directly",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "Short screen: last content link scrolls into view and footer stays below scroll area",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "No JavaScript errors",
+                                       "passed":  true
+                                   },
+                                   {
+                                       "name":  "No failed application HTTP requests",
+                                       "passed":  true
+                                   }
+                               ],
+                    "errors":  [
+
+                               ],
+                    "httpErrors":  [
+
+                                   ],
+                    "passed":  102,
+                    "failed":  0,
+                    "visualReview":  {
+                                         "inspected":  [
+                                                           "desktop-full.png",
+                                                           "desktop-dark.png",
+                                                           "mobile-390.png"
+                                                       ],
+                                         "findings":  [
+                                                          "All five primary group headers fit above the footer at 1440 by 900.",
+                                                          "Active rows align with sibling rows without shifting.",
+                                                          "Light and dark text, icons, hierarchy and borders remain readable.",
+                                                          "Mobile rows are spacious, the close control is clear, and the backdrop separates the open menu from the page."
+                                                      ],
+                                         "remainingIssues":  [
+
+                                                             ]
+                                     }
+                },
+    "widths":  [
+                   320,
+                   390,
+                   768,
+                   1024,
+                   1440
+               ],
+    "themes":  [
+                   "atelier",
+                   "nocturne"
+               ],
+    "business_writes":  0,
+    "screenshots":  [
+                        "admin-sidebar-desktop.png",
+                        "admin-sidebar-mobile.png",
+                        "admin-sidebar-dark.png"
+                    ]
+}

@@ -1,9 +1,14 @@
 <?php
 
 $faq = require __DIR__.'/gulzoda-faq.php';
+$collection = require __DIR__.'/gulzoda-collection.php';
+$referenceDescriptions = array_map(static fn (array $item): array => [
+    'ru' => $item['description']['ru'], 'en' => $item['description']['en'],
+], $collection['products']);
 
 return [
     'brand' => 'Gulzoda',
+    'telegram_bot_username' => env('GULZODA_BOT_USERNAME', ''),
     'admin' => [
         'name' => env('ADMIN_NAME', 'Administrator'),
         'login' => env('ADMIN_LOGIN', 'admin'),
@@ -12,11 +17,11 @@ return [
     ],
     'asset_path' => '/design/gulzoda/assets/',
     'categories' => [
-        'kiyimlar' => ['name' => 'Kiyimlar', 'note' => 'Liboslarda milliy naqshlar', 'image' => 'jaket-och-rang-gul-kashtali-modelda.jpg', 'ru' => 'Одежда', 'en' => 'Clothing', 'notes' => ['ru' => 'Национальные узоры на одежде', 'en' => 'Traditional patterns on clothing']],
-        'suzanalar' => ['name' => 'Suzanalar', 'note' => 'Interyer uchun kashtali bezak', 'image' => 'suzana-romb-va-gul-naqshli-devorda.jpg', 'ru' => 'Сюзане', 'en' => 'Suzani', 'notes' => ['ru' => 'Вышитый декор для интерьера', 'en' => 'Embroidered décor for interiors']],
-        'yostiqlar' => ['name' => 'Yostiqlar', 'note' => 'Uyga rang va iliqlik', 'image' => 'yostiq-oq-qizil-kok-gul-kashtali-skameykada.jpg', 'ru' => 'Подушки', 'en' => 'Cushions', 'notes' => ['ru' => 'Цвет и уют для дома', 'en' => 'Colour and warmth for the home']],
-        'sumkalar' => ['name' => 'Sumkalar', 'note' => 'Har kuni yoningizda', 'image' => 'sumka-krem-anor-gul-kashtali-eshikda.jpg', 'ru' => 'Сумки', 'en' => 'Bags', 'notes' => ['ru' => 'Рядом с вами каждый день', 'en' => 'By your side every day']],
-        'aksessuarlar' => ['name' => 'Aksessuarlar', 'note' => 'Kichik buyumlarda nafis kashta', 'image' => 'aksessuar-gul-kashtali-xaltacha.jpg', 'ru' => 'Аксессуары', 'en' => 'Accessories', 'notes' => ['ru' => 'Тонкая вышивка на небольших изделиях', 'en' => 'Delicate embroidery on small pieces']],
+        'kiyimlar' => ['name' => 'Kiyimlar', 'note' => 'Liboslarda milliy naqshlar', 'image' => 'buxoro-zardozi-chopon.jpg', 'ru' => 'Одежда', 'en' => 'Clothing', 'notes' => ['ru' => 'Национальные узоры на одежде', 'en' => 'Traditional patterns on clothing']],
+        'suzanalar' => ['name' => 'Suzanalar', 'note' => 'Interyer uchun kashtali bezak', 'image' => 'rangli-suzana-gul-naqshlari.jpg', 'ru' => 'Сюзане', 'en' => 'Suzani', 'notes' => ['ru' => 'Вышитый декор для интерьера', 'en' => 'Embroidered décor for interiors']],
+        'yostiqlar' => ['name' => 'Yostiqlar', 'note' => 'Uyga rang va iliqlik', 'image' => 'turkcha-kashtali-yostiq.jpg', 'ru' => 'Подушки', 'en' => 'Cushions', 'notes' => ['ru' => 'Цвет и уют для дома', 'en' => 'Colour and warmth for the home']],
+        'sumkalar' => ['name' => 'Sumkalar', 'note' => 'Har kuni yoningizda', 'image' => 'buxoro-kashtali-sumkalar.jpg', 'ru' => 'Сумки', 'en' => 'Bags', 'notes' => ['ru' => 'Рядом с вами каждый день', 'en' => 'By your side every day']],
+        'aksessuarlar' => ['name' => 'Aksessuarlar', 'note' => 'Kichik buyumlarda nafis kashta', 'image' => 'qoraqalpoq-kashtali-doppilar.jpg', 'ru' => 'Аксессуары', 'en' => 'Accessories', 'notes' => ['ru' => 'Тонкая вышивка на небольших изделиях', 'en' => 'Delicate embroidery on small pieces']],
     ],
     'product_descriptions' => [
         'GZ-101' => [
@@ -75,6 +80,7 @@ return [
             'ru' => 'На светлом прямоугольном полотне — ромбовидные секции, цветы, гранаты и вышитая кайма. Показаны общий вид и крупный план.',
             'en' => 'A light rectangular textile with diamond-shaped sections, flowers, pomegranates and an embroidered border. Shown in an overall view and a close-up.',
         ],
+        ...$referenceDescriptions,
     ],
     'contact' => [
         'phone' => '+998 90 000 00 00',
@@ -97,15 +103,15 @@ return [
             'eyebrow' => 'GULZODA ATELYESI',
             'title' => 'Bir naqsh. Turli buyumlarda o‘ziga xos ko‘rinish.',
             'text' => 'Gulzoda — kashtali liboslar va uy bezaklarini bir joyga jamlagan atelye. Kolleksiyadan buyum tanlang yoki rang, naqsh va o‘lchamni o‘zingizga moslashtirish uchun murojaat qiling.',
-            'image' => '/design/gulzoda/assets/qolda-kashta-jarayoni.jpg',
-            'detail_image' => '/design/gulzoda/assets/suzana-och-rang-anor-va-gul-naqshli.jpg',
+            'image' => '/design/gulzoda/assets/ochiq-havoda-gul-kashtalash-qollar.jpg',
+            'detail_image' => '/design/gulzoda/assets/rangli-gullar-kashtalangan-mato-detali.jpg',
             'image_note' => 'Kashta jarayonining tashqi surat namunasi',
         ],
         'gallery' => [
-            ['image' => '/design/gulzoda/assets/suzana-och-rang-anor-va-gul-naqshli.jpg', 'title' => 'Anor va gul naqshlari'],
-            ['image' => '/design/gulzoda/assets/jaket-och-rang-gul-kashtali-modelda.jpg', 'title' => 'Libosda gul kashtasi'],
-            ['image' => '/design/gulzoda/assets/sumka-krem-anor-gul-kashtali-eshikda.jpg', 'title' => 'Sumkada milliy naqsh'],
-            ['image' => '/design/gulzoda/assets/suzana-gul-qush-va-anor-naqshli-yaqin.jpg', 'title' => 'Gul, qush va anor kashtasi'],
+            ['image' => '/design/gulzoda/assets/sham-yonida-qizil-gul-kashtalash.jpg', 'title' => 'Atirgul kashtasini tikish'],
+            ['image' => '/design/gulzoda/assets/qizil-yengdagi-gul-kashta-detali.jpg', 'title' => 'Yengdagi gul va barg kashtasi'],
+            ['image' => '/design/gulzoda/assets/qora-matoda-qizil-gul-kashta.jpg', 'title' => 'Qora matoda gulli kashta'],
+            ['image' => '/design/gulzoda/assets/pushti-orxideya-kashtasi-asboblar.jpg', 'title' => 'Chambarakda orxideya kashtasi'],
         ],
         'craft_process' => [
             ['title' => 'Naqsh va rang', 'text' => 'Buyumga mos naqsh, ranglar va joylashuvni tanlaymiz.'],
@@ -155,10 +161,10 @@ return [
                 'hero' => ['title' => 'Вышитая одежда и изящные изделия', 'text' => 'Национальная вышивка на одежде, сюзане, подушках, сумках и аксессуарах. Коллекция и индивидуальные заказы.', 'primary_label' => 'Смотреть каталог', 'secondary_label' => 'Заказать вышивку'],
                 'about' => ['title' => 'Один узор. Особенный характер каждого изделия.', 'text' => 'Gulzoda объединяет вышитую одежду и декор для дома. Выберите изделие или обсудите подходящие вам цвет, узор и размер.', 'image_note' => 'Стороннее фото процесса вышивки'],
                 'gallery' => [
-                    ['image' => '/design/gulzoda/assets/suzana-och-rang-anor-va-gul-naqshli.jpg', 'title' => 'Гранаты и цветочные узоры'],
-                    ['image' => '/design/gulzoda/assets/jaket-och-rang-gul-kashtali-modelda.jpg', 'title' => 'Цветочная вышивка на одежде'],
-                    ['image' => '/design/gulzoda/assets/sumka-krem-anor-gul-kashtali-eshikda.jpg', 'title' => 'Национальный узор на сумке'],
-                    ['image' => '/design/gulzoda/assets/suzana-gul-qush-va-anor-naqshli-yaqin.jpg', 'title' => 'Вышивка с цветами, птицами и гранатами'],
+                    ['image' => '/design/gulzoda/assets/sham-yonida-qizil-gul-kashtalash.jpg', 'title' => 'Процесс вышивки розы'],
+                    ['image' => '/design/gulzoda/assets/qizil-yengdagi-gul-kashta-detali.jpg', 'title' => 'Цветы и листья на рукаве'],
+                    ['image' => '/design/gulzoda/assets/qora-matoda-qizil-gul-kashta.jpg', 'title' => 'Цветочная вышивка на чёрной ткани'],
+                    ['image' => '/design/gulzoda/assets/pushti-orxideya-kashtasi-asboblar.jpg', 'title' => 'Вышивка орхидеи в пяльцах'],
                 ],
                 'craft_gallery' => [
                     ['image' => '/design/gulzoda/assets/chambarakda-kashta-tikish-qollar.jpg', 'title' => 'Ручная вышивка в пяльцах'],
@@ -198,10 +204,10 @@ return [
                 'hero' => ['title' => 'Embroidered clothing and elegant pieces', 'text' => 'Traditional embroidery on clothing, suzani, cushions, bags and accessories. Explore the collection or request a custom piece.', 'primary_label' => 'Browse the catalogue', 'secondary_label' => 'Custom embroidery'],
                 'about' => ['title' => 'One pattern. A different character in every piece.', 'text' => 'Gulzoda brings embroidered clothing and home décor together. Choose a piece or discuss your preferred colour, pattern and size.', 'image_note' => 'External photograph illustrating the embroidery process'],
                 'gallery' => [
-                    ['image' => '/design/gulzoda/assets/suzana-och-rang-anor-va-gul-naqshli.jpg', 'title' => 'Pomegranates and floral patterns'],
-                    ['image' => '/design/gulzoda/assets/jaket-och-rang-gul-kashtali-modelda.jpg', 'title' => 'Floral embroidery on clothing'],
-                    ['image' => '/design/gulzoda/assets/sumka-krem-anor-gul-kashtali-eshikda.jpg', 'title' => 'Traditional patterns on a bag'],
-                    ['image' => '/design/gulzoda/assets/suzana-gul-qush-va-anor-naqshli-yaqin.jpg', 'title' => 'Flowers, birds and pomegranate embroidery'],
+                    ['image' => '/design/gulzoda/assets/sham-yonida-qizil-gul-kashtalash.jpg', 'title' => 'Embroidering a rose'],
+                    ['image' => '/design/gulzoda/assets/qizil-yengdagi-gul-kashta-detali.jpg', 'title' => 'Floral embroidery on a sleeve'],
+                    ['image' => '/design/gulzoda/assets/qora-matoda-qizil-gul-kashta.jpg', 'title' => 'Floral embroidery on black fabric'],
+                    ['image' => '/design/gulzoda/assets/pushti-orxideya-kashtasi-asboblar.jpg', 'title' => 'Orchid embroidery in a hoop'],
                 ],
                 'craft_gallery' => [
                     ['image' => '/design/gulzoda/assets/chambarakda-kashta-tikish-qollar.jpg', 'title' => 'Hand embroidery in a hoop'],

@@ -1,0 +1,345 @@
+{
+  "date": "2026-11-30",
+  "preview": "http://127.0.0.1:8016/",
+  "request": "More real, subject-appropriate photographs in the catalogue, portfolio and featured products.",
+  "new_public_photographs": 15,
+  "selection": "Each selected image was visually inspected. Printed decoration, sequins-only boots, unrelated scenes and duplicate crops were rejected. No AI image generation or local bitmap editing was used.",
+  "catalogue": {
+    "previous_products": 14,
+    "new_samples": 9,
+    "total_products": 23,
+    "new_items": [
+      {
+        "sku": "GZ-104",
+        "name": "Kashtali oq ustki ko‘ylak",
+        "category": "kiyimlar",
+        "image": "uy-va-osimlik-kashtali-oq-ustki-koylak.jpg",
+        "sample_price_uzs": 680000
+      },
+      {
+        "sku": "GZ-105",
+        "name": "Qora kashtali oq kofta",
+        "category": "kiyimlar",
+        "image": "qora-naqsh-kashtali-oq-kofta.jpg",
+        "sample_price_uzs": 420000
+      },
+      {
+        "sku": "GZ-404",
+        "name": "Sariq gulli mato sumka",
+        "category": "sumkalar",
+        "image": "botanik-kashtali-tabiiy-sumka.jpg",
+        "sample_price_uzs": 320000
+      },
+      {
+        "sku": "GZ-405",
+        "name": "Zaytun rang kashtali sumka",
+        "category": "sumkalar",
+        "image": "sariq-gul-kashtali-yashil-sumka.jpg",
+        "sample_price_uzs": 295000
+      },
+      {
+        "sku": "GZ-502",
+        "name": "Rangli naqshli do‘ppi",
+        "category": "aksessuarlar",
+        "image": "rangli-osimlik-naqshli-kashtali-doppi.jpg",
+        "sample_price_uzs": 180000
+      },
+      {
+        "sku": "GZ-303",
+        "name": "Moychechak kashtali yostiq",
+        "category": "yostiqlar",
+        "image": "moychechak-gulli-kashtali-yostiqlar.jpg",
+        "sample_price_uzs": 220000
+      },
+      {
+        "sku": "GZ-304",
+        "name": "Bordo geometrik kashtali yostiq",
+        "category": "yostiqlar",
+        "image": "bordo-geometrik-xoch-kashtali-yostiq.jpg",
+        "sample_price_uzs": 240000
+      },
+      {
+        "sku": "GZ-206",
+        "name": "Rangli gulli devor suzanasi",
+        "category": "suzanalar",
+        "image": "oq-suzana-rangli-rozetka-gullar.jpg",
+        "sample_price_uzs": 1850000
+      },
+      {
+        "sku": "GZ-207",
+        "name": "Ko‘k-binafsha gulli suzana",
+        "category": "suzanalar",
+        "image": "kok-binafsha-gul-kashtali-suzana.jpg",
+        "sample_price_uzs": 1650000
+      }
+    ],
+    "featured_skus": [
+      "GZ-105",
+      "GZ-404",
+      "GZ-303",
+      "GZ-206"
+    ],
+    "presentation": "New items are marked samples, made to order, stock zero. Prices are presentation examples using the existing category sample ranges, not quotations from the photographed makers. External photo labels, source links and a custom-order explanation appear in product details.",
+    "unchanged": "Original fourteen SKU identities, names, prices, main photos, galleries and stock. Only the four unchanged original sample featured flags were cleared in favour of the new curated row.",
+    "options": "Skullcap GZ-502 uses proposed head sizes 54/56/58/60 cm rather than pouch dimensions. All choices are custom-order proposals, not asserted specifications of the photographed goods."
+  },
+  "portfolio": {
+    "items": [
+      {
+        "record_slug": "gulzoda-portfolio-gz-101",
+        "title": "Milliy yopinchiqda kashta",
+        "image": "milliy-kashtali-yopinchiq.jpg"
+      },
+      {
+        "record_slug": "gulzoda-portfolio-gz-201",
+        "title": "Yirik gulli suzana kompozitsiyasi",
+        "image": "buxoro-suzana-yirik-gullar.jpg"
+      },
+      {
+        "record_slug": "gulzoda-portfolio-gz-301",
+        "title": "Do‘ppida gul kashtasi",
+        "image": "toshkent-gul-kashtali-doppi.jpg"
+      },
+      {
+        "record_slug": "gulzoda-portfolio-gz-401",
+        "title": "Sumkada qizil gul kashtasi",
+        "image": "qizil-gul-kashtali-bej-sumka.jpg"
+      },
+      {
+        "record_slug": "gulzoda-portfolio-gz-204",
+        "title": "To‘q asosda doira kashtalari",
+        "image": "nukus-suzana-devor-kashtasi.jpg"
+      },
+      {
+        "record_slug": "gulzoda-portfolio-gz-205",
+        "title": "Baxmal libosda kashta detali",
+        "image": "baxmal-libos-kashta-detali.jpg"
+      }
+    ],
+    "photos_shared_with_catalogue": 0,
+    "presentation": "Six distinct external embroidery examples, clearly introduced as such. They do not claim Gulzoda completed these works. Titles and descriptions match visible subjects in UZ/RU/EN.",
+    "layout": "Three columns with equal 260px rows on desktop; two columns with equal 200px rows on mobile. All six cards remain visible at intermediate widths."
+  },
+  "provenance": {
+    "resource_manifests": [
+      "resources/images/references/catalog-real-fashion/sources.json",
+      "resources/images/references/catalog-real-home/sources.json",
+      "resources/images/references/portfolio-real/sources.json"
+    ],
+    "public_manifest": "public/design/gulzoda/assets/sources.json",
+    "public_credits": "public/storefront/photo-credits.js",
+    "total_public_credit_entries": 33,
+    "unique_public_source_hashes": 33,
+    "bytes": "Every selected public image matches its downloaded resource SHA256. CSS cover framing affects thumbnails only; viewers expose full photographs.",
+    "sources": [
+      {
+        "file": "qizil-gul-kashtali-bej-sumka.jpg",
+        "author": "Amjed wani",
+        "source_url": "https://www.pexels.com/photo/bag-with-flowers-pattern-26610519/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "sha256": "352ad64989a52959f5c1d5a84f73c018928e22cbe55bf3313ef5734e827b9f1e"
+      },
+      {
+        "file": "botanik-kashtali-tabiiy-sumka.jpg",
+        "author": "Sena Yıldırım",
+        "source_url": "https://www.pexels.com/photo/a-cotton-tote-bag-with-flowers-and-leaves-design-9587440/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "sha256": "319ac6ab33a14ed08b5757aecd9098f2b60f4b6245a006f7a938335691452c7e"
+      },
+      {
+        "file": "sariq-gul-kashtali-yashil-sumka.jpg",
+        "author": "Yulia Polyakova",
+        "source_url": "https://www.pexels.com/photo/womans-hands-holding-olive-colour-textile-bag-with-embroidered-yellow-flower-9801271/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "sha256": "b7128205ac7cebf5d668bd6067294f520ec7da7965864c55b4efecfe7a1c8799"
+      },
+      {
+        "file": "uy-va-osimlik-kashtali-oq-ustki-koylak.jpg",
+        "author": "Feyza Altun",
+        "source_url": "https://www.pexels.com/photo/person-in-white-embroidered-cotton-over-shirt-holding-a-handbag-13865706/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "sha256": "4c0fcff1980b8ef8bf9cd45c1852b3d2be9d83b056ff2d5744c1e7831ffbafd9"
+      },
+      {
+        "file": "qora-naqsh-kashtali-oq-kofta.jpg",
+        "author": "Nadin Sh",
+        "source_url": "https://www.pexels.com/photo/embroidered-blouse-on-display-13623433/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "sha256": "69875f86c560fe1ce8200efeccd03a171c85b1a8d5f0ed7b70f7450c79ae55c5"
+      },
+      {
+        "file": "rangli-osimlik-naqshli-kashtali-doppi.jpg",
+        "author": "Jamshid Nurkulov",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Uzbek_skullcap_on_the_stairs_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sha256": "46ac15eda1f3e7cec827a6cafd78048ecf4ba47bf71b2ce0c6cf9d9e91fc6973"
+      },
+      {
+        "file": "oq-suzana-rangli-rozetka-gullar.jpg",
+        "author": "Annie Dalbéra / dalbera",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Suzani_(Boukhara,_Ouzb%C3%A9kistan)_(5657423581).jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "sha256": "88165ca262a76e7a801b3176fb2fa40deb92bdb27d3d33adecaec0686fc0c265"
+      },
+      {
+        "file": "kok-binafsha-gul-kashtali-suzana.jpg",
+        "author": "Ji-Elle",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boukhara-Suzani_(2).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sha256": "8671cf4689a8ce0d94f50e5d848c825a93133876d8bf767029cb950353ee34f6"
+      },
+      {
+        "file": "bordo-geometrik-xoch-kashtali-yostiq.jpg",
+        "author": "Rizarios Crafting School students and faculty",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hand-stitched_pillow.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sha256": "ef9b144d8896756f11ee72694e7b56b1e5586bac4c8af84848c2050102d005c0"
+      },
+      {
+        "file": "moychechak-gulli-kashtali-yostiqlar.jpg",
+        "author": "yasminizm",
+        "source_url": "https://www.pexels.com/photo/cozy-decor-with-vintage-radio-and-floral-pillow-30446161/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "sha256": "0b8b76b50adfcb249bce2453f028738b314aa772eefd1a9e88b7b66b3f6613a0"
+      },
+      {
+        "file": "toshkent-gul-kashtali-doppi.jpg",
+        "author": "Ji-Elle",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tashkent-National_Uzbek_skull-cap_(4).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sha256": "dbf60ca2b6e1ff7557e330a5041252990b85387a45df91192b1d9fac6219db03"
+      },
+      {
+        "file": "baxmal-libos-kashta-detali.jpg",
+        "author": "dalbera",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Uzbekistan_embroidery.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "sha256": "8a0dc3308e922c7cd5ae06a137e3268e63c1f02e542f012ed297dd2469289359"
+      },
+      {
+        "file": "milliy-kashtali-yopinchiq.jpg",
+        "author": "Elamanovaelvina",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Uzbek_girl_in_traditional_clothing.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sha256": "d8a7b3f88b025b4577751aa594a85f45fd0481e3150c7514bed501668fbcd060"
+      },
+      {
+        "file": "buxoro-suzana-yirik-gullar.jpg",
+        "author": "Hiart",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Embroidery_from_Bukhara_Doris_Duke_Foundation_for_Islamic_Art_85.81.JPG",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sha256": "7baea2a977e693a218c858adf6ec51ade2c725d1de78bbcca81d8de3ac802d9d"
+      },
+      {
+        "file": "nukus-suzana-devor-kashtasi.jpg",
+        "author": "Carl Ha",
+        "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%B3zana,_wall_embroidery,_1970%E2%80%9380.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sha256": "f839c77d719d5714953cc634221b978bdde148f2b0800eb5cb2f07359e051b6e"
+      }
+    ]
+  },
+  "implementation": {
+    "configuration": "config/gulzoda-collection.php",
+    "seeding": "GulzodaCatalogSeeder creates new reference SKUs and the six portfolio defaults idempotently. Existing managed records are not replaced by a normal seed.",
+    "local_data_update": "A guarded transaction added the nine samples, replaced only the six recognized unchanged portfolio defaults with matching translations, and changed four known sample featured flags. No managed rows were skipped. Snapshot and update result are in ignored .codex/catalog-real/.",
+    "scope": "Local Gulzoda database only. No customer/order records, credentials, server configuration or deployment changed. The approved hero, Meros logo and previously requested checkout/review positions remain."
+  },
+  "verification": {
+    "storefront_php": {
+      "tests": 18,
+      "assertions": 267,
+      "result": "passed"
+    },
+    "admin_navigation_php": {
+      "tests": 5,
+      "assertions": 80,
+      "result": "passed"
+    },
+    "full_php_run": {
+      "passed": 115,
+      "stale_test_expectations": 2,
+      "assertions": 1080,
+      "resolution": "Two admin pagination tests still expected the old 14-product seed. Expected totals, second-page range and row count were corrected for 23 products; the entire five-test admin navigation class then passed. No application changes were needed for these failures."
+    },
+    "syntax": "PHP and JavaScript syntax checks passed.",
+    "browser_report": ".codex/catalog-real/qa.json",
+    "browser": {
+      "passed": true,
+      "cases": 6,
+      "checks": 198,
+      "locales": [
+        "uz",
+        "ru",
+        "en"
+      ],
+      "widths": [
+        1440,
+        390
+      ],
+      "application_posts": 0,
+      "javascript_exceptions": 0,
+      "checks_included": [
+        "23 catalogue cards and nine new samples",
+        "All photographs loaded",
+        "Six localized portfolio lightboxes",
+        "33 source/license pairs",
+        "All five category filters and SKU search",
+        "Skullcap head sizes and variant cart add/remove",
+        "External-reference source labels",
+        "Checkout directly before delivery and reviews above footer",
+        "No horizontal overflow"
+      ],
+      "external_requests": "The QA request guard aborted four Google Maps telemetry POST attempts; these are recorded separately from application requests and errors."
+    },
+    "gallery_layout": {
+      "passed": true,
+      "widths": [
+        1440,
+        850,
+        390
+      ],
+      "visible_cards": 6,
+      "desktop_row_height": 260,
+      "mobile_row_height": 200,
+      "report": ".codex/catalog-real/visual-followup.json"
+    },
+    "screenshots": [
+      ".codex/catalog-real/portfolio-1440.png",
+      ".codex/catalog-real/featured-1440.png",
+      ".codex/catalog-real/catalogue-1440.png",
+      ".codex/catalog-real/portfolio-390.png",
+      ".codex/catalog-real/featured-390.png",
+      ".codex/catalog-real/catalogue-390.png"
+    ]
+  },
+  "repetition": {
+    "scope": "Default homepage photographic placements, excluding logo and approved decorative hero artwork.",
+    "before": {
+      "placements": 40,
+      "unique_photos": 30,
+      "maximum_repetition": 3
+    },
+    "after": {
+      "placements": 49,
+      "unique_photos": 45,
+      "maximum_repetition": 2
+    },
+    "remaining_reuse": "Only the four featured products also appear in the catalogue; all six portfolio photographs are separate."
+  }
+}

@@ -17,9 +17,18 @@
     if ($rows === []) $rows[] = $emptyRow;
 @endphp
 
-<div id="{{ $name }}" class="admin-form-card-list space-y-4" tabindex="-1" @if ($hasFieldErrors ?? false) aria-describedby="{{ $name }}-error" @endif x-data="{ rows: @js($rows), emptyRow: @js($emptyRow), addRow() { if (this.rows.length < 20) this.rows.push({ ...this.emptyRow }); } }">
+<div id="{{ $name }}" class="admin-form-card-list space-y-4" tabindex="-1" @if ($hasFieldErrors ?? false) aria-describedby="{{ $name }}-error" @endif x-data="{ rows: @js($rows), emptyRow: @js($emptyRow), addRow() { if (this.rows.length < 20) this.rows.push({ ...this.emptyRow, _new: true }); } }">
     <template x-for="(row, index) in rows" :key="index">
-        <article class="admin-form-list-card rounded-2xl border border-white/10 p-5" :class="{ 'is-removed': row._remove }">
+        <details class="admin-form-list-card" :class="{ 'is-removed': row._remove }" :open="index === 0 || row._new || {{ ($hasFieldErrors ?? false) ? 'true' : 'false' }}">
+            <summary>
+                @foreach ($field['fields'] as $child)
+                    @if ($child['type'] === 'image')
+                        <template x-if="row['_preview_{{ $child['name'] }}']"><img :src="row['_preview_{{ $child['name'] }}']" alt="" width="48" height="48"></template>
+                    @endif
+                @endforeach
+                <strong x-text="row.title || row.question || (index + 1) + '-karta'"></strong>
+            </summary>
+            <div class="admin-form-list-card-body">
             <input type="hidden" :name="'{{ $name }}[' + index + '][_remove]'" :value="row._remove ? '1' : '0'">
             <div class="flex flex-wrap items-center justify-between gap-3">
                 <strong x-text="(index + 1) + '-karta'"></strong>
@@ -44,7 +53,8 @@
                     </label>
                 @endforeach
             </div>
-        </article>
+            </div>
+        </details>
     </template>
     <button type="button" class="admin-button" @click="addRow(); $dispatch('change')" :disabled="rows.length >= 20">+ Karta qo‘shish</button>
     <p x-show="rows.length >= 20" class="text-sm text-stone-400">Bir bo‘limga ko‘pi bilan 20 ta karta qo‘shiladi.</p>

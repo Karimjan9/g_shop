@@ -1,0 +1,1704 @@
+{
+  "stage": "local",
+  "origin": "http://127.0.0.1:8016",
+  "testedAt": "2026-11-30T16:50:42.213Z",
+  "httpsValidation": "local HTTP",
+  "passed": 30,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "uz: selected default has no chooser or query rewrite",
+      "passed": true
+    },
+    {
+      "name": "uz: actual rendered font is local Marck Script",
+      "passed": true,
+      "detail": [
+        {
+          "familyName": "Marck Script",
+          "postScriptName": "MarckScript-Regular",
+          "isCustomFont": true,
+          "glyphCount": 18
+        }
+      ]
+    },
+    {
+      "name": "uz/1440: stitched labels, destinations and header fit",
+      "passed": true,
+      "detail": {
+        "locale": "uz",
+        "width": 1440,
+        "mobile": false,
+        "overflow": 0,
+        "concept": "dastxat",
+        "icons": "chok",
+        "ornament": "islimiy",
+        "matches": true,
+        "style": true,
+        "fit": true,
+        "items": [
+          {
+            "x": 266,
+            "y": 18,
+            "right": 436.328125,
+            "bottom": 86,
+            "w": 170.328125,
+            "h": 68,
+            "text": "Kashta kolleksiyasi",
+            "href": "#katalog",
+            "title": {
+              "x": 282,
+              "y": 30,
+              "right": 420.328125,
+              "bottom": 74,
+              "w": 138.328125,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 443.328125,
+            "y": 18,
+            "right": 601.15625,
+            "bottom": 86,
+            "w": 157.828125,
+            "h": 68,
+            "text": "Siz uchun kashta",
+            "href": "#maxsus-kashta",
+            "title": {
+              "x": 459.328125,
+              "y": 30,
+              "right": 585.15625,
+              "bottom": 74,
+              "w": 125.828125,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 608.15625,
+            "y": 18,
+            "right": 781.984375,
+            "bottom": 86,
+            "w": 173.828125,
+            "h": 68,
+            "text": "Naqshlar galereyasi",
+            "href": "#ishlarimiz",
+            "title": {
+              "x": 624.15625,
+              "y": 30,
+              "right": 765.984375,
+              "bottom": 74,
+              "w": 141.828125,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 788.984375,
+            "y": 18,
+            "right": 931.71875,
+            "bottom": 86,
+            "w": 142.734375,
+            "h": 68,
+            "text": "Atelye hikoyasi",
+            "href": "#atelye",
+            "title": {
+              "x": 804.984375,
+              "y": 30,
+              "right": 915.71875,
+              "bottom": 74,
+              "w": 110.734375,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 938.71875,
+            "y": 18,
+            "right": 1064.328125,
+            "bottom": 86,
+            "w": 125.609375,
+            "h": 68,
+            "text": "Bizga yozing",
+            "href": "#aloqa",
+            "title": {
+              "x": 954.71875,
+              "y": 30,
+              "right": 1048.328125,
+              "bottom": 74,
+              "w": 93.609375,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          }
+        ],
+        "nativeIcons": true
+      }
+    },
+    {
+      "name": "uz/1024: stitched labels, destinations and header fit",
+      "passed": true,
+      "detail": {
+        "locale": "uz",
+        "width": 1024,
+        "mobile": false,
+        "overflow": 0,
+        "concept": "dastxat",
+        "icons": "chok",
+        "ornament": "islimiy",
+        "matches": true,
+        "style": true,
+        "fit": true,
+        "items": [
+          {
+            "x": 153,
+            "y": 19.109375,
+            "right": 277.5625,
+            "bottom": 84.890625,
+            "w": 124.5625,
+            "h": 65.78125,
+            "text": "Kashta kolleksiyasi",
+            "href": "#katalog",
+            "title": {
+              "x": 163,
+              "y": 31.109375,
+              "right": 267.5625,
+              "bottom": 72.890625,
+              "w": 104.5625,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 282.5625,
+            "y": 19.109375,
+            "right": 397.671875,
+            "bottom": 84.890625,
+            "w": 115.109375,
+            "h": 65.78125,
+            "text": "Siz uchun kashta",
+            "href": "#maxsus-kashta",
+            "title": {
+              "x": 292.5625,
+              "y": 31.109375,
+              "right": 387.671875,
+              "bottom": 72.890625,
+              "w": 95.109375,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 402.671875,
+            "y": 19.109375,
+            "right": 529.875,
+            "bottom": 84.890625,
+            "w": 127.203125,
+            "h": 65.78125,
+            "text": "Naqshlar galereyasi",
+            "href": "#ishlarimiz",
+            "title": {
+              "x": 412.671875,
+              "y": 31.109375,
+              "right": 519.875,
+              "bottom": 72.890625,
+              "w": 107.203125,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 534.875,
+            "y": 19.109375,
+            "right": 638.578125,
+            "bottom": 84.890625,
+            "w": 103.703125,
+            "h": 65.78125,
+            "text": "Atelye hikoyasi",
+            "href": "#atelye",
+            "title": {
+              "x": 544.875,
+              "y": 31.109375,
+              "right": 628.578125,
+              "bottom": 72.890625,
+              "w": 83.703125,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 643.578125,
+            "y": 19.109375,
+            "right": 734.328125,
+            "bottom": 84.890625,
+            "w": 90.75,
+            "h": 65.78125,
+            "text": "Bizga yozing",
+            "href": "#aloqa",
+            "title": {
+              "x": 653.578125,
+              "y": 31.109375,
+              "right": 724.328125,
+              "bottom": 72.890625,
+              "w": 70.75,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          }
+        ],
+        "nativeIcons": true
+      }
+    },
+    {
+      "name": "uz/390: stitched labels, destinations and header fit",
+      "passed": true,
+      "detail": {
+        "locale": "uz",
+        "width": 390,
+        "mobile": true,
+        "overflow": 0,
+        "concept": "dastxat",
+        "icons": "chok",
+        "ornament": "islimiy",
+        "matches": true,
+        "style": true,
+        "fit": true,
+        "items": [
+          {
+            "x": 86.53125,
+            "y": 95,
+            "right": 303.453125,
+            "bottom": 148.296875,
+            "w": 216.921875,
+            "h": 53.296875,
+            "text": "Kashta kolleksiyasi",
+            "href": "#katalog",
+            "title": {
+              "x": 105.53125,
+              "y": 109,
+              "right": 280.046875,
+              "bottom": 134.296875,
+              "w": 174.515625,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 86.53125,
+            "y": 155.296875,
+            "right": 303.453125,
+            "bottom": 208.59375,
+            "w": 216.921875,
+            "h": 53.296875,
+            "text": "Siz uchun kashta",
+            "href": "#maxsus-kashta",
+            "title": {
+              "x": 105.53125,
+              "y": 169.296875,
+              "right": 264.265625,
+              "bottom": 194.59375,
+              "w": 158.734375,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 86.53125,
+            "y": 215.59375,
+            "right": 303.453125,
+            "bottom": 268.890625,
+            "w": 216.921875,
+            "h": 53.296875,
+            "text": "Naqshlar galereyasi",
+            "href": "#ishlarimiz",
+            "title": {
+              "x": 105.53125,
+              "y": 229.59375,
+              "right": 284.453125,
+              "bottom": 254.890625,
+              "w": 178.921875,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 86.53125,
+            "y": 275.890625,
+            "right": 303.453125,
+            "bottom": 329.1875,
+            "w": 216.921875,
+            "h": 53.296875,
+            "text": "Atelye hikoyasi",
+            "href": "#atelye",
+            "title": {
+              "x": 105.53125,
+              "y": 289.890625,
+              "right": 245.234375,
+              "bottom": 315.1875,
+              "w": 139.703125,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 86.53125,
+            "y": 336.1875,
+            "right": 303.453125,
+            "bottom": 389.484375,
+            "w": 216.921875,
+            "h": 53.296875,
+            "text": "Bizga yozing",
+            "href": "#aloqa",
+            "title": {
+              "x": 105.53125,
+              "y": 350.1875,
+              "right": 223.625,
+              "bottom": 375.484375,
+              "w": 118.09375,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          }
+        ],
+        "nativeIcons": true
+      }
+    },
+    {
+      "name": "uz/320: stitched labels, destinations and header fit",
+      "passed": true,
+      "detail": {
+        "locale": "uz",
+        "width": 320,
+        "mobile": true,
+        "overflow": 0,
+        "concept": "dastxat",
+        "icons": "chok",
+        "ornament": "islimiy",
+        "matches": true,
+        "style": true,
+        "fit": true,
+        "items": [
+          {
+            "x": 51.53125,
+            "y": 95,
+            "right": 268.453125,
+            "bottom": 148.296875,
+            "w": 216.921875,
+            "h": 53.296875,
+            "text": "Kashta kolleksiyasi",
+            "href": "#katalog",
+            "title": {
+              "x": 70.53125,
+              "y": 109,
+              "right": 245.046875,
+              "bottom": 134.296875,
+              "w": 174.515625,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 51.53125,
+            "y": 155.296875,
+            "right": 268.453125,
+            "bottom": 208.59375,
+            "w": 216.921875,
+            "h": 53.296875,
+            "text": "Siz uchun kashta",
+            "href": "#maxsus-kashta",
+            "title": {
+              "x": 70.53125,
+              "y": 169.296875,
+              "right": 229.265625,
+              "bottom": 194.59375,
+              "w": 158.734375,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 51.53125,
+            "y": 215.59375,
+            "right": 268.453125,
+            "bottom": 268.890625,
+            "w": 216.921875,
+            "h": 53.296875,
+            "text": "Naqshlar galereyasi",
+            "href": "#ishlarimiz",
+            "title": {
+              "x": 70.53125,
+              "y": 229.59375,
+              "right": 249.453125,
+              "bottom": 254.890625,
+              "w": 178.921875,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 51.53125,
+            "y": 275.890625,
+            "right": 268.453125,
+            "bottom": 329.1875,
+            "w": 216.921875,
+            "h": 53.296875,
+            "text": "Atelye hikoyasi",
+            "href": "#atelye",
+            "title": {
+              "x": 70.53125,
+              "y": 289.890625,
+              "right": 210.234375,
+              "bottom": 315.1875,
+              "w": 139.703125,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 51.53125,
+            "y": 336.1875,
+            "right": 268.453125,
+            "bottom": 389.484375,
+            "w": 216.921875,
+            "h": 53.296875,
+            "text": "Bizga yozing",
+            "href": "#aloqa",
+            "title": {
+              "x": 70.53125,
+              "y": 350.1875,
+              "right": 188.625,
+              "bottom": 375.484375,
+              "w": 118.09375,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          }
+        ],
+        "nativeIcons": true
+      }
+    },
+    {
+      "name": "ru: selected default has no chooser or query rewrite",
+      "passed": true
+    },
+    {
+      "name": "ru: actual rendered font is local Marck Script",
+      "passed": true,
+      "detail": [
+        {
+          "familyName": "Marck Script",
+          "postScriptName": "MarckScript-Regular",
+          "isCustomFont": true,
+          "glyphCount": 16
+        }
+      ]
+    },
+    {
+      "name": "ru/1440: stitched labels, destinations and header fit",
+      "passed": true,
+      "detail": {
+        "locale": "ru",
+        "width": 1440,
+        "mobile": false,
+        "overflow": 0,
+        "concept": "dastxat",
+        "icons": "chok",
+        "ornament": "islimiy",
+        "matches": true,
+        "style": true,
+        "fit": true,
+        "items": [
+          {
+            "x": 266,
+            "y": 18,
+            "right": 443.28125,
+            "bottom": 86,
+            "w": 177.28125,
+            "h": 68,
+            "text": "Коллекция вышивки",
+            "href": "#katalog",
+            "title": {
+              "x": 282,
+              "y": 30,
+              "right": 427.28125,
+              "bottom": 74,
+              "w": 145.28125,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 450.28125,
+            "y": 18,
+            "right": 608.484375,
+            "bottom": 86,
+            "w": 158.203125,
+            "h": 68,
+            "text": "Вышивка для вас",
+            "href": "#maxsus-kashta",
+            "title": {
+              "x": 466.28125,
+              "y": 30,
+              "right": 592.484375,
+              "bottom": 74,
+              "w": 126.203125,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 615.484375,
+            "y": 18,
+            "right": 752.875,
+            "bottom": 86,
+            "w": 137.390625,
+            "h": 68,
+            "text": "Галерея узоров",
+            "href": "#ishlarimiz",
+            "title": {
+              "x": 631.484375,
+              "y": 30,
+              "right": 736.875,
+              "bottom": 74,
+              "w": 105.390625,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 759.875,
+            "y": 18,
+            "right": 909.125,
+            "bottom": 86,
+            "w": 149.25,
+            "h": 68,
+            "text": "История ателье",
+            "href": "#atelye",
+            "title": {
+              "x": 775.875,
+              "y": 30,
+              "right": 893.125,
+              "bottom": 74,
+              "w": 117.25,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 916.125,
+            "y": 18,
+            "right": 1062.765625,
+            "bottom": 86,
+            "w": 146.640625,
+            "h": 68,
+            "text": "Напишите нам",
+            "href": "#aloqa",
+            "title": {
+              "x": 932.125,
+              "y": 30,
+              "right": 1046.765625,
+              "bottom": 74,
+              "w": 114.640625,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          }
+        ],
+        "nativeIcons": true
+      }
+    },
+    {
+      "name": "ru/1024: stitched labels, destinations and header fit",
+      "passed": true,
+      "detail": {
+        "locale": "ru",
+        "width": 1024,
+        "mobile": false,
+        "overflow": 0,
+        "concept": "dastxat",
+        "icons": "chok",
+        "ornament": "islimiy",
+        "matches": true,
+        "style": true,
+        "fit": true,
+        "items": [
+          {
+            "x": 153,
+            "y": 19.109375,
+            "right": 282.359375,
+            "bottom": 84.890625,
+            "w": 129.359375,
+            "h": 65.78125,
+            "text": "Коллекция вышивки",
+            "href": "#katalog",
+            "title": {
+              "x": 163,
+              "y": 31.109375,
+              "right": 272.359375,
+              "bottom": 72.890625,
+              "w": 109.359375,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 287.359375,
+            "y": 19.109375,
+            "right": 402.375,
+            "bottom": 84.890625,
+            "w": 115.015625,
+            "h": 65.78125,
+            "text": "Вышивка для вас",
+            "href": "#maxsus-kashta",
+            "title": {
+              "x": 297.359375,
+              "y": 31.109375,
+              "right": 392.375,
+              "bottom": 72.890625,
+              "w": 95.015625,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 407.375,
+            "y": 19.109375,
+            "right": 506.71875,
+            "bottom": 84.890625,
+            "w": 99.34375,
+            "h": 65.78125,
+            "text": "Галерея узоров",
+            "href": "#ishlarimiz",
+            "title": {
+              "x": 417.375,
+              "y": 31.109375,
+              "right": 496.71875,
+              "bottom": 72.890625,
+              "w": 79.34375,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 511.71875,
+            "y": 19.109375,
+            "right": 619.984375,
+            "bottom": 84.890625,
+            "w": 108.265625,
+            "h": 65.78125,
+            "text": "История ателье",
+            "href": "#atelye",
+            "title": {
+              "x": 521.71875,
+              "y": 31.109375,
+              "right": 609.984375,
+              "bottom": 72.890625,
+              "w": 88.265625,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 624.984375,
+            "y": 19.109375,
+            "right": 732.765625,
+            "bottom": 84.890625,
+            "w": 107.78125,
+            "h": 65.78125,
+            "text": "Напишите нам",
+            "href": "#aloqa",
+            "title": {
+              "x": 634.984375,
+              "y": 31.109375,
+              "right": 722.765625,
+              "bottom": 72.890625,
+              "w": 87.78125,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          }
+        ],
+        "nativeIcons": true
+      }
+    },
+    {
+      "name": "ru/390: stitched labels, destinations and header fit",
+      "passed": true,
+      "detail": {
+        "locale": "ru",
+        "width": 390,
+        "mobile": true,
+        "overflow": 0,
+        "concept": "dastxat",
+        "icons": "chok",
+        "ornament": "islimiy",
+        "matches": true,
+        "style": true,
+        "fit": true,
+        "items": [
+          {
+            "x": 77.28125,
+            "y": 95,
+            "right": 312.703125,
+            "bottom": 148.296875,
+            "w": 235.421875,
+            "h": 53.296875,
+            "text": "Коллекция вышивки",
+            "href": "#katalog",
+            "title": {
+              "x": 96.28125,
+              "y": 109,
+              "right": 293.703125,
+              "bottom": 134.296875,
+              "w": 197.421875,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 77.28125,
+            "y": 155.296875,
+            "right": 312.703125,
+            "bottom": 208.59375,
+            "w": 235.421875,
+            "h": 53.296875,
+            "text": "Вышивка для вас",
+            "href": "#maxsus-kashta",
+            "title": {
+              "x": 96.28125,
+              "y": 169.296875,
+              "right": 267.796875,
+              "bottom": 194.59375,
+              "w": 171.515625,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 77.28125,
+            "y": 215.59375,
+            "right": 312.703125,
+            "bottom": 268.890625,
+            "w": 235.421875,
+            "h": 53.296875,
+            "text": "Галерея узоров",
+            "href": "#ishlarimiz",
+            "title": {
+              "x": 96.28125,
+              "y": 229.59375,
+              "right": 239.515625,
+              "bottom": 254.890625,
+              "w": 143.234375,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 77.28125,
+            "y": 275.890625,
+            "right": 312.703125,
+            "bottom": 329.1875,
+            "w": 235.421875,
+            "h": 53.296875,
+            "text": "История ателье",
+            "href": "#atelye",
+            "title": {
+              "x": 96.28125,
+              "y": 289.890625,
+              "right": 255.609375,
+              "bottom": 315.1875,
+              "w": 159.328125,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 77.28125,
+            "y": 336.1875,
+            "right": 312.703125,
+            "bottom": 389.484375,
+            "w": 235.421875,
+            "h": 53.296875,
+            "text": "Напишите нам",
+            "href": "#aloqa",
+            "title": {
+              "x": 96.28125,
+              "y": 350.1875,
+              "right": 252.0625,
+              "bottom": 375.484375,
+              "w": 155.78125,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          }
+        ],
+        "nativeIcons": true
+      }
+    },
+    {
+      "name": "ru/320: stitched labels, destinations and header fit",
+      "passed": true,
+      "detail": {
+        "locale": "ru",
+        "width": 320,
+        "mobile": true,
+        "overflow": 0,
+        "concept": "dastxat",
+        "icons": "chok",
+        "ornament": "islimiy",
+        "matches": true,
+        "style": true,
+        "fit": true,
+        "items": [
+          {
+            "x": 42.28125,
+            "y": 95,
+            "right": 277.703125,
+            "bottom": 148.296875,
+            "w": 235.421875,
+            "h": 53.296875,
+            "text": "Коллекция вышивки",
+            "href": "#katalog",
+            "title": {
+              "x": 61.28125,
+              "y": 109,
+              "right": 258.703125,
+              "bottom": 134.296875,
+              "w": 197.421875,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 42.28125,
+            "y": 155.296875,
+            "right": 277.703125,
+            "bottom": 208.59375,
+            "w": 235.421875,
+            "h": 53.296875,
+            "text": "Вышивка для вас",
+            "href": "#maxsus-kashta",
+            "title": {
+              "x": 61.28125,
+              "y": 169.296875,
+              "right": 232.796875,
+              "bottom": 194.59375,
+              "w": 171.515625,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 42.28125,
+            "y": 215.59375,
+            "right": 277.703125,
+            "bottom": 268.890625,
+            "w": 235.421875,
+            "h": 53.296875,
+            "text": "Галерея узоров",
+            "href": "#ishlarimiz",
+            "title": {
+              "x": 61.28125,
+              "y": 229.59375,
+              "right": 204.515625,
+              "bottom": 254.890625,
+              "w": 143.234375,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 42.28125,
+            "y": 275.890625,
+            "right": 277.703125,
+            "bottom": 329.1875,
+            "w": 235.421875,
+            "h": 53.296875,
+            "text": "История ателье",
+            "href": "#atelye",
+            "title": {
+              "x": 61.28125,
+              "y": 289.890625,
+              "right": 220.609375,
+              "bottom": 315.1875,
+              "w": 159.328125,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 42.28125,
+            "y": 336.1875,
+            "right": 277.703125,
+            "bottom": 389.484375,
+            "w": 235.421875,
+            "h": 53.296875,
+            "text": "Напишите нам",
+            "href": "#aloqa",
+            "title": {
+              "x": 61.28125,
+              "y": 350.1875,
+              "right": 217.0625,
+              "bottom": 375.484375,
+              "w": 155.78125,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          }
+        ],
+        "nativeIcons": true
+      }
+    },
+    {
+      "name": "en: selected default has no chooser or query rewrite",
+      "passed": true
+    },
+    {
+      "name": "en: actual rendered font is local Marck Script",
+      "passed": true,
+      "detail": [
+        {
+          "familyName": "Marck Script",
+          "postScriptName": "MarckScript-Regular",
+          "isCustomFont": true,
+          "glyphCount": 20
+        }
+      ]
+    },
+    {
+      "name": "en/1440: stitched labels, destinations and header fit",
+      "passed": true,
+      "detail": {
+        "locale": "en",
+        "width": 1440,
+        "mobile": false,
+        "overflow": 0,
+        "concept": "dastxat",
+        "icons": "chok",
+        "ornament": "islimiy",
+        "matches": true,
+        "style": true,
+        "fit": true,
+        "items": [
+          {
+            "x": 266,
+            "y": 18,
+            "right": 459.84375,
+            "bottom": 86,
+            "w": 193.84375,
+            "h": 68,
+            "text": "Embroidery collection",
+            "href": "#katalog",
+            "title": {
+              "x": 282,
+              "y": 30,
+              "right": 443.84375,
+              "bottom": 74,
+              "w": 161.84375,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 466.84375,
+            "y": 18,
+            "right": 648.125,
+            "bottom": 86,
+            "w": 181.28125,
+            "h": 68,
+            "text": "Embroidery for you",
+            "href": "#maxsus-kashta",
+            "title": {
+              "x": 482.84375,
+              "y": 30,
+              "right": 632.125,
+              "bottom": 74,
+              "w": 149.28125,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 655.125,
+            "y": 18,
+            "right": 802.015625,
+            "bottom": 86,
+            "w": 146.890625,
+            "h": 68,
+            "text": "Pattern gallery",
+            "href": "#ishlarimiz",
+            "title": {
+              "x": 671.125,
+              "y": 30,
+              "right": 786.015625,
+              "bottom": 74,
+              "w": 114.890625,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 809.015625,
+            "y": 18,
+            "right": 938.421875,
+            "bottom": 86,
+            "w": 129.40625,
+            "h": 68,
+            "text": "Atelier story",
+            "href": "#atelye",
+            "title": {
+              "x": 825.015625,
+              "y": 30,
+              "right": 922.421875,
+              "bottom": 74,
+              "w": 97.40625,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 945.421875,
+            "y": 18,
+            "right": 1063.546875,
+            "bottom": 86,
+            "w": 118.125,
+            "h": 68,
+            "text": "Write to us",
+            "href": "#aloqa",
+            "title": {
+              "x": 961.421875,
+              "y": 30,
+              "right": 1047.546875,
+              "bottom": 74,
+              "w": 86.125,
+              "h": 44
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          }
+        ],
+        "nativeIcons": true
+      }
+    },
+    {
+      "name": "en/1024: stitched labels, destinations and header fit",
+      "passed": true,
+      "detail": {
+        "locale": "en",
+        "width": 1024,
+        "mobile": false,
+        "overflow": 0,
+        "concept": "dastxat",
+        "icons": "chok",
+        "ornament": "islimiy",
+        "matches": true,
+        "style": true,
+        "fit": true,
+        "items": [
+          {
+            "x": 153,
+            "y": 19.109375,
+            "right": 295.28125,
+            "bottom": 84.890625,
+            "w": 142.28125,
+            "h": 65.78125,
+            "text": "Embroidery collection",
+            "href": "#katalog",
+            "title": {
+              "x": 163,
+              "y": 31.109375,
+              "right": 285.28125,
+              "bottom": 72.890625,
+              "w": 122.28125,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 300.28125,
+            "y": 19.109375,
+            "right": 433.078125,
+            "bottom": 84.890625,
+            "w": 132.796875,
+            "h": 65.78125,
+            "text": "Embroidery for you",
+            "href": "#maxsus-kashta",
+            "title": {
+              "x": 310.28125,
+              "y": 31.109375,
+              "right": 423.078125,
+              "bottom": 72.890625,
+              "w": 112.796875,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 438.078125,
+            "y": 19.109375,
+            "right": 544.890625,
+            "bottom": 84.890625,
+            "w": 106.8125,
+            "h": 65.78125,
+            "text": "Pattern gallery",
+            "href": "#ishlarimiz",
+            "title": {
+              "x": 448.078125,
+              "y": 31.109375,
+              "right": 534.890625,
+              "bottom": 72.890625,
+              "w": 86.8125,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 549.890625,
+            "y": 19.109375,
+            "right": 643.484375,
+            "bottom": 84.890625,
+            "w": 93.59375,
+            "h": 65.78125,
+            "text": "Atelier story",
+            "href": "#atelye",
+            "title": {
+              "x": 559.890625,
+              "y": 31.109375,
+              "right": 633.484375,
+              "bottom": 72.890625,
+              "w": 73.59375,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 648.484375,
+            "y": 19.109375,
+            "right": 733.546875,
+            "bottom": 84.890625,
+            "w": 85.0625,
+            "h": 65.78125,
+            "text": "Write to us",
+            "href": "#aloqa",
+            "title": {
+              "x": 658.484375,
+              "y": 31.109375,
+              "right": 723.546875,
+              "bottom": 72.890625,
+              "w": 65.0625,
+              "h": 41.78125
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          }
+        ],
+        "nativeIcons": true
+      }
+    },
+    {
+      "name": "en/390: stitched labels, destinations and header fit",
+      "passed": true,
+      "detail": {
+        "locale": "en",
+        "width": 390,
+        "mobile": true,
+        "overflow": 0,
+        "concept": "dastxat",
+        "icons": "chok",
+        "ornament": "islimiy",
+        "matches": true,
+        "style": true,
+        "fit": true,
+        "items": [
+          {
+            "x": 79.953125,
+            "y": 95,
+            "right": 310.03125,
+            "bottom": 148.296875,
+            "w": 230.078125,
+            "h": 53.296875,
+            "text": "Embroidery collection",
+            "href": "#katalog",
+            "title": {
+              "x": 98.953125,
+              "y": 109,
+              "right": 291.03125,
+              "bottom": 134.296875,
+              "w": 192.078125,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 79.953125,
+            "y": 155.296875,
+            "right": 310.03125,
+            "bottom": 208.59375,
+            "w": 230.078125,
+            "h": 53.296875,
+            "text": "Embroidery for you",
+            "href": "#maxsus-kashta",
+            "title": {
+              "x": 98.953125,
+              "y": 169.296875,
+              "right": 276.125,
+              "bottom": 194.59375,
+              "w": 177.171875,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 79.953125,
+            "y": 215.59375,
+            "right": 310.03125,
+            "bottom": 268.890625,
+            "w": 230.078125,
+            "h": 53.296875,
+            "text": "Pattern gallery",
+            "href": "#ishlarimiz",
+            "title": {
+              "x": 98.953125,
+              "y": 229.59375,
+              "right": 235.3125,
+              "bottom": 254.890625,
+              "w": 136.359375,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 79.953125,
+            "y": 275.890625,
+            "right": 310.03125,
+            "bottom": 329.1875,
+            "w": 230.078125,
+            "h": 53.296875,
+            "text": "Atelier story",
+            "href": "#atelye",
+            "title": {
+              "x": 98.953125,
+              "y": 289.890625,
+              "right": 214.5625,
+              "bottom": 315.1875,
+              "w": 115.609375,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 79.953125,
+            "y": 336.1875,
+            "right": 310.03125,
+            "bottom": 389.484375,
+            "w": 230.078125,
+            "h": 53.296875,
+            "text": "Write to us",
+            "href": "#aloqa",
+            "title": {
+              "x": 98.953125,
+              "y": 350.1875,
+              "right": 201.15625,
+              "bottom": 375.484375,
+              "w": 102.203125,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          }
+        ],
+        "nativeIcons": true
+      }
+    },
+    {
+      "name": "en/320: stitched labels, destinations and header fit",
+      "passed": true,
+      "detail": {
+        "locale": "en",
+        "width": 320,
+        "mobile": true,
+        "overflow": 0,
+        "concept": "dastxat",
+        "icons": "chok",
+        "ornament": "islimiy",
+        "matches": true,
+        "style": true,
+        "fit": true,
+        "items": [
+          {
+            "x": 44.953125,
+            "y": 95,
+            "right": 275.03125,
+            "bottom": 148.296875,
+            "w": 230.078125,
+            "h": 53.296875,
+            "text": "Embroidery collection",
+            "href": "#katalog",
+            "title": {
+              "x": 63.953125,
+              "y": 109,
+              "right": 256.03125,
+              "bottom": 134.296875,
+              "w": 192.078125,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 44.953125,
+            "y": 155.296875,
+            "right": 275.03125,
+            "bottom": 208.59375,
+            "w": 230.078125,
+            "h": 53.296875,
+            "text": "Embroidery for you",
+            "href": "#maxsus-kashta",
+            "title": {
+              "x": 63.953125,
+              "y": 169.296875,
+              "right": 241.125,
+              "bottom": 194.59375,
+              "w": 177.171875,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 44.953125,
+            "y": 215.59375,
+            "right": 275.03125,
+            "bottom": 268.890625,
+            "w": 230.078125,
+            "h": 53.296875,
+            "text": "Pattern gallery",
+            "href": "#ishlarimiz",
+            "title": {
+              "x": 63.953125,
+              "y": 229.59375,
+              "right": 200.3125,
+              "bottom": 254.890625,
+              "w": 136.359375,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 44.953125,
+            "y": 275.890625,
+            "right": 275.03125,
+            "bottom": 329.1875,
+            "w": 230.078125,
+            "h": 53.296875,
+            "text": "Atelier story",
+            "href": "#atelye",
+            "title": {
+              "x": 63.953125,
+              "y": 289.890625,
+              "right": 179.5625,
+              "bottom": 315.1875,
+              "w": 115.609375,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          },
+          {
+            "x": 44.953125,
+            "y": 336.1875,
+            "right": 275.03125,
+            "bottom": 389.484375,
+            "w": 230.078125,
+            "h": 53.296875,
+            "text": "Write to us",
+            "href": "#aloqa",
+            "title": {
+              "x": 63.953125,
+              "y": 350.1875,
+              "right": 166.15625,
+              "bottom": 375.484375,
+              "w": 102.203125,
+              "h": 25.296875
+            },
+            "font": "\"Marck Script\", cursive",
+            "stitch": "dashed",
+            "stitchWidth": "1px"
+          }
+        ],
+        "nativeIcons": true
+      }
+    },
+    {
+      "name": "dastxat: explicit query uses chosen default without controls",
+      "passed": true
+    },
+    {
+      "name": "unknown: explicit query uses chosen default without controls",
+      "passed": true
+    },
+    {
+      "name": "ip: historical preview remains available",
+      "passed": true
+    },
+    {
+      "name": "zardoz: historical preview remains available",
+      "passed": true
+    },
+    {
+      "name": "Desktop five navigation destinations work and mark current location",
+      "passed": true
+    },
+    {
+      "name": "Mobile five navigation destinations work and close menu",
+      "passed": true
+    },
+    {
+      "name": "Chosen navigation preserves configured local cart and native icons",
+      "passed": true
+    },
+    {
+      "name": "Native cart button opens populated real cart dialog",
+      "passed": true
+    },
+    {
+      "name": "Historical return restores approved menu and preserves query, hash and cart",
+      "passed": true
+    },
+    {
+      "name": "No JavaScript errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "No failed same-origin HTTP assets or unexpected request failures",
+      "passed": true,
+      "detail": {
+        "httpErrors": [],
+        "failedRequests": [],
+        "navigationCanceledRequestCount": 24
+      },
+      "classificationNote": "ERR_ABORTED requests belong to prior documents canceled by deliberate QA page navigation; actual rendered fonts and all selected UI cases were verified separately."
+    },
+    {
+      "name": "No business mutation requests attempted",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "failedRequests": [],
+  "mutations": [],
+  "navigationCanceledRequests": [
+    {
+      "path": "/brand/gulzoda-logo.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/rangli-gullar-kashtalangan-mato-detali.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/chambarakda-kashta-tikish-qollar.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/kashta-detali-chambarakda.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/gulli-xoch-kashta-tagliklar-va-qaychi.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/pushti-orxideya-kashtasi-asboblar.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/qora-matoda-qizil-gul-kashta.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/sham-yonida-qizil-gul-kashtalash.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/qizil-yengdagi-gul-kashta-detali.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/storefront/ornaments/islimiy.svg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/storefront/fonts/nav/marck-script-400-normal-cyrillic.woff2",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/storefront/fonts/nav/marck-script-400-normal-latin.woff2",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/brand/gulzoda-logo.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/gulli-xoch-kashta-tagliklar-va-qaychi.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/chambarakda-kashta-tikish-qollar.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/kashta-detali-chambarakda.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/storefront/ornaments/islimiy.svg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/storefront/fonts/nav/marck-script-400-normal-latin.woff2",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/aksessuar-gul-kashtali-xaltacha.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/suzana-och-rang-gul-va-qush-naqshli.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/suzana-daraxt-qush-va-hayvon-naqshli.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/chopon-och-rang-kok-gul-naqshli.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/sumka-krem-qizil-kok-gul-kashtali.jpg",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/design/gulzoda/assets/yostiq-krem-kok-anor-naqshli-divanda.jpg",
+      "error": "net::ERR_ABORTED"
+    }
+  ]
+}

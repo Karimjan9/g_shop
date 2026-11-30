@@ -111,8 +111,9 @@ class AdminPageContentTest extends TestCase
         Storage::disk('public')->assertMissing($second);
         $payload['items'][0]['image'] = '../../private-file';
         $this->put('/admin/gallery-settings/'.$record->id, $payload)->assertSessionHasErrors('items.0.image');
-        $this->delete('/admin/gallery-settings/'.$record->id)->assertRedirect();
-        Storage::disk('public')->assertMissing($first);
+        $this->delete('/admin/gallery-settings/'.$record->id)->assertNotFound();
+        Storage::disk('public')->assertExists($first);
+        $this->assertDatabaseHas('content_blocks', ['id' => $record->id]);
     }
 
     public function test_gallery_can_start_from_approved_server_photos_without_reuploading(): void

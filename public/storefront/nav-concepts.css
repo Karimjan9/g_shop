@@ -1,0 +1,74 @@
+@import url('./fonts/nav/fonts.css');
+
+/* The approved Dastxat menu is permanent; other concepts remain previewable. */
+.g-nav-skin[data-nav-concept] .g-nav-context .g-concept-nav {align-items:center;justify-content:center;min-width:0;gap:22px}
+.g-nav-skin[data-nav-concept] .g-nav-context .g-concept-nav a {position:relative;display:flex;align-items:center;justify-content:center;min-width:min-content;min-height:48px;margin:0;border:0;background:transparent;color:#56232d;text-decoration:none;white-space:nowrap;text-align:center;transition:color .18s,background-color .18s,border-color .18s}
+.g-nav-skin[data-nav-concept] .g-nav-context .g-concept-nav a:focus-visible {outline:2px solid #ae864c;outline-offset:5px;border-radius:4px}
+.g-nav-title {position:relative;z-index:1;display:block;min-width:0;max-width:100%}
+.g-nav-symbol {display:none;pointer-events:none}
+.g-nav-mark {display:block;width:20px;height:20px}
+
+/* Oltin ip: a tailored serif with a fine loop of gold thread. */
+.g-nav-skin[data-nav-concept="ip"] .g-nav-context .g-concept-nav a {padding:11px 0 17px;font:600 21px/1.15 'Cormorant Garamond',Georgia,serif}
+.g-nav-skin[data-nav-concept="ip"] .g-nav-context .g-concept-nav a::after {content:'';position:absolute;right:0;bottom:2px;left:0;height:10px;background:center/100% 10px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 12' fill='none'%3E%3Cpath d='M1 7h56c12 0 13-6 22-6s14 9 4 9c-7 0-5-6 4-6h65' stroke='%23ae864c' stroke-width='1'/%3E%3Cpath d='m145 9 14-8' stroke='%23ae864c' stroke-width='1'/%3E%3C/svg%3E");opacity:.42;transition:opacity .18s}
+.g-nav-skin[data-nav-concept="ip"] .g-nav-context .g-concept-nav a:is(:hover,[aria-current]) {color:#800827}
+.g-nav-skin[data-nav-concept="ip"] .g-nav-context .g-concept-nav a:is(:hover,[aria-current])::after {opacity:1}
+
+/* Atelye dastxati: handwritten lettering on stitched fabric labels. */
+.g-nav-skin[data-nav-concept="dastxat"] .g-nav-context .g-concept-nav {gap:7px}
+.g-nav-skin[data-nav-concept="dastxat"] .g-nav-context .g-concept-nav a {min-height:53px;padding:11px 15px;border:1px solid #e3d1b9;border-radius:4px;background:#faf1e5;color:#762a3b;font:400 20px/1.1 'Marck Script',cursive;white-space:normal}
+.g-nav-skin[data-nav-concept="dastxat"] .g-nav-context .g-concept-nav a::before {content:'';position:absolute;inset:4px;border:1px dashed #d0b58a;border-radius:2px;pointer-events:none}
+.g-nav-skin[data-nav-concept="dastxat"] .g-nav-context .g-concept-nav a:is(:hover,[aria-current]) {border-color:#800827;background:#800827;color:#fff7eb}
+.g-nav-skin[data-nav-concept="dastxat"] .g-nav-context .g-concept-nav a:is(:hover,[aria-current])::before {border-color:#d8b77a}
+
+/* Zardo‘z lavha: formal lettering and small embroidery emblems. */
+.g-nav-skin[data-nav-concept="zardoz"] .g-nav-context .g-concept-nav {gap:12px}
+.g-nav-skin[data-nav-concept="zardoz"] .g-nav-context .g-concept-nav a {flex-direction:column;gap:5px;min-height:70px;padding:10px 11px;border:1px solid transparent;border-radius:3px;font:400 17px/1.2 'Forum',Georgia,serif;letter-spacing:.025em;text-transform:uppercase}
+.g-nav-skin[data-nav-concept="zardoz"] .g-nav-context .g-concept-nav .g-nav-symbol {display:block;color:#ad8548}
+.g-nav-skin[data-nav-concept="zardoz"] .g-nav-context .g-concept-nav a::before,.g-nav-skin[data-nav-concept="zardoz"] .g-nav-context .g-concept-nav a::after {content:'';position:absolute;right:12px;left:12px;height:4px;border-block:1px solid #d4ba90;opacity:.6}
+.g-nav-skin[data-nav-concept="zardoz"] .g-nav-context .g-concept-nav a::before {top:1px}
+.g-nav-skin[data-nav-concept="zardoz"] .g-nav-context .g-concept-nav a::after {bottom:1px}
+.g-nav-skin[data-nav-concept="zardoz"] .g-nav-context .g-concept-nav a:is(:hover,[aria-current]) {border-color:#ddc49b;background:#f6ecdd;color:#800827}
+
+body.g-nav-skin[data-nav-concept] .site-header .main-nav {flex:1}
+body.g-nav-skin[data-nav-concept="dastxat"] .site-header .main-nav {align-items:stretch}
+body.g-nav-skin[data-nav-preview="true"] .ornament-preview-tools {display:none}
+.nav-concept-tools {position:fixed;right:24px;bottom:20px;z-index:45;max-width:calc(100vw - 32px);padding:0;border:1px solid #d9c4a4;border-radius:10px;background:#fffaf3;box-shadow:0 5px 30px #42251920;color:#562a33;font:14px/1.5 Arial,sans-serif}
+.nav-concept-tools summary {display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:44px;padding:11px 17px;list-style:none;font-weight:600;cursor:pointer}
+.nav-concept-tools summary::-webkit-details-marker {display:none}
+.nav-concept-tools summary::after {content:'+';color:#800827;font-size:20px;font-weight:400}
+.nav-concept-tools[open] summary::after {content:'−'}
+.nav-concept-tools-body {padding:0 15px 13px}
+.nav-concept-tools nav {display:flex;gap:7px;flex-wrap:wrap}
+.nav-concept-tools button {display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 13px;border:1px solid #dbc6aa;border-radius:5px;background:transparent;color:#800827;font:inherit;cursor:pointer}
+.nav-concept-tools button[aria-pressed="true"] {background:#800827;border-color:#800827;color:#fff8ee}
+.nav-concept-tools button:hover {border-color:#800827}
+.nav-concept-tools :is(a,button,summary):focus-visible {outline:2px solid #ad8548;outline-offset:3px}
+.nav-concept-tools-meta {display:flex;justify-content:space-between;gap:18px;margin:11px 0 0;font-size:12px}
+.nav-concept-tools-meta a {color:#800827;text-decoration:underline;text-underline-offset:3px}
+@media(min-width:1281px) {body.g-nav-skin[data-nav-concept="dastxat"] .site-header .header-inner {gap:24px}}
+@media(min-width:801px) and (max-width:1280px) {
+ body.g-nav-skin[data-nav-concept] .site-header .header-inner {gap:18px}
+ body.g-nav-skin[data-nav-concept] .site-header .brand {padding-right:18px;min-width:0}
+ body.g-nav-skin[data-nav-concept] .site-header .g-concept-nav {gap:12px}
+ body.g-nav-skin[data-nav-concept="ip"] .site-header .g-concept-nav a {font-size:19px}
+ body.g-nav-skin[data-nav-concept="dastxat"] .site-header .g-concept-nav {gap:5px}
+ body.g-nav-skin[data-nav-concept="dastxat"] .site-header .g-concept-nav a {padding-inline:10px;font-size:20px}
+ body.g-nav-skin[data-nav-concept="zardoz"] .site-header .g-concept-nav {gap:6px}
+ body.g-nav-skin[data-nav-concept="zardoz"] .site-header .g-concept-nav a {padding-inline:6px;font-size:16px}
+}
+@media(min-width:801px) and (max-width:1120px) {
+ body.g-nav-skin[data-nav-concept] .site-header .g-concept-nav a {white-space:normal}
+ body.g-nav-skin[data-nav-concept="dastxat"] .site-header .g-concept-nav a {padding-inline:9px;font-size:19px}
+}
+@media(max-width:800px) {
+ body.g-nav-skin[data-nav-concept] .site-header .mobile-menu.open {display:grid;gap:7px;padding:15px 20px}
+ body.g-nav-skin[data-nav-concept] .site-header .mobile-menu a {justify-content:flex-start;min-height:48px;text-align:left}
+ body.g-nav-skin[data-nav-concept="ip"] .site-header .mobile-menu a {padding:12px 6px 17px;font-size:23px}
+ body.g-nav-skin[data-nav-concept="dastxat"] .site-header .mobile-menu a {font-size:23px;padding:13px 18px}
+ body.g-nav-skin[data-nav-concept="zardoz"] .site-header .mobile-menu a {flex-direction:row;gap:13px;padding:14px 13px;font-size:19px}
+ body.g-nav-skin[data-nav-concept="zardoz"] .site-header .mobile-menu a::before,body.g-nav-skin[data-nav-concept="zardoz"] .site-header .mobile-menu a::after {display:none}
+}
+@media(max-width:600px) {.nav-concept-tools {right:12px;bottom:12px;max-width:calc(100vw - 24px)}.nav-concept-tools nav {display:grid;grid-template-columns:1fr}.nav-concept-tools button {justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce) {.g-nav-skin[data-nav-concept] .g-nav-context .g-concept-nav a,.g-nav-skin[data-nav-concept] .g-nav-context .g-concept-nav a::after {transition:none}}
+@media print {.nav-concept-tools {display:none!important}}

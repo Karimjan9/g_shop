@@ -1,0 +1,36 @@
+:root {color-scheme:light;--wine:#800827;--gold:#ad8548;--ink:#382925;--muted:#79685b;--line:#e2d2bc;--cream:#fbf7f1}
+* {box-sizing:border-box}
+body {margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 "Segoe UI",Arial,sans-serif}
+a {color:inherit;text-decoration:none}
+a:focus-visible {outline:2px solid var(--wine);outline-offset:5px}
+.gallery-header {max-width:1440px;margin:auto;padding:18px 32px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand {display:flex;align-items:center;gap:16px;color:var(--muted);font-size:14px}
+.brand img {display:block;object-fit:contain}
+.home-link {min-height:44px;padding:10px 16px;border:1px solid var(--line);border-radius:5px;color:var(--wine);font-size:14px}
+main {max-width:1440px;padding:0 32px;margin:auto}
+.gallery-intro {max-width:880px;margin:55px auto 38px;text-align:center}
+.eyebrow {margin:0 0 12px;color:#946e38;font-size:12px;font-weight:600;letter-spacing:.13em;text-transform:uppercase}
+h1 {margin:0 0 20px;color:var(--wine);font:500 clamp(35px,4vw,58px)/1.12 Georgia,serif;letter-spacing:-1px}
+.gallery-intro > p:last-child {max-width:690px;margin:0 auto;color:var(--muted);font-size:17px}
+.concepts {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
+.concept {min-width:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:8px;background:#fffdf8}
+.motif-sample {position:relative;display:grid;place-items:center;min-height:300px;overflow:hidden;border-bottom:1px solid var(--line);background:#faf0e3}
+.motif-sample::before,.motif-sample::after {content:'';position:absolute;top:0;bottom:0;width:112px;background-image:var(--pattern);background-repeat:repeat-y;background-size:112px auto;opacity:.85}
+.motif-sample::before {left:9px}
+.motif-sample::after {right:9px;transform:scaleX(-1)}
+.motif-sample > span {position:relative;z-index:1;margin:0 100px;color:var(--wine);font:italic 32px/1.2 Georgia,serif;text-align:center}
+.motif-sample small {display:block;margin-top:12px;color:#967644;font:12px/1.4 "Segoe UI",sans-serif;letter-spacing:.04em}
+.concept-copy {display:flex;flex-direction:column;flex:1;padding:27px 27px 29px}
+.concept-copy .eyebrow {font-size:11px;margin-bottom:8px}
+h2 {margin:0;color:var(--wine);font:600 29px/1.18 Georgia,serif}
+.concept-copy > p:not(.eyebrow) {margin:17px 0 24px;color:var(--muted);font-size:16px;line-height:1.75}
+.button {align-self:flex-start;display:inline-flex;justify-content:center;align-items:center;min-height:46px;margin-top:auto;padding:11px 21px;border:1px solid var(--wine);border-radius:4px;background:var(--wine);color:#fff9ef;font-size:14px;font-weight:600}
+.button:hover {background:#65051f}
+.site-preview {display:block;border-top:1px solid var(--line);background:var(--cream)}
+.site-preview img {display:block;width:100%;height:auto}
+.site-preview:hover {opacity:.9}
+.gallery-note {max-width:780px;margin:33px auto 45px;text-align:center;color:var(--muted);font-size:14px}
+footer {padding:23px 24px;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:13px}
+@media(max-width:1100px) {.concepts {gap:16px}.concept-copy {padding:23px 20px}.motif-sample::before,.motif-sample::after {width:86px;background-size:86px auto}.motif-sample > span {margin:0 75px;font-size:28px}h2 {font-size:25px}}
+@media(max-width:980px) {.gallery-header {padding:12px 20px}.brand {gap:11px}.brand img {width:56px;height:56px}.brand > span {max-width:100px;line-height:1.4}.home-link {padding:9px 12px}main {padding:0 20px}.gallery-intro {margin:35px auto 28px}.gallery-intro > p:last-child {font-size:16px}.concepts {grid-template-columns:1fr;gap:25px}.motif-sample {min-height:260px}.motif-sample::before,.motif-sample::after {width:112px;background-size:112px auto}.motif-sample::before {left:20px}.motif-sample::after {right:20px}.motif-sample > span {font-size:35px;margin:0 90px}.concept-copy {padding:25px}h2 {font-size:30px}.concept-copy > p:not(.eyebrow) {margin:15px 0 22px}.site-preview img {width:100%}.gallery-note {margin-bottom:32px}}
+@media(max-width:360px) {main {padding:0 14px}.gallery-header {padding:12px 14px}.brand > span {font-size:12px;max-width:80px}.home-link {font-size:13px}.motif-sample::before {left:0}.motif-sample::after {right:0}.motif-sample > span {font-size:28px}}

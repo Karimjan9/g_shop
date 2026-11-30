@@ -40,8 +40,8 @@ class AdminFormUsabilityTest extends TestCase
         $response->assertSee('name="translations[ru][name]"', false)->assertSee('Сумка с гранатом');
         $response->assertSee('name="translations[en][name]"', false)->assertSee('Pomegranate bag');
         $response->assertSee('data-admin-edit-form', false)->assertSee('data-admin-save-button', false);
-        $response->assertSee('Narx (so‘m)')->assertSee('Ixtiyoriy')->assertSee('Majburiy maydonlar');
-        $response->assertSee('aria-label="Tahrirlash bo‘limlari"', false);
+        $response->assertSee('Narx (so‘m)')->assertSee('Majburiy maydonlar');
+        $response->assertDontSee('aria-label="Tahrirlash bo‘limlari"', false);
     }
 
     public function test_validation_summary_links_to_the_invalid_field_and_opens_its_translation_section(): void

@@ -11,7 +11,7 @@
 @section('content')
     <section class="admin-list" aria-label="{{ $resource['label'] }} ro‘yxati">
         <div class="admin-list-heading">
-            <div><h2>{{ $resource['label'] }}</h2><p>{{ $records->total() }} ta yozuv{{ $hasFilters ? ' · Qidiruv natijasi' : '' }}</p></div>
+            <div><p>{{ $records->total() }} ta yozuv{{ $hasFilters ? ' · Qidiruv natijasi' : '' }}</p></div>
             @if ($allowCreate)
                 <a href="{{ route('admin.resources.create', ['resource' => $resource['key']], false) }}" class="admin-button">+ Yangi {{ mb_strtolower($resource['singular']) }}</a>
             @endif

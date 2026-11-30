@@ -106,6 +106,19 @@ class AdminDashboardUsabilityTest extends TestCase
             ->assertSee('width: 0%', false);
     }
 
+    public function test_site_editor_provides_direct_plain_links_and_requires_admin_access(): void
+    {
+        $response = $this->get('/admin/site-pages')->assertOk()->assertSee('Qaysi qismni o‘zgartirmoqchisiz?');
+        foreach (['banners', 'atelier-settings', 'gallery-settings', 'craft-process', 'craft-gallery', 'order-steps', 'custom-settings', 'faq-settings', 'footer-settings', 'contact-settings', 'delivery-settings'] as $resource) {
+            $response->assertSee('href="/admin/'.$resource.'"', false);
+        }
+        $this->get('/admin')->assertOk()->assertSee('href="/admin/site-pages"', false)
+            ->assertSee('Mahsulot qo‘shish')->assertSee('Buyurtmalarni ko‘rish')->assertSee('Saytni tahrirlash');
+        $this->actingAs(User::factory()->create())->get('/admin/site-pages')->assertForbidden();
+        auth()->logout();
+        $this->get('/admin/site-pages')->assertRedirect('/login');
+    }
+
     private function order(string $number, string $status, int $total = 320000): Order
     {
         return Order::query()->create(['order_number' => $number, 'customer_name' => 'Sinov mijoz', 'phone' => '+998901234567', 'status' => $status, 'total_amount' => $total]);

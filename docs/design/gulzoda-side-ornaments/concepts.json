@@ -1,0 +1,1734 @@
+{
+  "date": "2026-11-30",
+  "status": "Oltin islimiy approved by user and enabled on the default homepage.",
+  "comparison": "/design/gulzoda/naqshlar/",
+  "medium": "Original self-contained transparent SVG embroidery motifs; no external assets or historical reproduction claims.",
+  "placement": "Both empty outer gutters of main content. Header and chosen Meros footer keep their approved design. Rails are decorative, inert and hidden from assistive technology. Hidden below 1440px.",
+  "variants": [
+    {
+      "url": "/?naqsh=islimiy",
+      "preview": "/design/gulzoda/naqshlar/previews/islimiy.png",
+      "key": "islimiy",
+      "name": "Oltin islimiy",
+      "asset": "/storefront/ornaments/islimiy.svg"
+    },
+    {
+      "url": "/?naqsh=suzana",
+      "preview": "/design/gulzoda/naqshlar/previews/suzana.png",
+      "key": "suzana",
+      "name": "Suzana gullari",
+      "asset": "/storefront/ornaments/suzana.svg"
+    },
+    {
+      "url": "/?naqsh=zardoz",
+      "preview": "/design/gulzoda/naqshlar/previews/zardoz.png",
+      "key": "zardoz",
+      "name": "Zardo‘z hoshiya",
+      "asset": "/storefront/ornaments/zardoz.svg"
+    }
+  ],
+  "business_writes": 0,
+  "initialPreviewValidation": {
+    "php": {
+      "assertions": 13,
+      "passed": 3
+    },
+    "browser": {
+      "main": {
+        "passed": 74,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "Default page has no ornament rails",
+            "passed": true
+          },
+          {
+            "name": "Default page has no preview controls",
+            "passed": true
+          },
+          {
+            "name": "Invalid choice does not mount rails",
+            "passed": true
+          },
+          {
+            "name": "Invalid choice does not mark body",
+            "passed": true
+          },
+          {
+            "name": "islimiy: two rails",
+            "passed": true
+          },
+          {
+            "name": "islimiy: rails only in main",
+            "passed": true
+          },
+          {
+            "name": "islimiy: correct body variant",
+            "passed": true
+          },
+          {
+            "name": "islimiy: accessible decorative rails",
+            "passed": true
+          },
+          {
+            "name": "islimiy: hero geometry unchanged",
+            "passed": true,
+            "detail": {
+              "original": {
+                "left": 310,
+                "right": 1550,
+                "width": 1240,
+                "top": 120,
+                "height": 458
+              },
+              "preview": {
+                "left": 310,
+                "right": 1550,
+                "width": 1240,
+                "top": 120,
+                "height": 458
+              }
+            }
+          },
+          {
+            "name": "islimiy: left rail outside content",
+            "passed": true,
+            "detail": {
+              "viewport": 1860,
+              "scrollWidth": 1860,
+              "hero": {
+                "left": 310,
+                "right": 1550,
+                "width": 1240,
+                "top": 120,
+                "height": 458
+              },
+              "copy": {
+                "left": 310,
+                "right": 942.3125,
+                "width": 632.3125,
+                "top": 120,
+                "height": 458
+              },
+              "media": {
+                "left": 966.3125,
+                "right": 1549.984375,
+                "width": 583.671875,
+                "top": 120,
+                "height": 458
+              },
+              "wrap": {
+                "left": 310,
+                "right": 1550,
+                "width": 1240,
+                "top": 3798.609375,
+                "height": 2787.453125
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": true,
+                  "left": 0,
+                  "right": 310,
+                  "width": 310
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": true,
+                  "left": 1550,
+                  "right": 1860,
+                  "width": 310
+                }
+              ]
+            }
+          },
+          {
+            "name": "islimiy: right rail outside content",
+            "passed": true
+          },
+          {
+            "name": "islimiy: both rails visible at 1860",
+            "passed": true
+          },
+          {
+            "name": "islimiy: no overflow at 1860",
+            "passed": true
+          },
+          {
+            "name": "islimiy: rail visibility at 1440",
+            "passed": true,
+            "detail": {
+              "viewport": 1440,
+              "scrollWidth": 1440,
+              "hero": {
+                "left": 100,
+                "right": 1340,
+                "width": 1240,
+                "top": -4320,
+                "height": 455.75
+              },
+              "copy": {
+                "left": 100,
+                "right": 732.3125,
+                "width": 632.3125,
+                "top": -4320,
+                "height": 455.75
+              },
+              "media": {
+                "left": 756.3125,
+                "right": 1339.984375,
+                "width": 583.671875,
+                "top": -4320,
+                "height": 455.75
+              },
+              "wrap": {
+                "left": 100,
+                "right": 1340,
+                "width": 1240,
+                "top": -643.640625,
+                "height": 2787.453125
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": true,
+                  "left": 0,
+                  "right": 100,
+                  "width": 100
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": true,
+                  "left": 1340,
+                  "right": 1440,
+                  "width": 100
+                }
+              ]
+            }
+          },
+          {
+            "name": "islimiy: no overflow at 1440",
+            "passed": true
+          },
+          {
+            "name": "islimiy: safe content margins at 1440",
+            "passed": true
+          },
+          {
+            "name": "islimiy: rail visibility at 1366",
+            "passed": true,
+            "detail": {
+              "viewport": 1366,
+              "scrollWidth": 1366,
+              "hero": {
+                "left": 63,
+                "right": 1303,
+                "width": 1240,
+                "top": -4297,
+                "height": 432.328125
+              },
+              "copy": {
+                "left": 63,
+                "right": 695.3125,
+                "width": 632.3125,
+                "top": -4297,
+                "height": 432.328125
+              },
+              "media": {
+                "left": 719.3125,
+                "right": 1302.984375,
+                "width": 583.671875,
+                "top": -4297,
+                "height": 432.328125
+              },
+              "wrap": {
+                "left": 63,
+                "right": 1303,
+                "width": 1240,
+                "top": -644.0625,
+                "height": 2787.453125
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "islimiy: no overflow at 1366",
+            "passed": true
+          },
+          {
+            "name": "islimiy: rail visibility at 768",
+            "passed": true,
+            "detail": {
+              "viewport": 768,
+              "scrollWidth": 768,
+              "hero": {
+                "left": 16,
+                "right": 752,
+                "width": 736,
+                "top": -4329,
+                "height": 573.28125
+              },
+              "copy": {
+                "left": 16,
+                "right": 752,
+                "width": 736,
+                "top": -4329,
+                "height": 273.28125
+              },
+              "media": {
+                "left": 16,
+                "right": 752,
+                "width": 736,
+                "top": -4055.71875,
+                "height": 300
+              },
+              "wrap": {
+                "left": 16,
+                "right": 752,
+                "width": 736,
+                "top": 422.171875,
+                "height": 6742.671875
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "islimiy: no overflow at 768",
+            "passed": true
+          },
+          {
+            "name": "islimiy: rail visibility at 390",
+            "passed": true,
+            "detail": {
+              "viewport": 390,
+              "scrollWidth": 390,
+              "hero": {
+                "left": 16,
+                "right": 374,
+                "width": 358,
+                "top": -4385,
+                "height": 564.15625
+              },
+              "copy": {
+                "left": 16,
+                "right": 374,
+                "width": 358,
+                "top": -4385,
+                "height": 264.15625
+              },
+              "media": {
+                "left": 16,
+                "right": 374,
+                "width": 358,
+                "top": -4120.84375,
+                "height": 300
+              },
+              "wrap": {
+                "left": 16,
+                "right": 374,
+                "width": 358,
+                "top": 221.09375,
+                "height": 4417.59375
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "islimiy: no overflow at 390",
+            "passed": true
+          },
+          {
+            "name": "suzana: two rails",
+            "passed": true
+          },
+          {
+            "name": "suzana: rails only in main",
+            "passed": true
+          },
+          {
+            "name": "suzana: correct body variant",
+            "passed": true
+          },
+          {
+            "name": "suzana: accessible decorative rails",
+            "passed": true
+          },
+          {
+            "name": "suzana: hero geometry unchanged",
+            "passed": true,
+            "detail": {
+              "original": {
+                "left": 310,
+                "right": 1550,
+                "width": 1240,
+                "top": 120,
+                "height": 458
+              },
+              "preview": {
+                "left": 310,
+                "right": 1550,
+                "width": 1240,
+                "top": 120,
+                "height": 458
+              }
+            }
+          },
+          {
+            "name": "suzana: left rail outside content",
+            "passed": true,
+            "detail": {
+              "viewport": 1860,
+              "scrollWidth": 1860,
+              "hero": {
+                "left": 310,
+                "right": 1550,
+                "width": 1240,
+                "top": 120,
+                "height": 458
+              },
+              "copy": {
+                "left": 310,
+                "right": 942.3125,
+                "width": 632.3125,
+                "top": 120,
+                "height": 458
+              },
+              "media": {
+                "left": 966.3125,
+                "right": 1549.984375,
+                "width": 583.671875,
+                "top": 120,
+                "height": 458
+              },
+              "wrap": {
+                "left": 310,
+                "right": 1550,
+                "width": 1240,
+                "top": 3798.609375,
+                "height": 2787.453125
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": true,
+                  "left": 0,
+                  "right": 310,
+                  "width": 310
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": true,
+                  "left": 1550,
+                  "right": 1860,
+                  "width": 310
+                }
+              ]
+            }
+          },
+          {
+            "name": "suzana: right rail outside content",
+            "passed": true
+          },
+          {
+            "name": "suzana: both rails visible at 1860",
+            "passed": true
+          },
+          {
+            "name": "suzana: no overflow at 1860",
+            "passed": true
+          },
+          {
+            "name": "suzana: rail visibility at 1440",
+            "passed": true,
+            "detail": {
+              "viewport": 1440,
+              "scrollWidth": 1440,
+              "hero": {
+                "left": 100,
+                "right": 1340,
+                "width": 1240,
+                "top": -4320,
+                "height": 455.75
+              },
+              "copy": {
+                "left": 100,
+                "right": 732.3125,
+                "width": 632.3125,
+                "top": -4320,
+                "height": 455.75
+              },
+              "media": {
+                "left": 756.3125,
+                "right": 1339.984375,
+                "width": 583.671875,
+                "top": -4320,
+                "height": 455.75
+              },
+              "wrap": {
+                "left": 100,
+                "right": 1340,
+                "width": 1240,
+                "top": -643.640625,
+                "height": 2787.453125
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": true,
+                  "left": 0,
+                  "right": 100,
+                  "width": 100
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": true,
+                  "left": 1340,
+                  "right": 1440,
+                  "width": 100
+                }
+              ]
+            }
+          },
+          {
+            "name": "suzana: no overflow at 1440",
+            "passed": true
+          },
+          {
+            "name": "suzana: safe content margins at 1440",
+            "passed": true
+          },
+          {
+            "name": "suzana: rail visibility at 1366",
+            "passed": true,
+            "detail": {
+              "viewport": 1366,
+              "scrollWidth": 1366,
+              "hero": {
+                "left": 63,
+                "right": 1303,
+                "width": 1240,
+                "top": -4297,
+                "height": 432.328125
+              },
+              "copy": {
+                "left": 63,
+                "right": 695.3125,
+                "width": 632.3125,
+                "top": -4297,
+                "height": 432.328125
+              },
+              "media": {
+                "left": 719.3125,
+                "right": 1302.984375,
+                "width": 583.671875,
+                "top": -4297,
+                "height": 432.328125
+              },
+              "wrap": {
+                "left": 63,
+                "right": 1303,
+                "width": 1240,
+                "top": -644.0625,
+                "height": 2787.453125
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "suzana: no overflow at 1366",
+            "passed": true
+          },
+          {
+            "name": "suzana: rail visibility at 768",
+            "passed": true,
+            "detail": {
+              "viewport": 768,
+              "scrollWidth": 768,
+              "hero": {
+                "left": 16,
+                "right": 752,
+                "width": 736,
+                "top": -4329,
+                "height": 573.28125
+              },
+              "copy": {
+                "left": 16,
+                "right": 752,
+                "width": 736,
+                "top": -4329,
+                "height": 273.28125
+              },
+              "media": {
+                "left": 16,
+                "right": 752,
+                "width": 736,
+                "top": -4055.71875,
+                "height": 300
+              },
+              "wrap": {
+                "left": 16,
+                "right": 752,
+                "width": 736,
+                "top": 422.171875,
+                "height": 6742.671875
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "suzana: no overflow at 768",
+            "passed": true
+          },
+          {
+            "name": "suzana: rail visibility at 390",
+            "passed": true,
+            "detail": {
+              "viewport": 390,
+              "scrollWidth": 390,
+              "hero": {
+                "left": 16,
+                "right": 374,
+                "width": 358,
+                "top": -4385,
+                "height": 564.15625
+              },
+              "copy": {
+                "left": 16,
+                "right": 374,
+                "width": 358,
+                "top": -4385,
+                "height": 264.15625
+              },
+              "media": {
+                "left": 16,
+                "right": 374,
+                "width": 358,
+                "top": -4120.84375,
+                "height": 300
+              },
+              "wrap": {
+                "left": 16,
+                "right": 374,
+                "width": 358,
+                "top": 221.09375,
+                "height": 4417.59375
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "suzana: no overflow at 390",
+            "passed": true
+          },
+          {
+            "name": "zardoz: two rails",
+            "passed": true
+          },
+          {
+            "name": "zardoz: rails only in main",
+            "passed": true
+          },
+          {
+            "name": "zardoz: correct body variant",
+            "passed": true
+          },
+          {
+            "name": "zardoz: accessible decorative rails",
+            "passed": true
+          },
+          {
+            "name": "zardoz: hero geometry unchanged",
+            "passed": true,
+            "detail": {
+              "original": {
+                "left": 310,
+                "right": 1550,
+                "width": 1240,
+                "top": 120,
+                "height": 458
+              },
+              "preview": {
+                "left": 310,
+                "right": 1550,
+                "width": 1240,
+                "top": 120,
+                "height": 458
+              }
+            }
+          },
+          {
+            "name": "zardoz: left rail outside content",
+            "passed": true,
+            "detail": {
+              "viewport": 1860,
+              "scrollWidth": 1860,
+              "hero": {
+                "left": 310,
+                "right": 1550,
+                "width": 1240,
+                "top": 120,
+                "height": 458
+              },
+              "copy": {
+                "left": 310,
+                "right": 942.3125,
+                "width": 632.3125,
+                "top": 120,
+                "height": 458
+              },
+              "media": {
+                "left": 966.3125,
+                "right": 1549.984375,
+                "width": 583.671875,
+                "top": 120,
+                "height": 458
+              },
+              "wrap": {
+                "left": 310,
+                "right": 1550,
+                "width": 1240,
+                "top": 3798.609375,
+                "height": 2787.453125
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": true,
+                  "left": 0,
+                  "right": 310,
+                  "width": 310
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": true,
+                  "left": 1550,
+                  "right": 1860,
+                  "width": 310
+                }
+              ]
+            }
+          },
+          {
+            "name": "zardoz: right rail outside content",
+            "passed": true
+          },
+          {
+            "name": "zardoz: both rails visible at 1860",
+            "passed": true
+          },
+          {
+            "name": "zardoz: no overflow at 1860",
+            "passed": true
+          },
+          {
+            "name": "zardoz: rail visibility at 1440",
+            "passed": true,
+            "detail": {
+              "viewport": 1440,
+              "scrollWidth": 1440,
+              "hero": {
+                "left": 100,
+                "right": 1340,
+                "width": 1240,
+                "top": -4320,
+                "height": 455.75
+              },
+              "copy": {
+                "left": 100,
+                "right": 732.3125,
+                "width": 632.3125,
+                "top": -4320,
+                "height": 455.75
+              },
+              "media": {
+                "left": 756.3125,
+                "right": 1339.984375,
+                "width": 583.671875,
+                "top": -4320,
+                "height": 455.75
+              },
+              "wrap": {
+                "left": 100,
+                "right": 1340,
+                "width": 1240,
+                "top": -643.640625,
+                "height": 2787.453125
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": true,
+                  "left": 0,
+                  "right": 100,
+                  "width": 100
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": true,
+                  "left": 1340,
+                  "right": 1440,
+                  "width": 100
+                }
+              ]
+            }
+          },
+          {
+            "name": "zardoz: no overflow at 1440",
+            "passed": true
+          },
+          {
+            "name": "zardoz: safe content margins at 1440",
+            "passed": true
+          },
+          {
+            "name": "zardoz: rail visibility at 1366",
+            "passed": true,
+            "detail": {
+              "viewport": 1366,
+              "scrollWidth": 1366,
+              "hero": {
+                "left": 63,
+                "right": 1303,
+                "width": 1240,
+                "top": -4297,
+                "height": 432.328125
+              },
+              "copy": {
+                "left": 63,
+                "right": 695.3125,
+                "width": 632.3125,
+                "top": -4297,
+                "height": 432.328125
+              },
+              "media": {
+                "left": 719.3125,
+                "right": 1302.984375,
+                "width": 583.671875,
+                "top": -4297,
+                "height": 432.328125
+              },
+              "wrap": {
+                "left": 63,
+                "right": 1303,
+                "width": 1240,
+                "top": -644.0625,
+                "height": 2787.453125
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "zardoz: no overflow at 1366",
+            "passed": true
+          },
+          {
+            "name": "zardoz: rail visibility at 768",
+            "passed": true,
+            "detail": {
+              "viewport": 768,
+              "scrollWidth": 768,
+              "hero": {
+                "left": 16,
+                "right": 752,
+                "width": 736,
+                "top": -4329,
+                "height": 573.28125
+              },
+              "copy": {
+                "left": 16,
+                "right": 752,
+                "width": 736,
+                "top": -4329,
+                "height": 273.28125
+              },
+              "media": {
+                "left": 16,
+                "right": 752,
+                "width": 736,
+                "top": -4055.71875,
+                "height": 300
+              },
+              "wrap": {
+                "left": 16,
+                "right": 752,
+                "width": 736,
+                "top": 422.171875,
+                "height": 6742.671875
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "zardoz: no overflow at 768",
+            "passed": true
+          },
+          {
+            "name": "zardoz: rail visibility at 390",
+            "passed": true,
+            "detail": {
+              "viewport": 390,
+              "scrollWidth": 390,
+              "hero": {
+                "left": 16,
+                "right": 374,
+                "width": 358,
+                "top": -4385,
+                "height": 564.15625
+              },
+              "copy": {
+                "left": 16,
+                "right": 374,
+                "width": 358,
+                "top": -4385,
+                "height": 264.15625
+              },
+              "media": {
+                "left": 16,
+                "right": 374,
+                "width": 358,
+                "top": -4120.84375,
+                "height": 300
+              },
+              "wrap": {
+                "left": 16,
+                "right": 374,
+                "width": 358,
+                "top": 221.09375,
+                "height": 4417.59375
+              },
+              "rails": [
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--left",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                },
+                {
+                  "side": "atelier-side-ornament atelier-side-ornament--right",
+                  "visible": false,
+                  "left": 0,
+                  "right": 0,
+                  "width": 0
+                }
+              ]
+            }
+          },
+          {
+            "name": "zardoz: no overflow at 390",
+            "passed": true
+          },
+          {
+            "name": "Real catalog products loaded",
+            "passed": true,
+            "detail": 23
+          },
+          {
+            "name": "Product dialog opens",
+            "passed": true
+          },
+          {
+            "name": "Product dialog closes",
+            "passed": true
+          },
+          {
+            "name": "Switcher updates body",
+            "passed": true
+          },
+          {
+            "name": "Switcher updates URL",
+            "passed": true
+          },
+          {
+            "name": "Switcher preserves scroll",
+            "passed": true
+          },
+          {
+            "name": "Switcher preserves local storage",
+            "passed": true
+          },
+          {
+            "name": "Switcher preserves cart badge",
+            "passed": true
+          },
+          {
+            "name": "Switcher active button marked",
+            "passed": true
+          },
+          {
+            "name": "Switcher retains exactly two rails",
+            "passed": true
+          },
+          {
+            "name": "Main navigation reaches works",
+            "passed": true
+          },
+          {
+            "name": "Mobile menu opens",
+            "passed": true
+          },
+          {
+            "name": "Mobile catalog navigation works",
+            "passed": true
+          },
+          {
+            "name": "No business POST requests",
+            "passed": true,
+            "detail": []
+          },
+          {
+            "name": "No JavaScript errors",
+            "passed": true,
+            "detail": []
+          },
+          {
+            "name": "No failed application requests",
+            "passed": true,
+            "detail": []
+          }
+        ],
+        "errors": [],
+        "httpErrors": [],
+        "posts": []
+      },
+      "configured_cart": {
+        "passed": 3,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "Configured item was actually added to cart",
+            "passed": true,
+            "detail": [
+              {
+                "id": "16",
+                "qty": 1,
+                "options": {
+                  "color": "ivory",
+                  "material": "cotton",
+                  "method": "hand",
+                  "size": "s"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Switching preserves nonempty configured cart",
+            "passed": true
+          },
+          {
+            "name": "Switching preserves scroll with configured cart",
+            "passed": true
+          }
+        ]
+      },
+      "gallery": {
+        "passed": 19,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "Three concept cards",
+            "passed": true
+          },
+          {
+            "name": "Three correct main-page variant links",
+            "passed": true
+          },
+          {
+            "name": "No gallery overflow 1440",
+            "passed": true
+          },
+          {
+            "name": "Cards have positive width at 1440",
+            "passed": true,
+            "detail": [
+              {
+                "left": 32,
+                "right": 474.65625,
+                "width": 442.65625
+              },
+              {
+                "left": 498.65625,
+                "right": 941.328125,
+                "width": 442.671875
+              },
+              {
+                "left": 965.328125,
+                "right": 1407.984375,
+                "width": 442.65625
+              }
+            ]
+          },
+          {
+            "name": "No gallery overflow 1024",
+            "passed": true
+          },
+          {
+            "name": "Cards have positive width at 1024",
+            "passed": true,
+            "detail": [
+              {
+                "left": 32,
+                "right": 341.328125,
+                "width": 309.328125
+              },
+              {
+                "left": 357.328125,
+                "right": 666.65625,
+                "width": 309.328125
+              },
+              {
+                "left": 682.65625,
+                "right": 992,
+                "width": 309.34375
+              }
+            ]
+          },
+          {
+            "name": "No gallery overflow 810",
+            "passed": true
+          },
+          {
+            "name": "Cards have positive width at 810",
+            "passed": true,
+            "detail": [
+              {
+                "left": 20,
+                "right": 790,
+                "width": 770
+              },
+              {
+                "left": 20,
+                "right": 790,
+                "width": 770
+              },
+              {
+                "left": 20,
+                "right": 790,
+                "width": 770
+              }
+            ]
+          },
+          {
+            "name": "One clear gallery column at 810",
+            "passed": true,
+            "detail": [
+              {
+                "left": 20,
+                "right": 790,
+                "width": 770
+              },
+              {
+                "left": 20,
+                "right": 790,
+                "width": 770
+              },
+              {
+                "left": 20,
+                "right": 790,
+                "width": 770
+              }
+            ]
+          },
+          {
+            "name": "No gallery overflow 390",
+            "passed": true
+          },
+          {
+            "name": "Cards have positive width at 390",
+            "passed": true,
+            "detail": [
+              {
+                "left": 20,
+                "right": 370,
+                "width": 350
+              },
+              {
+                "left": 20,
+                "right": 370,
+                "width": 350
+              },
+              {
+                "left": 20,
+                "right": 370,
+                "width": 350
+              }
+            ]
+          },
+          {
+            "name": "No gallery overflow 320",
+            "passed": true
+          },
+          {
+            "name": "Cards have positive width at 320",
+            "passed": true,
+            "detail": [
+              {
+                "left": 14,
+                "right": 306,
+                "width": 292
+              },
+              {
+                "left": 14,
+                "right": 306,
+                "width": 292
+              },
+              {
+                "left": 14,
+                "right": 306,
+                "width": 292
+              }
+            ]
+          },
+          {
+            "name": "All three preview images loaded",
+            "passed": true,
+            "detail": [
+              {
+                "src": "http://127.0.0.1:8016/design/gulzoda/naqshlar/previews/islimiy.png",
+                "loaded": true,
+                "width": 1860,
+                "height": 1100
+              },
+              {
+                "src": "http://127.0.0.1:8016/design/gulzoda/naqshlar/previews/suzana.png",
+                "loaded": true,
+                "width": 1860,
+                "height": 1100
+              },
+              {
+                "src": "http://127.0.0.1:8016/design/gulzoda/naqshlar/previews/zardoz.png",
+                "loaded": true,
+                "width": 1860,
+                "height": 1100
+              }
+            ]
+          },
+          {
+            "name": "Gallery opens working islimiy preview",
+            "passed": true
+          },
+          {
+            "name": "Gallery opens working suzana preview",
+            "passed": true
+          },
+          {
+            "name": "Gallery opens working zardoz preview",
+            "passed": true
+          },
+          {
+            "name": "No gallery JavaScript errors",
+            "passed": true,
+            "detail": []
+          },
+          {
+            "name": "No gallery failed application requests",
+            "passed": true,
+            "detail": []
+          }
+        ],
+        "errors": [],
+        "httpErrors": []
+      },
+      "failed": 0,
+      "passed": 96
+    }
+  },
+  "selectedVariant": "islimiy",
+  "approvedDate": "2026-11-30",
+  "defaultUrl": "http://127.0.0.1:8016/",
+  "selectedValidation": {
+    "passed": 18,
+    "failed": 0,
+    "checks": [
+      {
+        "name": "1860: default approved rails outside content",
+        "passed": true,
+        "detail": {
+          "selected": "islimiy",
+          "overflow": 0,
+          "rails": [
+            {
+              "x": 0,
+              "y": 120,
+              "w": 310,
+              "right": 310,
+              "bottom": 13122.078125,
+              "visible": true
+            },
+            {
+              "x": 1550,
+              "y": 120,
+              "w": 310,
+              "right": 1860,
+              "bottom": 13122.078125,
+              "visible": true
+            }
+          ],
+          "content": {
+            "x": 310,
+            "y": 3798.609375,
+            "w": 1240,
+            "right": 1550,
+            "bottom": 6586.0625,
+            "visible": true
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1860,
+            "right": 1860,
+            "bottom": 120,
+            "visible": true
+          },
+          "footer": {
+            "x": 0,
+            "y": 13122.078125,
+            "w": 1860,
+            "right": 1860,
+            "bottom": 13990.03125,
+            "visible": true
+          }
+        }
+      },
+      {
+        "name": "1860: rails stay between header/footer without overflow",
+        "passed": true,
+        "detail": {
+          "selected": "islimiy",
+          "overflow": 0,
+          "rails": [
+            {
+              "x": 0,
+              "y": 120,
+              "w": 310,
+              "right": 310,
+              "bottom": 13122.078125,
+              "visible": true
+            },
+            {
+              "x": 1550,
+              "y": 120,
+              "w": 310,
+              "right": 1860,
+              "bottom": 13122.078125,
+              "visible": true
+            }
+          ],
+          "content": {
+            "x": 310,
+            "y": 3798.609375,
+            "w": 1240,
+            "right": 1550,
+            "bottom": 6586.0625,
+            "visible": true
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1860,
+            "right": 1860,
+            "bottom": 120,
+            "visible": true
+          },
+          "footer": {
+            "x": 0,
+            "y": 13122.078125,
+            "w": 1860,
+            "right": 1860,
+            "bottom": 13990.03125,
+            "visible": true
+          }
+        }
+      },
+      {
+        "name": "1440: default approved rails outside content",
+        "passed": true,
+        "detail": {
+          "selected": "islimiy",
+          "overflow": 0,
+          "rails": [
+            {
+              "x": 0,
+              "y": 120,
+              "w": 100,
+              "right": 100,
+              "bottom": 13119.828125,
+              "visible": true
+            },
+            {
+              "x": 1340,
+              "y": 120,
+              "w": 100,
+              "right": 1440,
+              "bottom": 13119.828125,
+              "visible": true
+            }
+          ],
+          "content": {
+            "x": 100,
+            "y": 3796.359375,
+            "w": 1240,
+            "right": 1340,
+            "bottom": 6583.8125,
+            "visible": true
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "right": 1440,
+            "bottom": 120,
+            "visible": true
+          },
+          "footer": {
+            "x": 0,
+            "y": 13119.828125,
+            "w": 1440,
+            "right": 1440,
+            "bottom": 13986.40625,
+            "visible": true
+          }
+        }
+      },
+      {
+        "name": "1440: rails stay between header/footer without overflow",
+        "passed": true,
+        "detail": {
+          "selected": "islimiy",
+          "overflow": 0,
+          "rails": [
+            {
+              "x": 0,
+              "y": 120,
+              "w": 100,
+              "right": 100,
+              "bottom": 13119.828125,
+              "visible": true
+            },
+            {
+              "x": 1340,
+              "y": 120,
+              "w": 100,
+              "right": 1440,
+              "bottom": 13119.828125,
+              "visible": true
+            }
+          ],
+          "content": {
+            "x": 100,
+            "y": 3796.359375,
+            "w": 1240,
+            "right": 1340,
+            "bottom": 6583.8125,
+            "visible": true
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "right": 1440,
+            "bottom": 120,
+            "visible": true
+          },
+          "footer": {
+            "x": 0,
+            "y": 13119.828125,
+            "w": 1440,
+            "right": 1440,
+            "bottom": 13986.40625,
+            "visible": true
+          }
+        }
+      },
+      {
+        "name": "390: default rails hidden and no horizontal overflow",
+        "passed": true,
+        "detail": {
+          "selected": "islimiy",
+          "overflow": 0,
+          "rails": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "right": 0,
+              "bottom": 0,
+              "visible": false
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "right": 0,
+              "bottom": 0,
+              "visible": false
+            }
+          ],
+          "content": {
+            "x": 16,
+            "y": 4694.09375,
+            "w": 358,
+            "right": 374,
+            "bottom": 9111.6875,
+            "visible": true
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "right": 390,
+            "bottom": 88,
+            "visible": true
+          },
+          "footer": {
+            "x": 0,
+            "y": 18805.765625,
+            "w": 390,
+            "right": 390,
+            "bottom": 20401.34375,
+            "visible": true
+          }
+        }
+      },
+      {
+        "name": "320: default rails hidden and no horizontal overflow",
+        "passed": true,
+        "detail": {
+          "selected": "islimiy",
+          "overflow": 0,
+          "rails": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "right": 0,
+              "bottom": 0,
+              "visible": false
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "right": 0,
+              "bottom": 0,
+              "visible": false
+            }
+          ],
+          "content": {
+            "x": 16,
+            "y": 4748.34375,
+            "w": 288,
+            "right": 304,
+            "bottom": 8864.875,
+            "visible": true
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 320,
+            "right": 320,
+            "bottom": 88,
+            "visible": true
+          },
+          "footer": {
+            "x": 0,
+            "y": 19464.46875,
+            "w": 320,
+            "right": 320,
+            "bottom": 21048.484375,
+            "visible": true
+          }
+        }
+      },
+      {
+        "name": "Default does not rewrite URL or show ornament selection toolbar",
+        "passed": true
+      },
+      {
+        "name": "Default rails are decorative and inert",
+        "passed": true
+      },
+      {
+        "name": "Explicit approved URL matches default and has no selection toolbar",
+        "passed": true
+      },
+      {
+        "name": "Invalid query falls back to approved ornament without toolbar",
+        "passed": true
+      },
+      {
+        "name": "Historical alternate still has functional preview controls",
+        "passed": true
+      },
+      {
+        "name": "Return-to-approved link preserves other query/hash",
+        "passed": true,
+        "detail": {
+          "href": "http://127.0.0.1:8016/?sample=preserved#katalog",
+          "text": "Tanlangan naqshga qaytish"
+        }
+      },
+      {
+        "name": "Return link restores permanent ornament without preview controls",
+        "passed": true
+      },
+      {
+        "name": "Header menu and icon previews retain permanent approved ornament",
+        "passed": true
+      },
+      {
+        "name": "Actual cart action still opens normally",
+        "passed": true
+      },
+      {
+        "name": "No JavaScript errors",
+        "passed": true,
+        "detail": []
+      },
+      {
+        "name": "No failed local HTTP assets",
+        "passed": true,
+        "detail": []
+      },
+      {
+        "name": "No business POST requests",
+        "passed": true,
+        "detail": []
+      }
+    ],
+    "errors": [],
+    "httpErrors": [],
+    "posts": []
+  },
+  "selectedBehavior": "Default, explicit islimiy and unknown queries use approved decoration without preview controls or URL mutation. Other valid concepts remain historical previews. Hidden below1440px.",
+  "animation": {
+    "enabled": true,
+    "effects": [
+      "18s gentle2pxsway",
+      "12s softgoldopacity sheen"
+    ],
+    "verification": "animation-verification.json",
+    "reducedMotionRespected": true,
+    "hiddenTabPaused": true
+  }
+}

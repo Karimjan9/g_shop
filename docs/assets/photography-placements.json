@@ -63,5 +63,13 @@
   "retail_offers_reviewed": 12,
   "categories_covered": 5,
   "catalog_prices_changed": false,
-  "catalog_price_status": "illustrative; the atelier has not confirmed dimensions, fabrics or quotations"
+  "catalog_price_status": "illustrative; the atelier has not confirmed dimensions, fabrics or quotations",
+  "diversity_followup": {
+    "date": "2026-11-30",
+    "report": "docs/assets/photography-diversity.json",
+    "new_photos": 11,
+    "unique_homepage_photographs_before": 21,
+    "unique_homepage_photographs_after": 30,
+    "catalogue_photographs_unchanged": true
+  }
 }

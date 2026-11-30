@@ -1,0 +1,69 @@
+/* Approved Kashta yorlig‘i storefront icons and isolated historical samples. */
+.g-icon-skin[data-icon-concept] .g-craft-icon {
+    --ic-ink:#800827;--ic-detail:#ac8142;
+    position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;
+    flex:0 0 44px;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;margin:0;
+    border:0;background:transparent;color:#800827;border-radius:50%;text-decoration:none;cursor:pointer;
+    transition:background-color .18s,color .18s;
+}
+.g-icon-skin[data-icon-concept] .g-craft-icon::before,
+.g-icon-skin[data-icon-concept] .g-craft-icon::after {content:'';position:absolute;pointer-events:none;z-index:-1;transition:background-color .18s,border-color .18s,opacity .18s}
+.g-icon-skin[data-icon-concept] .g-craft-glyph {display:block;width:32px;height:32px;flex:none;overflow:visible}
+.g-icon-skin[data-icon-concept] .g-craft-icon:focus-visible {outline:2px solid #800827;outline-offset:4px}
+.g-icon-skin[data-icon-concept] .g-craft-icon .count {
+    position:absolute;z-index:2;top:-4px;right:-3px;display:grid;place-items:center;
+    width:auto;min-width:19px;height:19px;padding:0 4px;box-sizing:border-box;
+    border:2px solid #fbf7f1;border-radius:12px;background:#800827;color:#fffaf1;
+    font:600 10px/1 Arial,sans-serif;letter-spacing:0;white-space:nowrap;
+}
+.g-icon-skin[data-icon-concept] .g-craft-icon .count[hidden] {display:none}
+
+/* Oltin ip: fine thread circles and a needle detail in the search handle. */
+.g-icon-skin[data-icon-concept="ip"] .g-craft-icon::before {inset:2px;border:1px solid #d8be95;border-radius:50%;background:#fffaf3}
+.g-icon-skin[data-icon-concept="ip"] .g-craft-icon::after {inset:5px;border:1px solid #e8d9c2;border-radius:50%;border-bottom-color:transparent;border-left-color:transparent}
+.g-icon-skin[data-icon-concept="ip"] .g-craft-icon:is(:hover,[aria-pressed="true"])::before {border-color:#ac8142;background:#f2e5d4}
+.g-icon-skin[data-icon-concept="ip"] .g-craft-icon[aria-pressed="true"]::after {border-color:#800827;opacity:.4}
+.g-icon-skin[data-icon-concept="ip"] .g-craft-icon .count {border-color:#fbf7f1;box-shadow:0 0 0 1px #d4b788}
+
+/* Kashta yorlig‘i: fabric label with a stitched inner edge. */
+.g-icon-skin[data-icon-concept="chok"] .g-craft-icon {border-radius:9px}
+.g-icon-skin[data-icon-concept="chok"] .g-craft-icon::before {inset:1px;border:1px solid #d0b48a;border-radius:9px;background:#f3e8d8;box-shadow:0 2px 0 #d9c1a32b}
+.g-icon-skin[data-icon-concept="chok"] .g-craft-icon::after {inset:5px;border:1px dashed #b79563;border-radius:5px}
+.g-icon-skin[data-icon-concept="chok"] .g-craft-icon:is(:hover,[aria-pressed="true"])::before {border-color:#800827;background:#ecd9c4}
+.g-icon-skin[data-icon-concept="chok"] .g-craft-icon[aria-pressed="true"]::after {border-color:#800827}
+.g-icon-skin[data-icon-concept="chok"] .g-craft-icon .count {top:-4px;right:-4px;height:20px;border-radius:5px;border-color:#fffaf3;box-shadow:0 1px 0 #c6a576}
+
+/* Meros nishoni: twelve-petal wine medallion, gold floral glyphs. */
+.g-icon-skin[data-icon-concept="meros"] .g-craft-icon {--ic-ink:#f0d49c;--ic-detail:#d7b46f;color:#f0d49c}
+.g-icon-skin[data-icon-concept="meros"] .g-craft-icon::before {
+    inset:0;background:center/100% 100% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 2C27 0 31 2 32 5C36 4 40 7 39 11C43 12 46 16 43 20C47 23 46 28 42 30C43 34 40 38 36 38C35 43 31 45 27 43C24 47 19 46 17 42C12 43 8 40 9 36C4 35 2 31 5 27C1 24 2 19 6 17C5 12 8 8 12 9C13 4 18 2 21 5C22 3 23 2 24 2Z' fill='%237d0b29' stroke='%23bb934f' stroke-width='1.1'/%3E%3Ccircle cx='24' cy='24' r='18' fill='none' stroke='%23c8a364' stroke-width='.7' stroke-dasharray='1 2.4'/%3E%3C/svg%3E");
+}
+.g-icon-skin[data-icon-concept="meros"] .g-craft-icon::after {inset:8px;border:1px solid #e2bd7426;border-radius:50%;background:transparent}
+.g-icon-skin[data-icon-concept="meros"] .g-craft-icon:is(:hover,[aria-pressed="true"]) {--ic-ink:#fff1ce;--ic-detail:#f5d18c;background:#e9d6b280}
+.g-icon-skin[data-icon-concept="meros"] .g-craft-icon[aria-pressed="true"]::after {border-color:#f0cf87}
+.g-icon-skin[data-icon-concept="meros"] .g-craft-icon .count {background:#d5b16b;color:#5f0b24;border-color:#fbf7f1;box-shadow:0 0 0 1px #a67b39}
+
+/* The existing header actions and native counters retain their behavior. */
+body.g-icon-skin[data-icon-concept] .site-header .header-actions {gap:5px}
+body.g-icon-skin[data-icon-preview="true"] :is(.nav-concept-tools,.ornament-preview-tools) {display:none}
+.icon-concept-tools {position:fixed;right:24px;bottom:20px;z-index:45;max-width:calc(100vw - 32px);padding:0;border:1px solid #d9c4a4;border-radius:10px;background:#fffaf3;box-shadow:0 5px 30px #42251920;color:#562a33;font:14px/1.5 Arial,sans-serif}
+.icon-concept-tools summary {display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:44px;padding:11px 17px;box-sizing:border-box;list-style:none;font-weight:600;cursor:pointer}
+.icon-concept-tools summary::-webkit-details-marker {display:none}
+.icon-concept-tools summary::after {content:'+';color:#800827;font-size:20px;font-weight:400}
+.icon-concept-tools[open] summary::after {content:'−'}
+.icon-concept-tools-body {padding:0 15px 13px}
+.icon-concept-tools nav {display:flex;gap:7px;flex-wrap:wrap}
+.icon-concept-tools button {display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 13px;border:1px solid #dbc6aa;border-radius:5px;background:transparent;color:#800827;font:inherit;cursor:pointer}
+.icon-concept-tools button[aria-pressed="true"] {background:#800827;border-color:#800827;color:#fff8ee}
+.icon-concept-tools button:hover {border-color:#800827}
+.icon-concept-tools :is(a,button,summary):focus-visible {outline:2px solid #ad8548;outline-offset:3px}
+.icon-concept-tools-meta {display:flex;justify-content:space-between;gap:18px;margin:11px 0 0;font-size:12px}
+.icon-concept-tools-meta a {color:#800827;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px) {
+    body.g-icon-skin[data-icon-concept] .site-header .header-actions {gap:2px}
+    .icon-concept-tools {right:12px;bottom:12px;max-width:calc(100vw - 24px)}
+    .icon-concept-tools nav {display:grid;grid-template-columns:1fr}
+    .icon-concept-tools button {justify-content:flex-start}
+}
+@media(prefers-reduced-motion:reduce) {.g-icon-skin[data-icon-concept] .g-craft-icon,.g-icon-skin[data-icon-concept] .g-craft-icon::before,.g-icon-skin[data-icon-concept] .g-craft-icon::after {transition:none}}
+@media print {.icon-concept-tools {display:none!important}}

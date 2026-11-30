@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-30",
+  "base_url": "http://127.0.0.1:8016",
+  "request": "Simplify the broken-looking, overly complex admin workspace.",
+  "changes": [
+    "Singleton page sections open their editor directly; saving returns to that editor.",
+    "Only the active navigation group starts expanded; all 22 resources remain searchable.",
+    "Compact readable controls, opaque header, corrected theme toggle and smaller media previews.",
+    "Removed duplicate titles, intermediary singleton lists and oversized guide/navigation panels.",
+    "Collapsible gallery cards, product details, options and optional translations.",
+    "Contact values are shown first; map and interface copy are optional sections.",
+    "Plain RU/EN inputs replace JSON editing in simple page sections while preserving the backend contract."
+  ],
+  "php": {"command": "php artisan test", "passed": 128, "assertions": 1256, "duration_seconds": 75.07},
+  "build": {"command": "npm run build", "passed": true},
+  "browser": {
+    "passed": 101,
+    "failed": 0,
+    "widths": [390, 1440],
+    "runtime_errors": 0,
+    "application_http_errors": 0,
+    "horizontal_overflow": false,
+    "business_mutations_submitted": 0,
+    "coverage": ["dashboard", "catalogue", "product editor", "singleton editor", "gallery", "contact editor", "FAQ", "translations", "variant controls", "navigation search", "mobile menu and Escape", "dark mode", "form payload and restored card indices"]
+  },
+  "final_measurements": {
+    "atelier": {"desktop_height": 1130, "mobile_height": 1569, "visible_controls": 10},
+    "contact": {"desktop_height": 1437, "mobile_height": 1693, "visible_controls": 10},
+    "image_preview": {"width": 72, "height": 86}
+  },
+  "screenshots": ["admin-compact-atelier-desktop.png", "admin-compact-atelier-mobile.png", "admin-compact-contact-desktop.png"],
+  "notes": [
+    "PHP tests use isolated SQLite and fake storage; local business data was not changed.",
+    "The browser audit created a login session and inspected form payloads without submitting business writes.",
+    "Vite emitted existing Sass legacy API and Browserslist age notices; the build completed successfully.",
+    "No server deployment or credentials change was performed."
+  ]
+}

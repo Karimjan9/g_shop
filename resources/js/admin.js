@@ -6,9 +6,12 @@ import '../scss/login.scss';
 import { Livewire, Alpine } from '../../vendor/livewire/livewire/dist/livewire.esm';
 import { initDropdowns } from 'flowbite';
 import { productVariantEditor } from './admin/product-variants';
+import { adminWorkspaceNavigation } from './admin/navigation';
+import { initAdminBannerEditors } from './admin/banner-editor';
 
 window.Alpine = Alpine;
 Alpine.data('productVariantEditor', productVariantEditor);
+Alpine.data('adminWorkspaceNavigation', adminWorkspaceNavigation);
 Livewire.start();
 
 let adminSwiperDependenciesPromise;
@@ -128,6 +131,7 @@ const bootAdminUi = () => {
     initDropdowns();
     void initAdminSwipers();
     initAdminForms();
+    initAdminBannerEditors();
     initAdminNavigation();
 };
 

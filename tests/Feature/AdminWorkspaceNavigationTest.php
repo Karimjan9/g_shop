@@ -54,6 +54,21 @@ class AdminWorkspaceNavigationTest extends TestCase
         $this->assertEqualsCanonicalizing(['site-settings', 'content-blocks', 'notification-logs'], $advancedKeys);
         $this->assertNotContains('content-blocks', $siteKeys);
         $this->assertNotContains('site-settings', $siteKeys);
+        $sections = AdminNavigation::sections('Sayt sahifalari', $groups['Sayt sahifalari']);
+        $sectionKeys = collect($sections)->flatMap(fn (array $section): array => array_column($section['items'], 'key'))->all();
+        $this->assertCount(count($siteKeys), array_unique($sectionKeys));
+        $this->assertEqualsCanonicalizing($siteKeys, $sectionKeys);
+        $this->assertContains('footer-settings', array_column(collect($sections)->firstWhere('key', 'appearance')['items'], 'key'));
+    }
+
+    public function test_menu_and_destination_use_the_same_resource_name(): void
+    {
+        $resources = AdminResourceRegistry::all();
+        foreach (AdminNavigation::groups() as $items) {
+            foreach ($items as $item) {
+                $this->assertSame($resources[$item['key']]['label'], $item['label'], $item['key']);
+            }
+        }
     }
 
     public function test_authenticated_layout_has_searchable_navigation_and_a_single_link_for_each_resource(): void
@@ -64,6 +79,8 @@ class AdminWorkspaceNavigationTest extends TestCase
         $response->assertSee('Asosiy qismga o‘tish')->assertSee('Saytni ko‘rish');
 
         $xpath = $this->xpath($response->getContent());
+        $this->assertSame(5, $xpath->query('//aside[@id="admin-navigation"]//section/button[@aria-controls]')->length);
+        $this->assertSame(0, $xpath->query('//aside[@id="admin-navigation"]//div[starts-with(@id, "nav-group-")]//button')->length, 'A resource must be reachable by opening just one group.');
         foreach (array_keys(AdminResourceRegistry::all()) as $key) {
             $links = $xpath->query('//aside[@id="admin-navigation"]//a[@href="/admin/'.$key.'"]');
             $this->assertSame(1, $links->length, 'Navigation resource must appear once: '.$key);
@@ -72,6 +89,10 @@ class AdminWorkspaceNavigationTest extends TestCase
         $this->assertSame(1, $active->length);
         $portfolio = $xpath->query('//aside[@id="admin-navigation"]//a[@href="/admin/portfolio-items"]')->item(0);
         $this->assertStringContainsString('Ishlarimiz', $portfolio->textContent);
+        $siteLinks = $xpath->query('//div[@id="nav-group-sayt-sahifalari"]/a');
+        $this->assertSame(9, $siteLinks->length);
+        $this->assertSame('/admin/banners', $siteLinks->item(0)->getAttribute('href'));
+        $this->assertSame('/admin/footer-settings', $siteLinks->item(8)->getAttribute('href'));
     }
 
     public function test_product_list_exposes_money_and_mobile_column_labels_without_losing_real_values(): void
@@ -87,8 +108,8 @@ class AdminWorkspaceNavigationTest extends TestCase
         $this->assertSame(12, $xpath->query('//td[@data-label="Mahsulot"]')->length);
         $this->assertSame(12, $xpath->query('//td[@data-label="Kategoriya"]')->length);
         $this->assertSame(12, $xpath->query('//td[@data-label="Amallar"]')->length);
-        $this->assertSame(14, Product::count());
-        $response->assertSee('14 ta yozuv')->assertSee('class="admin-record-thumb"', false);
+        $this->assertSame(23, Product::count());
+        $response->assertSee('23 ta yozuv')->assertSee('class="admin-record-thumb"', false);
         $response->assertSee('scope="col"', false)->assertSee('class="admin-list-table', false);
     }
 
@@ -96,7 +117,7 @@ class AdminWorkspaceNavigationTest extends TestCase
     {
         $this->seed(GulzodaCatalogSeeder::class);
         $response = $this->get('/admin/products?search=gulzoda&is_active=1')->assertOk();
-        $response->assertSee('1–12')->assertSee('14 ta yozuv');
+        $response->assertSee('1–12')->assertSee('23 ta yozuv');
         $response->assertSee('Oldingi')->assertSee('Keyingi');
         $response->assertDontSee('pagination.previous')->assertDontSee('pagination.next');
         $xpath = $this->xpath($response->getContent());
@@ -106,10 +127,10 @@ class AdminWorkspaceNavigationTest extends TestCase
         $this->assertSame(['search' => 'gulzoda', 'is_active' => '1', 'page' => '2'], $nextQuery);
 
         $second = $this->get('/admin/products?search=gulzoda&is_active=1&page=2')->assertOk();
-        $second->assertSee('13–14')->assertSee('Qidiruv natijasi');
+        $second->assertSee('13–23')->assertSee('Qidiruv natijasi');
         $second->assertDontSee('pagination.previous')->assertDontSee('pagination.next');
         $secondXpath = $this->xpath($second->getContent());
-        $this->assertSame(2, $secondXpath->query('//td[@data-label="Mahsulot"]')->length);
+        $this->assertSame(11, $secondXpath->query('//td[@data-label="Mahsulot"]')->length);
         $previous = $secondXpath->query('//nav[@aria-label="Ro‘yxat sahifalari"]//a[@rel="prev"]')->item(0);
         $this->assertNotNull($previous);
         parse_str(parse_url($previous->getAttribute('href'), PHP_URL_QUERY), $previousQuery);

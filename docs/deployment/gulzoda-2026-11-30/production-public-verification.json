@@ -1,0 +1,302 @@
+{
+  "origin": "https://new.art-mokhitobon.uz",
+  "testedAt": "2026-11-30T16:26:02.341Z",
+  "certificateValidation": "Chrome default validation; no HTTPS bypass",
+  "hostResolver": "Canonical and www mapped to169.58.252.161 in browser only",
+  "passed": 22,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Production HTTPS storefront returns200 with trusted certificate",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "security": {
+          "protocol": "TLS 1.3",
+          "issuer": "YE1",
+          "subjectName": "new.art-mokhitobon.uz"
+        }
+      }
+    },
+    {
+      "name": "Expected23products andfivecategories are published",
+      "passed": true
+    },
+    {
+      "name": "Selected icons and Islimiy are default without preview panels or URL changes",
+      "passed": true
+    },
+    {
+      "name": "1440: header icons accessible, touch targets fit, no horizontal overflow",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "overflow": 0,
+        "iconConcept": "chok",
+        "ornament": "islimiy",
+        "icons": [
+          {
+            "x": 1088.328125,
+            "right": 1132.328125,
+            "w": 44,
+            "h": 44,
+            "visible": true,
+            "role": "search",
+            "label": "Mahsulot qidirish",
+            "title": "Mahsulot qidirish"
+          },
+          {
+            "x": 1137.328125,
+            "right": 1181.328125,
+            "w": 44,
+            "h": 44,
+            "visible": true,
+            "role": "saved",
+            "label": "Saqlanganlar",
+            "title": "Saqlanganlar"
+          },
+          {
+            "x": 1186.328125,
+            "right": 1230.328125,
+            "w": 44,
+            "h": 44,
+            "visible": true,
+            "role": "cart",
+            "label": "Savat",
+            "title": "Savat"
+          }
+        ],
+        "overlap": false,
+        "navOverlap": false,
+        "rails": [
+          {
+            "x": 0,
+            "right": 100,
+            "w": 100,
+            "h": 12999.828125,
+            "visible": true
+          },
+          {
+            "x": 1340,
+            "right": 1440,
+            "w": 100,
+            "h": 12999.828125,
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "1440: selected ornament visibility matches viewport",
+      "passed": true
+    },
+    {
+      "name": "390: header icons accessible, touch targets fit, no horizontal overflow",
+      "passed": true,
+      "detail": {
+        "width": 390,
+        "overflow": 0,
+        "iconConcept": "chok",
+        "ornament": "islimiy",
+        "icons": [
+          {
+            "x": 0,
+            "right": 0,
+            "w": 0,
+            "h": 0,
+            "visible": false,
+            "role": "search",
+            "label": "Mahsulot qidirish",
+            "title": "Mahsulot qidirish"
+          },
+          {
+            "x": 187.328125,
+            "right": 231.328125,
+            "w": 44,
+            "h": 44,
+            "visible": true,
+            "role": "saved",
+            "label": "Saqlanganlar",
+            "title": "Saqlanganlar"
+          },
+          {
+            "x": 233.328125,
+            "right": 277.328125,
+            "w": 44,
+            "h": 44,
+            "visible": true,
+            "role": "cart",
+            "label": "Savat",
+            "title": "Savat"
+          }
+        ],
+        "overlap": false,
+        "navOverlap": false,
+        "rails": [
+          {
+            "x": 0,
+            "right": 0,
+            "w": 0,
+            "h": 0,
+            "visible": false
+          },
+          {
+            "x": 0,
+            "right": 0,
+            "w": 0,
+            "h": 0,
+            "visible": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "390: selected ornament visibility matches viewport",
+      "passed": true
+    },
+    {
+      "name": "320: header icons accessible, touch targets fit, no horizontal overflow",
+      "passed": true,
+      "detail": {
+        "width": 320,
+        "overflow": 0,
+        "iconConcept": "chok",
+        "ornament": "islimiy",
+        "icons": [
+          {
+            "x": 0,
+            "right": 0,
+            "w": 0,
+            "h": 0,
+            "visible": false,
+            "role": "search",
+            "label": "Mahsulot qidirish",
+            "title": "Mahsulot qidirish"
+          },
+          {
+            "x": 117.328125,
+            "right": 161.328125,
+            "w": 44,
+            "h": 44,
+            "visible": true,
+            "role": "saved",
+            "label": "Saqlanganlar",
+            "title": "Saqlanganlar"
+          },
+          {
+            "x": 163.328125,
+            "right": 207.328125,
+            "w": 44,
+            "h": 44,
+            "visible": true,
+            "role": "cart",
+            "label": "Savat",
+            "title": "Savat"
+          }
+        ],
+        "overlap": false,
+        "navOverlap": false,
+        "rails": [
+          {
+            "x": 0,
+            "right": 0,
+            "w": 0,
+            "h": 0,
+            "visible": false
+          },
+          {
+            "x": 0,
+            "right": 0,
+            "w": 0,
+            "h": 0,
+            "visible": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "320: selected ornament visibility matches viewport",
+      "passed": true
+    },
+    {
+      "name": "All storefront images load without broken photos",
+      "passed": true,
+      "detail": {
+        "count": 53,
+        "broken": []
+      },
+      "recheck": "Empty lightbox image without src is excluded; all actual image sources checked in a fresh production page."
+    },
+    {
+      "name": "Five main navigation anchors target real sections",
+      "passed": true
+    },
+    {
+      "name": "Search icon focuses actual catalog field",
+      "passed": true
+    },
+    {
+      "name": "Catalog search returns matching real product",
+      "passed": true
+    },
+    {
+      "name": "Category filter narrows products correctly",
+      "passed": true
+    },
+    {
+      "name": "Real product detail modal opens with a photo and variants",
+      "passed": true
+    },
+    {
+      "name": "Favorites badge and saved-only catalog work locally",
+      "passed": true
+    },
+    {
+      "name": "Selected configurable product is added only to browser cart",
+      "passed": true
+    },
+    {
+      "name": "Cart icon opens populated cart without submission",
+      "passed": true
+    },
+    {
+      "name": "Local cart and favorites survive reload",
+      "passed": true
+    },
+    {
+      "name": "No storefront JavaScript errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "No failed production HTTP assets or same-origin requests",
+      "passed": true,
+      "detail": {
+        "failedHttp": [],
+        "failedRequests": []
+      }
+    },
+    {
+      "name": "No order, custom-order or feedback POST attempted",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "failedHttp": [],
+  "failedRequests": [],
+  "businessPosts": [],
+  "imageRecheckedAt": "2026-11-30T16:28:18.264Z",
+  "imageLoadVerification": {
+    "actualImageSources": 53,
+    "emptyLightboxPlaceholderExcluded": true,
+    "coldEagerProbeDeadlineSeconds": 15,
+    "coldEagerProbeStillPendingAtDeadline": 13,
+    "successfulRecheckDeadlineSeconds": 45,
+    "successfulRecheckPending": 0,
+    "successfulRecheckBroken": 0,
+    "elapsedSeconds": null,
+    "transferBytes": null,
+    "note": "The initial full UI run loaded all actual photos. A fresh eager load of every photo exceeded the first 15-second QA deadline for 13 pending requests; a targeted 45-second-deadline recheck loaded all 53. Exact transfer bytes and elapsed time were not instrumented. These were pending requests, with no HTTP or request failures."
+  }
+}

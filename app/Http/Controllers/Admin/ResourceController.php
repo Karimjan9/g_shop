@@ -17,6 +17,7 @@ use Illuminate\Support\Carbon;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
 use Illuminate\Validation\ValidationException;
 use Illuminate\View\View;
@@ -31,6 +32,14 @@ class ResourceController extends Controller
     public function index(Request $request, string $resource): View
     {
         $resource = AdminResourceRegistry::find($resource);
+
+        if ($resource['singleton']) {
+            $record = $this->existingSingleton($resource);
+            abort_unless($record || $resource['create'], 404);
+
+            return $this->editor($resource, $record);
+        }
+
         $filterRules = ['search' => ['nullable', 'string', 'max:255']];
         foreach ($resource['filters'] as $filter) {
             $filterRules[$filter['name']] = ['nullable', 'string', 'max:255'];
@@ -80,14 +89,7 @@ class ResourceController extends Controller
             return redirect()->to(route('admin.resources.edit', ['resource' => $resource['key'], 'record' => $record->getKey()], false));
         }
 
-        return view('admin.resources.form', [
-            'resource' => $resource,
-            'record' => null,
-            'formData' => $this->formData($resource, null),
-            'pageTitle' => $resource['singular'].' yaratish',
-            'pageDescription' => $resource['description'],
-            'currentPage' => $resource['key'],
-        ]);
+        return $this->editor($resource);
     }
 
     public function store(Request $request, string $resource): RedirectResponse
@@ -110,11 +112,19 @@ class ResourceController extends Controller
         $resource = AdminResourceRegistry::find($resource);
         $record = $this->resolveRecord($resource, $record);
 
+        return $this->editor($resource, $record);
+    }
+
+    private function editor(array $resource, ?Model $record = null): View
+    {
         return view('admin.resources.form', [
             'resource' => $resource,
             'record' => $record,
             'formData' => $this->formData($resource, $record),
-            'pageTitle' => $resource['singular'].' tahrirlash',
+            'isSingleton' => $resource['singleton'],
+            'pageTitle' => $resource['singleton']
+                ? $resource['label']
+                : $resource['singular'].($record ? ' tahrirlash' : ' yaratish'),
             'pageDescription' => $resource['description'],
             'currentPage' => $resource['key'],
         ]);
@@ -181,8 +191,12 @@ class ResourceController extends Controller
         collect($this->mediaToDelete)->unique()->reject(fn ($path) => in_array($path, $retained, true))
             ->each(fn ($path) => $this->deleteManagedMedia($path));
 
+        $returnUrl = $resource['singleton']
+            ? route('admin.resources.index', ['resource' => $resource['key']], false)
+            : route('admin.resources.edit', ['resource' => $resource['key'], 'record' => $record->getKey()], false);
+
         return redirect()
-            ->to(route('admin.resources.edit', ['resource' => $resource['key'], 'record' => $record->getKey()], false))
+            ->to($returnUrl)
             ->with('status', $creating ? $resource['singular'].' yaratildi.' : $resource['singular'].' saqlandi.');
     }
 
@@ -283,6 +297,7 @@ class ResourceController extends Controller
 
     private function validatedPayload(Request $request, array $resource, ?Model $record): array
     {
+        $this->prepareAutomaticSlug($request, $resource, $record);
         $rules = [];
 
         foreach (AdminResourceRegistry::fields($resource) as $field) {
@@ -360,6 +375,48 @@ class ResourceController extends Controller
         }
 
         return $data;
+    }
+
+    private function prepareAutomaticSlug(Request $request, array $resource, ?Model $record): void
+    {
+        $titleField = match ($resource['key']) {
+            'products' => 'name',
+            'portfolio-items' => 'title',
+            default => null,
+        };
+
+        if ($titleField === null) {
+            return;
+        }
+
+        $slug = $request->input('slug');
+        if ($slug !== null && (! is_string($slug) || trim($slug) !== '')) {
+            return;
+        }
+
+        if ($record && is_string($record->slug) && $record->slug !== '') {
+            $request->merge(['slug' => $record->slug]);
+
+            return;
+        }
+
+        $title = $request->input($titleField);
+        if (! is_string($title) || trim($title) === '' || mb_strlen($title) > 255) {
+            return;
+        }
+
+        $base = Str::slug($title);
+        $base = substr($base !== '' ? $base : ($resource['key'] === 'products' ? 'mahsulot' : 'ish'), 0, 255);
+        $candidate = $base;
+        $suffix = 2;
+        $modelClass = $resource['model'];
+
+        while ($modelClass::query()->where('slug', $candidate)->exists()) {
+            $ending = '-'.$suffix++;
+            $candidate = rtrim(substr($base, 0, 255 - strlen($ending)), '-').$ending;
+        }
+
+        $request->merge(['slug' => $candidate]);
     }
 
     private function applySearch(Builder $query, array $resource, string $search): void

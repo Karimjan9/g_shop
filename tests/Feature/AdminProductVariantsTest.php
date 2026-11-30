@@ -35,7 +35,7 @@ class AdminProductVariantsTest extends TestCase
         foreach (['material', 'size', 'color', 'method'] as $group) {
             $response->assertSee('data-variant-group="'.$group.'"', false);
         }
-        $response->assertSee('Xaridor tanlaydigan variantlar')->assertSee('Variant qo‘shish')->assertSee('Guruhni bo‘shatish');
+        $response->assertSee('O‘lcham, rang va boshqa tanlovlar')->assertSee('Variant qo‘shish')->assertSee('Guruhni bo‘shatish');
         $response->assertSee('productVariantEditor(', false)->assertSee('name="variant_options_present"', false);
         $response->assertSee('Ruscha va inglizcha nomlar')->assertSee('Rang namunasi');
         $response->assertSee('Paxta')->assertSee('Cotton');

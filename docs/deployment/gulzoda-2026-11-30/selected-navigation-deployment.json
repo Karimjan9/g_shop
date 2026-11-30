@@ -1,0 +1,35 @@
+{
+  "changed_at": "2026-11-30T16:51:25.681964+00:00",
+  "concept": "Atelye dastxati",
+  "files": {
+    "public/storefront/nav-concepts-preview.js": {
+      "before_sha256": "a2c7efa8a68b8b4406db82630f959e9f7f4bfd5e94b2ed05c3ab954082cfc448",
+      "after_sha256": "fc2ec3c054e347ad16080c29d0172de5735504bca3aa03a129859219b0e5df34"
+    },
+    "public/storefront/nav-concepts.css": {
+      "before_sha256": "6584bfe82957c5397855e7529811397a19555a21575af22e10109c6ef7eea42e",
+      "after_sha256": "85da53ccc70e3407ce0ba879a7589f1e33c0094d794f4e11baa9a033eae35969"
+    },
+    "public/design/gulzoda/menyular/gallery.js": {
+      "before_sha256": "f5358e1defea6b1fec07efdaf059f20f7b06ca1849d8b71b80f9ad6519653a4f",
+      "after_sha256": "9b0447d13ac1782461a8f83643c01587b7c24d994cb8586ca89b5088bcdcec7c"
+    },
+    "public/design/gulzoda/menyular/gallery.css": {
+      "before_sha256": "d2df7092151ed5e3278889bce6eeb09cf7d33bbfa145436ce5991372323ddd3a",
+      "after_sha256": "8d59d148da79964a551bab2e781176362df426fd35aabbc276a7f0e41120be22"
+    },
+    "public/design/gulzoda/menyular/index.html": {
+      "before_sha256": "d32547b4cc7f7796eed78f3c2cca18fc216af633a08955781094f10edcfdd3c6",
+      "after_sha256": "573bbcdeb25a599116b474f565e5000dacebaaa393ace0c9062ac780dd3b458d"
+    },
+    "resources/views/index.blade.php": {
+      "before_sha256": "7397207a31cabe58e5b3bee1ffb73569866c103df52293f7173c75265ae7e08d",
+      "after_sha256": "5ac150f2322fd473460e0313131e309c741c08e48971f3acadf5c118ea5a335c"
+    }
+  },
+  "release": "/var/www/gulzoda_shop/releases/20261130T160912Z",
+  "view_cache_refreshed": true,
+  "all_remote_hashes_match_local": true,
+  "url": "https://new.art-mokhitobon.uz/",
+  "approved_query_url": "https://new.art-mokhitobon.uz/?menyu=dastxat"
+}

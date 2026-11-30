@@ -1,0 +1,54 @@
+{
+  "testedAt": "2026-11-30T16:31:36.557Z",
+  "checks": [
+    {
+      "name": "Account Escape closes after CSS transition",
+      "pass": true
+    },
+    {
+      "name": "Escape returns focus to account button",
+      "pass": true
+    },
+    {
+      "name": "Livewire dashboard refresh POST works over HTTPS",
+      "pass": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "Empty /orders rejected without business write",
+      "pass": true,
+      "detail": {
+        "route": "/orders",
+        "status": 422,
+        "hasErrors": true
+      }
+    },
+    {
+      "name": "Empty /custom-orders rejected without business write",
+      "pass": true,
+      "detail": {
+        "route": "/custom-orders",
+        "status": 422,
+        "hasErrors": true
+      }
+    },
+    {
+      "name": "Empty /feedback rejected without business write",
+      "pass": true,
+      "detail": {
+        "route": "/feedback",
+        "status": 422,
+        "hasErrors": true
+      }
+    },
+    {
+      "name": "No JavaScript errors",
+      "pass": true
+    }
+  ],
+  "pageErrors": [],
+  "passed": 7,
+  "failed": 0
+}

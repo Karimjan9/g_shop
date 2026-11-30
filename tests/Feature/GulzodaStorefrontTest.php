@@ -47,7 +47,7 @@ class GulzodaStorefrontTest extends TestCase
     {
         $this->seed(GulzodaCatalogSeeder::class);
         $data = app(GulzodaStorefront::class)->data('uz');
-        $this->assertCount(14, $data['products']);
+        $this->assertCount(23, $data['products']);
         $this->assertCount(3, $data['content']['craft_gallery']);
         $this->assertStringContainsString('qolda-gul-kashtalash-jarayoni.jpg', $data['content']['custom']['image']);
         $this->assertStringContainsString('rangli-kashta-iplar-qutisi.jpg', $data['content']['custom']['consultation_image']);
@@ -114,7 +114,7 @@ class GulzodaStorefrontTest extends TestCase
 
         $this->seed(GulzodaCatalogSeeder::class);
 
-        $this->assertSame(14, Product::count());
+        $this->assertSame(23, Product::count());
         $this->assertSame(5, Category::count());
         $this->assertSame(6, PortfolioItem::count());
         $this->assertSame('Admin tahriri', $product->fresh()->name);
@@ -123,7 +123,7 @@ class GulzodaStorefrontTest extends TestCase
         $this->assertDatabaseHas('content_blocks', ['key' => 'gulzoda-about', 'title' => 'Admin atelye sarlavhasi']);
 
         $data = app(GulzodaStorefront::class)->data();
-        $this->assertCount(13, $data['products']);
+        $this->assertCount(22, $data['products']);
         $this->assertTrue($data['flags']['sample_prices']);
         foreach ($data['products'] as $item) {
             $this->assertSame('made_to_order', $item['availability']);
@@ -140,7 +140,7 @@ class GulzodaStorefrontTest extends TestCase
 
         $this->seed(GulzodaCatalogSeeder::class);
 
-        $this->assertSame(14, Product::count());
+        $this->assertSame(23, Product::count());
         $this->assertSame('Oldindan kiritilgan', $existing->fresh()->name);
         $this->assertSame(456000, (int) $existing->fresh()->price);
     }
@@ -327,7 +327,7 @@ class GulzodaStorefrontTest extends TestCase
         $this->assertArrayNotHasKey('full_description', $edited->fresh()->translations['ru']);
         $this->assertSame('Admin nomi', $edited->fresh()->translations['ru']['name']);
         $this->assertSame([], $renamed->fresh()->translations);
-        $this->assertSame(config('gulzoda.product_descriptions.GZ-201.ru'), $portfolio->fresh()->translations['ru']['description']);
+        $this->assertSame(config('gulzoda-collection.portfolio.GZ-201.description.ru'), $portfolio->fresh()->translations['ru']['description']);
         $this->assertSame('Admin portfolio', $portfolio->fresh()->translations['ru']['title']);
         $this->assertSame(config('gulzoda.categories.kiyimlar.notes.ru'), $category->fresh()->translations['ru']['description']);
         $this->assertSame('Admin kategoriya', $category->fresh()->translations['ru']['name']);

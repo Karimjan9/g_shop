@@ -32,7 +32,7 @@ class AdminResourceRegistry
                 'group' => 'Savdo',
                 'label' => 'Buyurtmalar',
                 'singular' => 'Buyurtma',
-                'description' => 'Mijoz buyurtmalarini, statuslarni va aloqa yozuvlarini boshqaring.',
+                'description' => 'Buyurtmani oching, mijoz bilan bog‘laning va buyurtma holatini yangilang.',
                 'model' => Order::class,
                 'with' => ['customer', 'items'],
                 'search' => ['order_number', 'customer_name', 'phone', 'telegram', 'instagram'],
@@ -53,7 +53,7 @@ class AdminResourceRegistry
                 'sections' => [
                     [
                         'title' => 'Mijoz maʼlumotlari',
-                        'description' => 'Kirish maʼlumotlari va manzil tafsilotlari.',
+                        'description' => 'Mijozning ismi, telefon raqami va yetkazish manzili.',
                         'fields' => [
                             ['name' => 'customer_name', 'label' => 'Mijoz', 'type' => 'text', 'rules' => ['required', 'string', 'max:255']],
                             ['name' => 'phone', 'label' => 'Telefon', 'type' => 'text', 'rules' => ['required', 'string', 'max:255']],
@@ -65,7 +65,7 @@ class AdminResourceRegistry
                     ],
                     [
                         'title' => 'Ichki boshqaruv',
-                        'description' => 'Admin statuslari va ichki qaydlar.',
+                        'description' => 'Buyurtma holati va faqat siz ko‘radigan izohlar.',
                         'fields' => [
                             ['name' => 'status', 'label' => 'Buyurtma holati', 'type' => 'select', 'rules' => ['required', Rule::in(array_keys(Order::statusOptions()))], 'options' => [Order::class, 'statusOptions']],
                             ['name' => 'shipping_status', 'label' => 'Yetkazish holati', 'type' => 'select', 'rules' => ['required', Rule::in(array_keys(Order::shippingStatusOptions()))], 'options' => [Order::class, 'shippingStatusOptions']],
@@ -77,7 +77,7 @@ class AdminResourceRegistry
             ]),
             'custom-orders' => self::resource('custom-orders', [
                 'group' => 'Savdo',
-                'label' => 'Maxsus kashta so‘rovlari',
+                'label' => 'Kashta so‘rovlari',
                 'singular' => 'Maxsus kashta so‘rovi',
                 'description' => 'Buyum, naqsh, o‘lcham va byudjet bo‘yicha kelgan kashta so‘rovlarini boshqaring.',
                 'model' => CustomOrder::class,
@@ -120,7 +120,7 @@ class AdminResourceRegistry
                 'group' => 'Savdo',
                 'label' => 'Mijozlar',
                 'singular' => 'Mijoz',
-                'description' => 'Mijoz kontaktlari va buyurtma tarixini yuriting.',
+                'description' => 'Mijozning aloqa ma’lumotlari va avvalgi buyurtmalarini ko‘ring.',
                 'model' => Customer::class,
                 'search' => ['name', 'phone', 'telegram', 'instagram'],
                 'default_sort' => ['column' => 'updated_at', 'direction' => 'desc'],
@@ -148,20 +148,20 @@ class AdminResourceRegistry
                 'group' => 'Katalog',
                 'label' => 'Mahsulotlar',
                 'singular' => 'Mahsulot',
-                'description' => 'Katalog, narx va vitrina mahsulotlarini boshqaring.',
-                'nav_note' => 'Bosh sahifadagi tovar kartochkalari shu bo‘limga bog‘langan.',
-                'nav_meta' => 'Live',
-                'editor_tip' => 'Bu yerda saqlangan faol mahsulotlar bosh sahifadagi top mahsulotlar va katalog kartalarida ko‘rinadi. `Asosiy rasm` hamda `Galereya` maydonlari kartochka ichidagi suratlarni to‘g‘ridan-to‘g‘ri boshqaradi.',
+                'description' => 'Mahsulot qo‘shing, rasmlari, narxi va buyurtma shartlarini belgilang.',
+                'nav_note' => 'Saytdagi mahsulotlar, rasmlar va narxlar.',
+                'nav_meta' => 'Katalog',
+                'editor_tip' => 'Mahsulot nomi, rasmlari va narxini kiriting. Saytda ko‘rsatish belgisini yoqsangiz, mahsulot katalogda chiqadi.',
                 'page_map' => [
                     [
-                        'title' => 'Top mahsulotlar bloki',
-                        'description' => '`Tavsiya etilgan` va faol mahsulotlar bosh sahifaning yuqori product bo‘limiga chiqadi.',
+                        'title' => 'Saralangan mahsulotlar',
+                        'description' => 'Saralangan mahsulotlarda ko‘rsatish belgisi yoqilgan mahsulotlar shu qismda chiqadi.',
                         'path' => '/#tanlanganlar',
                         'state' => 'live',
                     ],
                     [
                         'title' => 'Katalog bo‘limi',
-                        'description' => 'Faol mahsulotlar qidiruv, filter va galereya bilan umumiy katalogda ko‘rinadi.',
+                        'description' => 'Saytda ko‘rsatiladigan mahsulotlarni mijoz katalogdan qidirib topadi.',
                         'path' => '/#katalog',
                         'state' => 'live',
                     ],
@@ -200,8 +200,8 @@ class AdminResourceRegistry
                         'fields' => [
                             ['name' => 'category_id', 'label' => 'Kategoriya', 'type' => 'select', 'rules' => ['required', Rule::exists('categories', 'id')->whereIn('slug', array_keys(config('gulzoda.categories', [])))], 'options' => fn (): array => Category::query()->whereIn('slug', array_keys(config('gulzoda.categories', [])))->orderBy('sort_order')->pluck('name', 'id')->all()],
                             ['name' => 'name', 'label' => 'Nomi', 'type' => 'text', 'rules' => ['required', 'string', 'max:255']],
-                            ['name' => 'slug', 'label' => 'Slug', 'type' => 'text', 'rules' => fn (?Model $record): array => ['required', 'string', 'max:255', Rule::unique('products', 'slug')->ignore($record?->getKey())]],
-                            ['name' => 'sku', 'label' => 'SKU', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'slug', 'label' => 'Sahifa havolasi', 'type' => 'text', 'rules' => fn (?Model $record): array => ['required', 'string', 'max:255', Rule::unique('products', 'slug')->ignore($record?->getKey())], 'help' => 'Masalan: gul-kashtali-jaket. Har bir mahsulotning havolasi alohida bo‘lsin.'],
+                            ['name' => 'sku', 'label' => 'Mahsulot kodi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'help' => 'Mahsulotni tez topish uchun qisqa kod. Masalan: GZ-101.'],
                             ['name' => 'short_description', 'label' => 'Qisqa tavsif', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 3, 'column_span' => 2],
                             ['name' => 'full_description', 'label' => 'Toʻliq tavsif', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 5, 'column_span' => 2],
                             ['name' => 'product_story', 'label' => 'Mahsulot hikoyasi', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 5, 'column_span' => 2],
@@ -213,7 +213,7 @@ class AdminResourceRegistry
                                 ['name' => 'material', 'label' => 'Material'],
                                 ['name' => 'size', 'label' => 'O‘lcham'],
                                 ['name' => 'color', 'label' => 'Rang'],
-                                ['name' => 'craftsmanship_method', 'label' => 'Hunar usuli'],
+                                ['name' => 'craftsmanship_method', 'label' => 'Kashta ishlash usuli'],
                                 ['name' => 'production_time', 'label' => 'Tayyorlash vaqti'],
                             ]),
                         ],
@@ -224,21 +224,21 @@ class AdminResourceRegistry
                             ['name' => 'material', 'label' => 'Material', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
                             ['name' => 'size', 'label' => 'Oʻlcham', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
                             ['name' => 'color', 'label' => 'Rang', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'craftsmanship_method', 'label' => 'Hunar usuli', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'craftsmanship_method', 'label' => 'Kashta ishlash usuli', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
                             ['name' => 'production_time', 'label' => 'Tayyorlash vaqti', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'variant_options', 'label' => 'Mahsulot variantlari', 'type' => 'variant_options', 'rules' => ['nullable', 'array'], 'column_span' => 2],
-                            ['name' => 'price', 'label' => 'Narx', 'type' => 'number', 'rules' => ['required', 'numeric', 'min:0'], 'step' => '0.01'],
-                            ['name' => 'old_price', 'label' => 'Eski narx', 'type' => 'number', 'rules' => ['nullable', 'numeric', 'min:0'], 'step' => '0.01'],
-                            ['name' => 'stock_quantity', 'label' => 'Soni', 'type' => 'number', 'rules' => ['nullable', 'integer', 'min:0']],
+                            ['name' => 'variant_options', 'label' => 'Xaridor tanlaydigan rang va o‘lchamlar', 'type' => 'variant_options', 'rules' => ['nullable', 'array'], 'column_span' => 2],
+                            ['name' => 'price', 'label' => 'Narx (so‘m)', 'type' => 'number', 'rules' => ['required', 'numeric', 'min:0'], 'step' => '0.01'],
+                            ['name' => 'old_price', 'label' => 'Avvalgi narx (so‘m)', 'type' => 'number', 'rules' => ['nullable', 'numeric', 'min:0'], 'step' => '0.01', 'help' => 'Chegirma ko‘rsatish kerak bo‘lsa kiriting.'],
+                            ['name' => 'stock_quantity', 'label' => 'Tayyor mahsulot soni', 'type' => 'number', 'rules' => ['nullable', 'integer', 'min:0'], 'help' => 'Buyurtma asosida tayyorlansa va tayyor nusxa bo‘lmasa, 0 yozing.'],
                             ['name' => 'stock_status', 'label' => 'Zaxira holati', 'type' => 'select', 'rules' => ['required', Rule::in(array_keys(Product::stockOptions()))], 'options' => [Product::class, 'stockOptions']],
-                            ['name' => 'availability_mode', 'label' => 'Mavjudlik rejimi', 'type' => 'select', 'rules' => ['required', Rule::in(array_keys(Product::availabilityOptions()))], 'options' => [Product::class, 'availabilityOptions']],
+                            ['name' => 'availability_mode', 'label' => 'Xaridorga qanday taklif qilinadi?', 'type' => 'select', 'rules' => ['required', Rule::in(array_keys(Product::availabilityOptions()))], 'options' => [Product::class, 'availabilityOptions']],
                             ['name' => 'main_image', 'label' => 'Asosiy rasm', 'type' => 'image', 'rules' => ['nullable', 'image', 'max:5120'], 'column_span' => 2, 'help' => 'Kompyuterdan rasm tanlang. JPG, PNG yoki WEBP bo‘lishi mumkin.'],
-                            ['name' => 'gallery', 'label' => 'Galereya', 'type' => 'images', 'rules' => ['nullable', 'array'], 'file_rules' => ['image', 'max:5120'], 'column_span' => 2, 'help' => 'Bir nechta rasm tanlashingiz mumkin. Yangi fayllar tanlansa, eski galereya yangilanadi.'],
+                            ['name' => 'gallery', 'label' => 'Qo‘shimcha rasmlar', 'type' => 'images', 'rules' => ['nullable', 'array'], 'file_rules' => ['image', 'max:5120'], 'column_span' => 2, 'help' => 'Bir nechta rasm tanlang. Yangi rasmlar avvalgi qo‘shimcha rasmlarning o‘rniga qo‘yiladi.'],
                             ['name' => 'is_made_to_order', 'label' => 'Buyurtma asosida tayyorlanadi', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
                             ['name' => 'custom_order_available', 'label' => 'Maxsus kashta buyurtmasi ochiq', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
                             ['name' => 'delivery_available', 'label' => 'Yetkazib berish mavjud', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
-                            ['name' => 'is_active', 'label' => 'Faol', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
-                            ['name' => 'is_featured', 'label' => 'Tavsiya etilgan', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
+                            ['name' => 'is_active', 'label' => 'Saytda ko‘rinsin', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
+                            ['name' => 'is_featured', 'label' => 'Saralangan mahsulotlarda ko‘rsatish', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
                         ],
                     ],
                 ],
@@ -261,7 +261,7 @@ class AdminResourceRegistry
                 'default_sort' => ['column' => 'sort_order', 'direction' => 'asc'],
                 'columns' => [
                     ['key' => 'name', 'label' => 'Nomi'],
-                    ['key' => 'slug', 'label' => 'Slug'],
+                    ['key' => 'slug', 'label' => 'Sahifa havolasi'],
                     ['key' => 'sort_order', 'label' => 'Tartib', 'type' => 'number'],
                     ['key' => 'is_active', 'label' => 'Faol', 'type' => 'boolean'],
                 ],
@@ -275,7 +275,7 @@ class AdminResourceRegistry
                             ['name' => 'name', 'label' => 'Nomi', 'type' => 'text', 'rules' => ['required', 'string', 'max:255']],
                             ['name' => 'slug', 'label' => 'Kategoriya turi', 'type' => 'select', 'rules' => fn (?Model $record): array => ['required', Rule::in(array_keys(config('gulzoda.categories', []))), Rule::unique('categories', 'slug')->ignore($record?->getKey())], 'options' => fn (): array => collect(config('gulzoda.categories', []))->mapWithKeys(fn (array $category, string $slug): array => [$slug => $category['name']])->all()],
                             ['name' => 'sort_order', 'label' => 'Tartib', 'type' => 'number', 'rules' => ['nullable', 'integer', 'min:0']],
-                            ['name' => 'is_active', 'label' => 'Faol', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
+                            ['name' => 'is_active', 'label' => 'Saytda ko‘rinsin', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
                             ['name' => 'description', 'label' => 'Tavsif', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 5, 'column_span' => 2],
                             self::translationField([
                                 ['name' => 'name', 'label' => 'Nomi'],
@@ -287,12 +287,12 @@ class AdminResourceRegistry
             ]),
             'content-blocks' => self::resource('content-blocks', [
                 'group' => 'Kontent',
-                'label' => 'Matn bloklari',
+                'label' => 'Kengaytirilgan kontent',
                 'singular' => 'Matn bloki',
-                'description' => 'Mayda matnli qismlar: biz haqimizda, CTA, kontakt va boshqa yordamchi yozuvlar.',
+                'description' => 'Saytdagi qo‘shimcha matnlar va texnik sozlamalar.',
                 'nav_note' => 'Mayda matn qismlari va yordamchi bloklar.',
                 'nav_meta' => 'Matn',
-                'editor_tip' => 'Oddiy tahrir uchun Atelye haqida, Galereya, Kashta jarayoni, Buyurtma bosqichlari, Maxsus kashta, Savol-javob va Footer bo‘limlarini oching. Bu yerda texnik meta, qo‘shimcha bloklar va tarjimalarni tahrirlash mumkin.',
+                'editor_tip' => 'Asosiy matnlarni tegishli sahifa bo‘limida tahrirlang. Bu bo‘lim qo‘shimcha va texnik sozlamalar uchun.',
                 'mutate_before_save' => function (array $data): array {
                     $data['meta'] = array_merge(Arr::wrap($data['meta'] ?? []), ['gulzoda' => true]);
                     $data['sort_order'] ??= 0;
@@ -304,7 +304,7 @@ class AdminResourceRegistry
                 'page_map' => [
                     [
                         'title' => 'Matnli yordamchi bloklar',
-                        'description' => 'Atelye haqidagi matn, maxsus kashta va footer matnlari.',
+                        'description' => 'Atelye haqidagi matn, maxsus kashta va sayt pastki qismidagi yozuvlar.',
                         'path' => '/#atelye',
                         'state' => 'live',
                     ],
@@ -328,7 +328,7 @@ class AdminResourceRegistry
                         'title' => '1. Qayerda ishlatiladi',
                         'description' => 'Avval blokning turini va tartibini belgilang.',
                         'fields' => [
-                            ['name' => 'type', 'label' => 'Blok turi', 'type' => 'select', 'rules' => ['required', Rule::in(array_keys(ContentBlock::typeOptions()))], 'options' => [ContentBlock::class, 'typeOptions'], 'help' => 'Masalan: Biz haqimizda, CTA yoki Kontakt.'],
+                            ['name' => 'type', 'label' => 'Blok turi', 'type' => 'select', 'rules' => ['required', Rule::in(array_keys(ContentBlock::typeOptions()))], 'options' => [ContentBlock::class, 'typeOptions'], 'help' => 'Masalan: atelye haqida, buyurtmaga taklif yoki aloqa.'],
                             ['name' => 'key', 'label' => 'Ichki kalit', 'type' => 'text', 'rules' => fn (?Model $record): array => ['required', 'string', 'max:255', Rule::unique('content_blocks', 'key')->ignore($record?->getKey())], 'help' => 'Texnik nom. Bir xil bo‘lmasin.'],
                             ['name' => 'sort_order', 'label' => 'Tartib raqami', 'type' => 'number', 'rules' => ['nullable', 'integer', 'min:0'], 'help' => 'Kichik raqam oldin chiqadi.'],
                             ['name' => 'is_active', 'label' => 'Faol blok', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
@@ -341,64 +341,64 @@ class AdminResourceRegistry
                             ['name' => 'title', 'label' => 'Sarlavha', 'type' => 'text', 'rules' => ['required', 'string', 'max:255'], 'help' => 'Katta ko‘rinadigan asosiy matn.'],
                             ['name' => 'subtitle', 'label' => 'Kichik izoh', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'help' => 'Sarlavha ustida yoki tagida chiqadigan qisqa yozuv.'],
                             ['name' => 'content', 'label' => 'Asosiy matn', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 5, 'column_span' => 2, 'help' => 'Bo‘limning asosiy matni yoki tavsifi.'],
-                            ['name' => 'link', 'label' => 'Tugma yoki yo‘naltirish linki', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:2048'], 'column_span' => 2, 'help' => 'Kerak bo‘lsa `/#contact` yoki tashqi URL yozing.'],
+                            ['name' => 'link', 'label' => 'Tugma havolasi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:2048'], 'column_span' => 2, 'help' => 'Saytdagi bo‘limga yoki boshqa sahifaga olib boradigan havola. Masalan: /#aloqa.'],
                             self::translationField([
                                 ['name' => 'title', 'label' => 'Sarlavha'],
                                 ['name' => 'subtitle', 'label' => 'Kichik izoh'],
                                 ['name' => 'content', 'label' => 'Asosiy matn', 'type' => 'textarea', 'rows' => 4],
                             ], [
-                                ['name' => 'hero_main_badge', 'label' => 'Hero asosiy badge'],
-                                ['name' => 'hero_main_title', 'label' => 'Hero asosiy nom'],
-                                ['name' => 'hero_main_caption', 'label' => 'Hero asosiy izoh', 'type' => 'textarea', 'rows' => 2],
-                                ['name' => 'hero_detail_badge', 'label' => 'Hero detal badge'],
-                                ['name' => 'hero_detail_title', 'label' => 'Hero detal nom'],
-                                ['name' => 'hero_material_badge', 'label' => 'Hero material badge'],
-                                ['name' => 'hero_material_title', 'label' => 'Hero material nom'],
-                                ['name' => 'phone_label', 'label' => 'Telefon label'],
-                                ['name' => 'address_label', 'label' => 'Manzil label'],
-                                ['name' => 'address_value', 'label' => 'Manzil qiymati'],
-                                ['name' => 'hours_label', 'label' => 'Ish vaqti label'],
-                                ['name' => 'hours_value', 'label' => 'Ish vaqti qiymati'],
-                                ['name' => 'map_label', 'label' => 'Xarita label'],
+                                ['name' => 'hero_main_badge', 'label' => 'Bannerning kichik belgisi'],
+                                ['name' => 'hero_main_title', 'label' => 'Bannerning asosiy sarlavhasi'],
+                                ['name' => 'hero_main_caption', 'label' => 'Banner izohi', 'type' => 'textarea', 'rows' => 2],
+                                ['name' => 'hero_detail_badge', 'label' => 'Kashta detali belgisi'],
+                                ['name' => 'hero_detail_title', 'label' => 'Kashta detali sarlavhasi'],
+                                ['name' => 'hero_material_badge', 'label' => 'Material belgisi'],
+                                ['name' => 'hero_material_title', 'label' => 'Material sarlavhasi'],
+                                ['name' => 'phone_label', 'label' => 'Telefon sarlavhasi'],
+                                ['name' => 'address_label', 'label' => 'Manzil sarlavhasi'],
+                                ['name' => 'address_value', 'label' => 'Manzil'],
+                                ['name' => 'hours_label', 'label' => 'Ish vaqti sarlavhasi'],
+                                ['name' => 'hours_value', 'label' => 'Ish vaqti'],
+                                ['name' => 'map_label', 'label' => 'Xarita ustidagi kichik yozuv'],
                                 ['name' => 'map_title', 'label' => 'Xarita sarlavhasi'],
-                                ['name' => 'form_label', 'label' => 'Forma label'],
-                                ['name' => 'form_title', 'label' => 'Forma sarlavhasi'],
-                                ['name' => 'form_name_label', 'label' => 'Ism label'],
-                                ['name' => 'form_name_placeholder', 'label' => 'Ism placeholder'],
-                                ['name' => 'form_phone_label', 'label' => 'Telefon form label'],
-                                ['name' => 'form_social_label', 'label' => 'Social label'],
-                                ['name' => 'form_social_placeholder', 'label' => 'Social placeholder'],
-                                ['name' => 'form_message_label', 'label' => 'Xabar label'],
-                                ['name' => 'form_message_placeholder', 'label' => 'Xabar placeholder'],
-                                ['name' => 'form_success_note', 'label' => 'Success matni', 'type' => 'textarea', 'rows' => 2],
+                                ['name' => 'form_label', 'label' => 'So‘rov ustidagi kichik yozuv'],
+                                ['name' => 'form_title', 'label' => 'So‘rov sarlavhasi'],
+                                ['name' => 'form_name_label', 'label' => 'Ism maydoni nomi'],
+                                ['name' => 'form_name_placeholder', 'label' => 'Ism uchun namuna matn'],
+                                ['name' => 'form_phone_label', 'label' => 'Telefon maydoni nomi'],
+                                ['name' => 'form_social_label', 'label' => 'Ijtimoiy tarmoq maydoni nomi'],
+                                ['name' => 'form_social_placeholder', 'label' => 'Ijtimoiy tarmoq uchun namuna matn'],
+                                ['name' => 'form_message_label', 'label' => 'Xabar maydoni nomi'],
+                                ['name' => 'form_message_placeholder', 'label' => 'Xabar uchun namuna matn'],
+                                ['name' => 'form_success_note', 'label' => 'Xabar yuborilgandan keyingi matn', 'type' => 'textarea', 'rows' => 2],
                             ]),
                         ],
                     ],
                     [
                         'title' => '3. Media va qo‘shimcha',
-                        'description' => 'Qo‘shimcha rasm yoki texnik JSON shu yerda saqlanadi.',
+                        'description' => 'Qo‘shimcha rasm va dasturchi uchun sozlamalar.',
                         'fields' => [
                             ['name' => 'image', 'label' => 'Rasm', 'type' => 'image', 'rules' => ['nullable', 'image', 'max:5120'], 'column_span' => 2, 'help' => 'Blok uchun bitta rasm yuklang.'],
-                            ['name' => 'meta', 'label' => 'Qo‘shimcha JSON', 'type' => 'json', 'rules' => ['nullable', 'json'], 'rows' => 6, 'column_span' => 2, 'help' => 'Faqat kerak bo‘lsa to‘ldiring. Oddiy foydalanuvchi uchun shart emas.'],
+                            ['name' => 'meta', 'label' => 'Texnik sozlamalar (JSON)', 'type' => 'json', 'rules' => ['nullable', 'json'], 'rows' => 6, 'column_span' => 2, 'help' => 'Faqat kerak bo‘lsa to‘ldiring. Oddiy foydalanuvchi uchun shart emas.'],
                         ],
                     ],
                 ],
             ]),
             'contact-settings' => self::resource('contact-settings', [
                 'group' => 'Kontent',
-                'label' => 'Aloqa sozlamalari',
-                'singular' => 'Aloqa sozlamalari',
-                'description' => 'Aloqa bo‘limi, footer kontaktlari va xarita markerini bitta joydan boshqaring.',
+                'label' => 'Aloqa va xarita',
+                'singular' => 'Aloqa va xarita',
+                'description' => 'Telefon, ijtimoiy tarmoqlar, manzil va ish vaqtini kiriting.',
                 'persist_fields' => ['meta'],
                 'singleton' => true,
                 'nav_note' => 'Telefon, manzil, ish vaqti va xarita.',
                 'nav_meta' => 'Aloqa',
-                'editor_tip' => 'Bu yerda o‘zgargan ma’lumotlar aloqa bo‘limi, footer kontaktlari va xaritadagi markerga ta’sir qiladi.',
+                'editor_tip' => 'Bu ma’lumotlar aloqa bo‘limida, sayt pastida va xaritada ko‘rinadi.',
                 'form_columns' => 1,
                 'page_map' => [
                     [
                         'title' => 'Aloqa bo‘limi',
-                        'description' => 'Asosiy sahifadagi kontaktlar, xarita va tezkor aloqa formasi shu joydan boshqariladi.',
+                        'description' => 'Asosiy sahifadagi aloqa ma’lumotlari, xarita va xabar yuborish oynasi.',
                         'path' => '/#aloqa',
                         'state' => 'live',
                     ],
@@ -429,12 +429,12 @@ class AdminResourceRegistry
                 'sections' => [
                     [
                         'title' => '1. Asosiy bo‘lim',
-                        'description' => 'Aloqa section tepasida ko‘rinadigan sarlavha va kirish matni.',
+                        'description' => 'Aloqa bo‘limi tepasida ko‘rinadigan sarlavha va matn.',
                         'fields' => [
                             ['name' => 'type', 'label' => 'Turi', 'type' => 'hidden', 'rules' => ['nullable', 'string']],
                             ['name' => 'key', 'label' => 'Kalit', 'type' => 'hidden', 'rules' => ['nullable', 'string']],
                             ['name' => 'sort_order', 'label' => 'Tartib', 'type' => 'hidden', 'rules' => ['nullable', 'integer']],
-                            ['name' => 'subtitle', 'label' => 'Kichik label', 'type' => 'text', 'rules' => ['required', 'string', 'max:255'], 'help' => 'Masalan: Aloqa'],
+                            ['name' => 'subtitle', 'label' => 'Kichik sarlavha', 'type' => 'text', 'rules' => ['required', 'string', 'max:255'], 'help' => 'Masalan: Aloqa'],
                             ['name' => 'title', 'label' => 'Katta sarlavha', 'type' => 'text', 'rules' => ['required', 'string', 'max:255'], 'column_span' => 2],
                             ['name' => 'content', 'label' => 'Kirish matni', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 4, 'column_span' => 2],
                             ['name' => 'is_active', 'label' => 'Aloqa bo‘limi faol', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
@@ -442,55 +442,55 @@ class AdminResourceRegistry
                         ],
                     ],
                     [
-                        'title' => '2. Kontakt kanallari',
-                        'description' => 'Telefon, Telegram va Instagram ko‘rinishi hamda linklari.',
+                        'title' => '2. Telefon va ijtimoiy tarmoqlar',
+                        'description' => 'Mijoz bog‘lanishi uchun telefon raqami va profil havolalari.',
                         'fields' => [
-                            ['name' => 'phone_label', 'label' => 'Telefon label', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'phone_value', 'label' => 'Telefon', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'telegram_label', 'label' => 'Telegram label', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'telegram_value', 'label' => 'Telegram yozuvi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'help' => 'Masalan: @gulzoda_atelier_test (test).'],
-                            ['name' => 'telegram_url', 'label' => 'Telegram linki', 'type' => 'text', 'rules' => ['nullable', 'url:http,https', 'max:2048'], 'column_span' => 2, 'help' => 'Haqiqiy profil havolasini yozing.'],
-                            ['name' => 'instagram_label', 'label' => 'Instagram label', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'instagram_value', 'label' => 'Instagram yozuvi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'help' => 'Haqiqiy Instagram profil nomi.'],
-                            ['name' => 'instagram_url', 'label' => 'Instagram linki', 'type' => 'text', 'rules' => ['nullable', 'url:http,https', 'max:2048'], 'column_span' => 2],
+                            ['name' => 'phone_label', 'label' => 'Telefon sarlavhasi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'phone_value', 'label' => 'Telefon raqami', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'telegram_label', 'label' => 'Telegram sarlavhasi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'telegram_value', 'label' => 'Telegram foydalanuvchi nomi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'help' => 'Masalan: @gulzoda_atelier_test (test).'],
+                            ['name' => 'telegram_url', 'label' => 'Telegram havolasi', 'type' => 'text', 'rules' => ['nullable', 'url:http,https', 'max:2048'], 'column_span' => 2, 'help' => 'Masalan: https://t.me/foydalanuvchi_nomi'],
+                            ['name' => 'instagram_label', 'label' => 'Instagram sarlavhasi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'instagram_value', 'label' => 'Instagram foydalanuvchi nomi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'help' => 'Atelyening Instagram profil nomi.'],
+                            ['name' => 'instagram_url', 'label' => 'Instagram havolasi', 'type' => 'text', 'rules' => ['nullable', 'url:http,https', 'max:2048'], 'column_span' => 2],
                         ],
                     ],
                     [
                         'title' => '3. Manzil va ish vaqti',
-                        'description' => 'Manzil kartasi va footer ichida ishlatiladigan ma’lumotlar.',
+                        'description' => 'Atelye manzili va mijozlarni qabul qilish vaqti.',
                         'fields' => [
-                            ['name' => 'address_label', 'label' => 'Manzil label', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'address_label', 'label' => 'Manzil sarlavhasi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
                             ['name' => 'address_value', 'label' => 'Manzil', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 3, 'column_span' => 2],
-                            ['name' => 'hours_label', 'label' => 'Ish vaqti label', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'hours_label', 'label' => 'Ish vaqti sarlavhasi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
                             ['name' => 'hours_value', 'label' => 'Ish vaqti', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'column_span' => 2],
                         ],
                     ],
                     [
-                        'title' => '4. Xarita va marker',
-                        'description' => 'Xarita tepasidagi yozuvlar va marker koordinatalari.',
+                        'title' => '4. Xaritadagi manzil',
+                        'description' => 'Atelyening xaritadagi joylashuvi va xarita sarlavhasi.',
                         'fields' => [
-                            ['name' => 'map_label', 'label' => 'Xarita label', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'map_label', 'label' => 'Xarita ustidagi kichik yozuv', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
                             ['name' => 'map_title', 'label' => 'Xarita sarlavhasi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'map_latitude', 'label' => 'Latitude', 'type' => 'number', 'rules' => ['nullable', 'numeric', 'between:-90,90'], 'step' => '0.000001'],
-                            ['name' => 'map_longitude', 'label' => 'Longitude', 'type' => 'number', 'rules' => ['nullable', 'numeric', 'between:-180,180'], 'step' => '0.000001'],
-                            ['name' => 'map_zoom', 'label' => 'Zoom', 'type' => 'number', 'rules' => ['nullable', 'integer', 'min:8', 'max:18'], 'help' => 'Kattaroq raqam bo‘lsa, xarita yaqinroq ko‘rinadi.'],
+                            ['name' => 'map_latitude', 'label' => 'Xaritadagi kenglik', 'type' => 'number', 'rules' => ['nullable', 'numeric', 'between:-90,90'], 'step' => '0.000001', 'help' => 'Xarita manzilidagi birinchi raqam. Masalan: 41.311081.'],
+                            ['name' => 'map_longitude', 'label' => 'Xaritadagi uzunlik', 'type' => 'number', 'rules' => ['nullable', 'numeric', 'between:-180,180'], 'step' => '0.000001', 'help' => 'Xarita manzilidagi ikkinchi raqam. Masalan: 69.240562.'],
+                            ['name' => 'map_zoom', 'label' => 'Xaritani yaqinlashtirish', 'type' => 'number', 'rules' => ['nullable', 'integer', 'min:8', 'max:18'], 'help' => '8 dan 18 gacha. Raqam oshsa, xarita yaqinroq ko‘rinadi.'],
                         ],
                     ],
                     [
                         'title' => '5. Tezkor forma',
-                        'description' => 'Aloqa formasi ichidagi barcha yozuvlar.',
+                        'description' => 'Mijoz xabar yozadigan oynadagi sarlavha va maydon nomlari.',
                         'fields' => [
-                            ['name' => 'form_label', 'label' => 'Forma label', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'form_title', 'label' => 'Forma sarlavhasi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'column_span' => 2],
-                            ['name' => 'form_name_label', 'label' => 'Ism maydoni label', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'form_name_placeholder', 'label' => 'Ism placeholder', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'form_phone_label', 'label' => 'Telefon maydoni label', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'form_phone_placeholder', 'label' => 'Telefon placeholder', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'form_social_label', 'label' => 'Ijtimoiy tarmoq maydoni label', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'form_social_placeholder', 'label' => 'Ijtimoiy tarmoq placeholder', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'column_span' => 2],
-                            ['name' => 'form_message_label', 'label' => 'Xabar maydoni label', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'form_message_placeholder', 'label' => 'Xabar placeholder', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 3, 'column_span' => 2],
-                            ['name' => 'form_success_note', 'label' => 'Muvaffaqiyat xabari', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 3, 'column_span' => 2],
+                            ['name' => 'form_label', 'label' => 'So‘rov ustidagi kichik yozuv', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'form_title', 'label' => 'So‘rov sarlavhasi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'column_span' => 2],
+                            ['name' => 'form_name_label', 'label' => 'Ism maydoni nomi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'form_name_placeholder', 'label' => 'Ism uchun namuna matn', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'form_phone_label', 'label' => 'Telefon maydoni nomi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'form_phone_placeholder', 'label' => 'Telefon uchun namuna matn', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'form_social_label', 'label' => 'Ijtimoiy tarmoq maydoni nomi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'form_social_placeholder', 'label' => 'Ijtimoiy tarmoq uchun namuna matn', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'column_span' => 2],
+                            ['name' => 'form_message_label', 'label' => 'Xabar maydoni nomi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'form_message_placeholder', 'label' => 'Xabar uchun namuna matn', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 3, 'column_span' => 2],
+                            ['name' => 'form_success_note', 'label' => 'Xabar yuborilgandan keyingi matn', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 3, 'column_span' => 2],
                         ],
                     ],
                     [
@@ -499,46 +499,56 @@ class AdminResourceRegistry
                         'fields' => [
                             self::translationField([
                                 ['name' => 'title', 'label' => 'Katta sarlavha'],
-                                ['name' => 'subtitle', 'label' => 'Kichik label'],
+                                ['name' => 'subtitle', 'label' => 'Kichik sarlavha'],
                                 ['name' => 'content', 'label' => 'Kirish matni', 'type' => 'textarea', 'rows' => 4],
                             ], [
-                                ['name' => 'phone_label', 'label' => 'Telefon label'],
-                                ['name' => 'address_label', 'label' => 'Manzil label'],
-                                ['name' => 'address_value', 'label' => 'Manzil qiymati'],
-                                ['name' => 'hours_label', 'label' => 'Ish vaqti label'],
-                                ['name' => 'hours_value', 'label' => 'Ish vaqti qiymati'],
-                                ['name' => 'map_label', 'label' => 'Xarita label'],
+                                ['name' => 'phone_label', 'label' => 'Telefon sarlavhasi'],
+                                ['name' => 'address_label', 'label' => 'Manzil sarlavhasi'],
+                                ['name' => 'address_value', 'label' => 'Manzil'],
+                                ['name' => 'hours_label', 'label' => 'Ish vaqti sarlavhasi'],
+                                ['name' => 'hours_value', 'label' => 'Ish vaqti'],
+                                ['name' => 'map_label', 'label' => 'Xarita ustidagi kichik yozuv'],
                                 ['name' => 'map_title', 'label' => 'Xarita sarlavhasi'],
-                                ['name' => 'form_label', 'label' => 'Forma label'],
-                                ['name' => 'form_title', 'label' => 'Forma sarlavhasi'],
-                                ['name' => 'form_name_label', 'label' => 'Ism label'],
-                                ['name' => 'form_name_placeholder', 'label' => 'Ism placeholder'],
-                                ['name' => 'form_phone_label', 'label' => 'Telefon form label'],
-                                ['name' => 'form_social_label', 'label' => 'Social label'],
-                                ['name' => 'form_social_placeholder', 'label' => 'Social placeholder'],
-                                ['name' => 'form_message_label', 'label' => 'Xabar label'],
-                                ['name' => 'form_message_placeholder', 'label' => 'Xabar placeholder'],
-                                ['name' => 'form_success_note', 'label' => 'Success matni', 'type' => 'textarea', 'rows' => 2],
+                                ['name' => 'form_label', 'label' => 'So‘rov ustidagi kichik yozuv'],
+                                ['name' => 'form_title', 'label' => 'So‘rov sarlavhasi'],
+                                ['name' => 'form_name_label', 'label' => 'Ism maydoni nomi'],
+                                ['name' => 'form_name_placeholder', 'label' => 'Ism uchun namuna matn'],
+                                ['name' => 'form_phone_label', 'label' => 'Telefon maydoni nomi'],
+                                ['name' => 'form_social_label', 'label' => 'Ijtimoiy tarmoq maydoni nomi'],
+                                ['name' => 'form_social_placeholder', 'label' => 'Ijtimoiy tarmoq uchun namuna matn'],
+                                ['name' => 'form_message_label', 'label' => 'Xabar maydoni nomi'],
+                                ['name' => 'form_message_placeholder', 'label' => 'Xabar uchun namuna matn'],
+                                ['name' => 'form_success_note', 'label' => 'Xabar yuborilgandan keyingi matn', 'type' => 'textarea', 'rows' => 2],
                             ]),
                         ],
                     ],
                 ],
             ]),
             'delivery-settings' => self::deliveryResource(),
-            ...array_map(fn (array $resource): array => self::resource($resource['key'], $resource), GulzodaPageSections::all()),
+            ...array_map(function (array $resource): array {
+                $label = match ($resource['key']) {
+                    'craft-process' => 'Kashta bosqichlari',
+                    'craft-gallery' => 'Jarayon suratlari',
+                    'footer-settings' => 'Sayt pastki qismi',
+                    default => $resource['label'],
+                };
+
+                return self::resource($resource['key'], [...$resource, 'label' => $label, 'singular' => $label]);
+            }, GulzodaPageSections::all()),
             'banners' => self::resource('banners', [
                 'group' => 'Kontent',
-                'label' => 'Hero banner',
-                'singular' => 'Hero banner',
-                'description' => 'Bosh sahifaning eng yuqori qismidagi katta sarlavha va kirish matni.',
+                'label' => 'Bosh banner',
+                'singular' => 'Bosh banner',
+                'description' => 'Sarlavha, qisqa matn yoki rasmni yangilang va saqlang.',
                 'singleton' => true,
                 'nav_note' => 'Bosh sahifaning birinchi ko‘rinadigan qismi.',
-                'nav_meta' => 'Hero',
+                'nav_meta' => 'Banner',
                 'editor_tip' => 'Bu yerda yozilgan sarlavha va matn bosh sahifaning yuqori qismida ko‘rinadi.',
                 'form_columns' => 1,
+                'persist_fields' => ['type', 'key', 'sort_order', 'meta'],
                 'page_map' => [
                     [
-                        'title' => 'Bosh sahifa hero qismi',
+                        'title' => 'Bosh banner',
                         'description' => 'Katta sarlavha va kirish matni shu bo‘limdan boshqariladi.',
                         'path' => '/',
                         'state' => 'live',
@@ -556,69 +566,58 @@ class AdminResourceRegistry
                 'columns' => [
                     ['key' => 'title', 'label' => 'Banner'],
                     ['key' => 'key', 'label' => 'Kalit'],
-                    ['key' => 'link', 'label' => 'Link'],
+                    ['key' => 'link', 'label' => 'Havola'],
                     ['key' => 'sort_order', 'label' => 'Tartib', 'type' => 'number'],
                     ['key' => 'is_active', 'label' => 'Faol', 'type' => 'boolean'],
                 ],
                 'filters' => [
                     ['name' => 'is_active', 'label' => 'Faollik', 'type' => 'select', 'options' => self::booleanOptions()],
                 ],
-                'mutate_before_save' => fn (array $data, ?Model $record): array => self::mutateBannerPayload($data, $record),
+                'mutate_before_save' => fn (array $data, ?Model $record, Request $request): array => self::mutateBannerPayload($data, $record, $request),
                 'sections' => [
                     [
-                        'title' => '1. Qayerda chiqadi',
-                        'description' => 'Hero banner tartibi va aktiv holatini shu yerda belgilang.',
+                        'title' => 'Bosh banner',
                         'fields' => [
-                            ['name' => 'type', 'label' => 'Turi', 'type' => 'hidden', 'rules' => ['nullable', 'string']],
-                            ['name' => 'key', 'label' => 'Ichki kalit', 'type' => 'hidden', 'rules' => ['required', Rule::in(['gulzoda-hero'])]],
-                            ['name' => 'sort_order', 'label' => 'Tartib raqami', 'type' => 'number', 'rules' => ['nullable', 'integer', 'min:0'], 'help' => 'Bir nechta banner bo‘lsa, kichik raqam birinchi bo‘ladi.'],
-                            ['name' => 'is_active', 'label' => 'Faol', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
+                            ['name' => 'title', 'label' => 'Sarlavha', 'type' => 'text', 'rules' => ['required', 'string', 'max:255']],
+                            ['name' => 'content', 'label' => 'Qisqa matn', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 3],
+                            ['name' => 'image', 'label' => 'Banner rasmi', 'type' => 'image', 'rules' => ['nullable', 'image', 'mimes:jpg,jpeg,png,webp', 'max:10240'], 'help' => 'Yangi rasm tanlamasangiz, hozirgi rasm qoladi. JPG, PNG yoki WebP, 10 MB gacha.'],
+                            ['name' => 'is_active', 'label' => 'Banner saytda ko‘rinsin', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
                         ],
                     ],
                     [
-                        'title' => '2. Ko‘rinadigan matn',
-                        'description' => 'Bosh sahifada ko‘rinadigan yozuvlar shu yerda turadi.',
+                        'title' => 'Tugmalar va kichik yozuv',
+                        'collapsed' => true,
                         'fields' => [
-                            ['name' => 'title', 'label' => 'Katta sarlavha', 'type' => 'text', 'rules' => ['required', 'string', 'max:255'], 'column_span' => 2],
-                            ['name' => 'subtitle', 'label' => 'Kichik yozuv', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'column_span' => 2, 'help' => 'Sarlavha ustidagi yoki yonidagi qisqa izoh.'],
-                            ['name' => 'content', 'label' => 'Kirish matni', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 4, 'column_span' => 2],
-                            ['name' => 'link', 'label' => 'Asosiy tugma yo‘nalishi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255', 'regex:/^#[a-zA-Z][a-zA-Z0-9_-]*$/'], 'column_span' => 2, 'help' => 'Sahifa ichidagi bo‘lim: #katalog, #buyurtma yoki #maxsus-kashta.'],
-                            ['name' => 'primary_label', 'label' => 'Asosiy tugma yozuvi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'subtitle', 'label' => 'Sarlavha ustidagi yozuv', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'primary_label', 'label' => 'Birinchi tugma yozuvi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'link', 'label' => 'Birinchi tugma qayerga olib boradi?', 'type' => 'select', 'options' => self::bannerDestinationOptions(), 'rules' => ['nullable', 'string', 'max:255', 'regex:/^#[a-zA-Z][a-zA-Z0-9_-]*$/']],
                             ['name' => 'secondary_label', 'label' => 'Ikkinchi tugma yozuvi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'secondary_link', 'label' => 'Ikkinchi tugma yo‘nalishi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255', 'regex:/^#[a-zA-Z][a-zA-Z0-9_-]*$/'], 'help' => 'Masalan: #maxsus-kashta.'],
+                            ['name' => 'secondary_link', 'label' => 'Ikkinchi tugma qayerga olib boradi?', 'type' => 'select', 'options' => self::bannerDestinationOptions(), 'rules' => ['nullable', 'string', 'max:255', 'regex:/^#[a-zA-Z][a-zA-Z0-9_-]*$/']],
                             self::translationField([
-                                ['name' => 'title', 'label' => 'Katta sarlavha'],
-                                ['name' => 'subtitle', 'label' => 'Kichik yozuv'],
-                                ['name' => 'content', 'label' => 'Kirish matni', 'type' => 'textarea', 'rows' => 4],
+                                ['name' => 'title', 'label' => 'Sarlavha'],
+                                ['name' => 'subtitle', 'label' => 'Sarlavha ustidagi yozuv'],
+                                ['name' => 'content', 'label' => 'Qisqa matn', 'type' => 'textarea', 'rows' => 3],
                             ], [
-                                ['name' => 'primary_label', 'label' => 'Asosiy tugma yozuvi'],
+                                ['name' => 'primary_label', 'label' => 'Birinchi tugma yozuvi'],
                                 ['name' => 'secondary_label', 'label' => 'Ikkinchi tugma yozuvi'],
                             ]),
-                        ],
-                    ],
-                    [
-                        'title' => '3. Banner surati',
-                        'description' => 'Tanlangan Nafis atelye bannerining katta surati.',
-                        'fields' => [
-                            ['name' => 'image', 'label' => 'Asosiy banner surati', 'type' => 'image', 'rules' => ['nullable', 'image', 'max:10240'], 'column_span' => 2, 'help' => 'Bannerning katta surati. Rasm yuklanmasa, tasdiqlangan bordo libosli kompozitsiya ishlatiladi.'],
-                            ['name' => 'meta', 'label' => 'Meta JSON', 'type' => 'json', 'rules' => ['nullable', 'json'], 'rows' => 6, 'column_span' => 2, 'help' => 'Texnik sozlama uchun. Odatda yuqoridagi maydonlar kifoya qiladi.'],
                         ],
                     ],
                 ],
             ]),
             'portfolio-items' => self::resource('portfolio-items', [
                 'group' => 'Kontent',
-                'label' => 'Portfolio kartalari',
-                'singular' => 'Portfolio kartasi',
-                'description' => 'Bosh sahifadagi portfolio bo‘limida chiqadigan real ishlar kartalari.',
-                'nav_note' => 'Bajarilgan ishlar va loyiha kartalari.',
-                'nav_meta' => 'Portfo',
-                'editor_tip' => 'Bu kartalar bosh sahifadagi Portfolio bo‘limida to‘g‘ridan-to‘g‘ri ko‘rinadi.',
+                'label' => 'Ishlarimiz',
+                'singular' => 'Ish namunasi',
+                'description' => 'Ishlarimiz bo‘limiga surat va izoh qo‘shing.',
+                'nav_note' => 'Ishlarimiz bo‘limidagi suratlar va matnlar.',
+                'nav_meta' => 'Ishlarimiz',
+                'editor_tip' => 'Bu yerda qo‘shilgan suratlar bosh sahifadagi Ishlarimiz bo‘limida ko‘rinadi.',
                 'form_columns' => 1,
                 'page_map' => [
                     [
-                        'title' => 'Portfolio bo‘limi',
-                        'description' => 'Asosiy sahifadagi “Portfolio / Galereya” kartalari shu yerda boshqariladi.',
+                        'title' => 'Ishlarimiz bo‘limi',
+                        'description' => 'Asosiy sahifadagi Ishlarimiz suratlari shu yerda boshqariladi.',
                         'path' => '/#ishlarimiz',
                         'state' => 'live',
                     ],
@@ -629,14 +628,14 @@ class AdminResourceRegistry
                 'columns' => [
                     ['key' => 'title', 'label' => 'Loyiha'],
                     ['key' => 'project_type', 'label' => 'Turi'],
-                    ['key' => 'highlight_value', 'label' => 'Highlight'],
+                    ['key' => 'highlight_value', 'label' => 'Asosiy yozuv'],
                     ['key' => 'sort_order', 'label' => 'Tartib', 'type' => 'number'],
-                    ['key' => 'is_featured', 'label' => 'Featured', 'type' => 'boolean'],
+                    ['key' => 'is_featured', 'label' => 'Saralangan', 'type' => 'boolean'],
                     ['key' => 'is_active', 'label' => 'Faol', 'type' => 'boolean'],
                 ],
                 'filters' => [
                     ['name' => 'is_active', 'label' => 'Faollik', 'type' => 'select', 'options' => self::booleanOptions()],
-                    ['name' => 'is_featured', 'label' => 'Featured', 'type' => 'select', 'options' => self::booleanOptions()],
+                    ['name' => 'is_featured', 'label' => 'Saralangan', 'type' => 'select', 'options' => self::booleanOptions()],
                 ],
                 'sections' => [
                     [
@@ -644,18 +643,18 @@ class AdminResourceRegistry
                         'description' => 'Kartani aniqlab beradigan asosiy maydonlar.',
                         'fields' => [
                             ['name' => 'title', 'label' => 'Karta sarlavhasi', 'type' => 'text', 'rules' => ['required', 'string', 'max:255']],
-                            ['name' => 'slug', 'label' => 'Slug', 'type' => 'text', 'rules' => fn (?Model $record): array => ['required', 'string', 'max:255', Rule::unique('portfolio_items', 'slug')->ignore($record?->getKey())]],
-                            ['name' => 'project_type', 'label' => 'Kichik tur yozuvi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'help' => 'Masalan: Premium interyer yoki Shaxsiy buyurtma.'],
-                            ['name' => 'highlight_value', 'label' => 'Karta ustidagi katta yozuv', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'help' => 'Masalan: 260 x 190 sm yoki Custom set.'],
-                            ['name' => 'cover_image', 'label' => 'Muqova rasmi', 'type' => 'image', 'rules' => ['nullable', 'image', 'max:5120'], 'column_span' => 2, 'help' => 'Portfolio kartasining asosiy rasmini yuklang.'],
+                            ['name' => 'slug', 'label' => 'Sahifa havolasi', 'type' => 'text', 'rules' => fn (?Model $record): array => ['required', 'string', 'max:255', Rule::unique('portfolio_items', 'slug')->ignore($record?->getKey())]],
+                            ['name' => 'project_type', 'label' => 'Ish turi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'help' => 'Masalan: uy bezagi yoki shaxsiy buyurtma.'],
+                            ['name' => 'highlight_value', 'label' => 'Surat ustidagi yozuv', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255'], 'help' => 'Masalan: 260 × 190 sm yoki maxsus to‘plam.'],
+                            ['name' => 'cover_image', 'label' => 'Asosiy rasm', 'type' => 'image', 'rules' => ['nullable', 'image', 'max:5120'], 'column_span' => 2, 'help' => 'Ish namunasining asosiy rasmini yuklang.'],
                             ['name' => 'sort_order', 'label' => 'Tartib raqami', 'type' => 'number', 'rules' => ['nullable', 'integer', 'min:0']],
                             ['name' => 'is_featured', 'label' => 'Muhim karta', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
-                            ['name' => 'is_active', 'label' => 'Asosiy pageda ko‘rinsin', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
+                            ['name' => 'is_active', 'label' => 'Saytda ko‘rinsin', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
                             ['name' => 'excerpt', 'label' => 'Qisqa tavsif', 'type' => 'textarea', 'rules' => ['nullable', 'string'], 'rows' => 3, 'column_span' => 2],
                             self::translationField([
                                 ['name' => 'title', 'label' => 'Karta sarlavhasi'],
-                                ['name' => 'project_type', 'label' => 'Kichik tur yozuvi'],
-                                ['name' => 'highlight_value', 'label' => 'Karta ustidagi katta yozuv'],
+                                ['name' => 'project_type', 'label' => 'Ish turi'],
+                                ['name' => 'highlight_value', 'label' => 'Surat ustidagi yozuv'],
                                 ['name' => 'excerpt', 'label' => 'Qisqa tavsif', 'type' => 'textarea', 'rows' => 3],
                                 ['name' => 'description', 'label' => 'To‘liq tavsif', 'type' => 'textarea', 'rows' => 4],
                             ]),
@@ -670,14 +669,14 @@ class AdminResourceRegistry
                 'label' => 'Mijoz fikrlari',
                 'singular' => 'Mijoz fikri',
                 'description' => 'Bosh sahifadagi sharhlar bo‘limi uchun oddiy va tushunarli fikrlar boshqaruvi.',
-                'nav_note' => 'Asosiy sahifadagi testimonial kartalar.',
+                'nav_note' => 'Asosiy sahifadagi mijoz fikrlari.',
                 'nav_meta' => 'Fikr',
                 'editor_tip' => 'Tasdiqlangan fikrlar bosh sahifadagi “Mijoz fikrlari” bo‘limida ko‘rinadi.',
                 'form_columns' => 1,
                 'page_map' => [
                     [
                         'title' => 'Mijoz fikrlari bo‘limi',
-                        'description' => 'Pastki qismdagi testimonial kartalar shu yerda boshqariladi.',
+                        'description' => 'Sayt pastidagi mijoz fikrlarini shu yerda tasdiqlang.',
                         'path' => '/#fikrlar',
                         'state' => 'live',
                     ],
@@ -689,14 +688,14 @@ class AdminResourceRegistry
                 'columns' => [
                     ['key' => 'customer_name', 'label' => 'Mijoz'],
                     ['key' => 'city', 'label' => 'Shahar'],
-                    ['key' => 'rating', 'label' => 'Reyting', 'type' => 'number'],
+                    ['key' => 'rating', 'label' => 'Baho', 'type' => 'number'],
                     ['key' => 'is_approved', 'label' => 'Tasdiq', 'type' => 'boolean'],
-                    ['key' => 'is_featured', 'label' => 'Featured', 'type' => 'boolean'],
+                    ['key' => 'is_featured', 'label' => 'Saralangan', 'type' => 'boolean'],
                     ['key' => 'published_at', 'label' => 'Nashr', 'type' => 'datetime'],
                 ],
                 'filters' => [
                     ['name' => 'is_approved', 'label' => 'Tasdiq', 'type' => 'select', 'options' => self::booleanOptions()],
-                    ['name' => 'is_featured', 'label' => 'Featured', 'type' => 'select', 'options' => self::booleanOptions()],
+                    ['name' => 'is_featured', 'label' => 'Saralangan', 'type' => 'select', 'options' => self::booleanOptions()],
                 ],
                 'sections' => [
                     [
@@ -706,9 +705,9 @@ class AdminResourceRegistry
                             ['name' => 'customer_name', 'label' => 'Mijoz', 'type' => 'text', 'rules' => ['required', 'string', 'max:255']],
                             ['name' => 'phone', 'label' => 'Telefon', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
                             ['name' => 'city', 'label' => 'Shahar', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
-                            ['name' => 'rating', 'label' => 'Reyting', 'type' => 'number', 'rules' => ['nullable', 'integer', 'min:1', 'max:5']],
+                            ['name' => 'rating', 'label' => 'Baho', 'type' => 'number', 'rules' => ['nullable', 'integer', 'min:1', 'max:5']],
                             ['name' => 'published_at', 'label' => 'Nashr vaqti', 'type' => 'datetime-local', 'rules' => ['nullable', 'date']],
-                            ['name' => 'is_approved', 'label' => 'Asosiy pageda ko‘rinsin', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
+                            ['name' => 'is_approved', 'label' => 'Saytda ko‘rinsin', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
                             ['name' => 'is_featured', 'label' => 'Muhim fikr sifatida belgilash', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
                             ['name' => 'content', 'label' => 'Fikr matni', 'type' => 'textarea', 'rules' => ['required', 'string'], 'rows' => 5, 'column_span' => 2],
                             self::translationField([
@@ -756,22 +755,22 @@ class AdminResourceRegistry
             ]),
             'site-settings' => self::resource('site-settings', [
                 'group' => 'Tizim',
-                'label' => 'Sozlamalar',
+                'label' => 'Umumiy sozlamalar',
                 'singular' => 'Sozlama',
                 'description' => 'Sayt bo‘ylab ishlatiladigan konfiguratsiya yozuvlari.',
                 'model' => SiteSetting::class,
                 'search' => ['group', 'key', 'label', 'value'],
                 'default_sort' => ['column' => 'group', 'direction' => 'asc'],
                 'columns' => [
-                    ['key' => 'label', 'label' => 'Label'],
+                    ['key' => 'label', 'label' => 'Nomi'],
                     ['key' => 'group', 'label' => 'Guruh'],
                     ['key' => 'key', 'label' => 'Kalit'],
-                    ['key' => 'type', 'label' => 'Tip', 'type' => 'badge', 'options' => [SiteSetting::class, 'typeOptions']],
-                    ['key' => 'is_public', 'label' => 'Public', 'type' => 'boolean'],
+                    ['key' => 'type', 'label' => 'Turi', 'type' => 'badge', 'options' => [SiteSetting::class, 'typeOptions']],
+                    ['key' => 'is_public', 'label' => 'Saytda foydalaniladi', 'type' => 'boolean'],
                 ],
                 'filters' => [
                     ['name' => 'group', 'label' => 'Guruh', 'type' => 'text'],
-                    ['name' => 'type', 'label' => 'Tip', 'type' => 'select', 'options' => [SiteSetting::class, 'typeOptions']],
+                    ['name' => 'type', 'label' => 'Turi', 'type' => 'select', 'options' => [SiteSetting::class, 'typeOptions']],
                 ],
                 'sections' => [
                     [
@@ -779,9 +778,9 @@ class AdminResourceRegistry
                         'fields' => [
                             ['name' => 'group', 'label' => 'Guruh', 'type' => 'text', 'rules' => ['required', 'string', 'max:255']],
                             ['name' => 'key', 'label' => 'Kalit', 'type' => 'text', 'rules' => fn (?Model $record): array => ['required', 'string', 'max:255', Rule::unique('site_settings', 'key')->ignore($record?->getKey())]],
-                            ['name' => 'label', 'label' => 'Label', 'type' => 'text', 'rules' => ['required', 'string', 'max:255']],
-                            ['name' => 'type', 'label' => 'Tip', 'type' => 'select', 'rules' => ['required', Rule::in(array_keys(SiteSetting::typeOptions()))], 'options' => [SiteSetting::class, 'typeOptions']],
-                            ['name' => 'is_public', 'label' => 'Public', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
+                            ['name' => 'label', 'label' => 'Nomi', 'type' => 'text', 'rules' => ['required', 'string', 'max:255']],
+                            ['name' => 'type', 'label' => 'Turi', 'type' => 'select', 'rules' => ['required', Rule::in(array_keys(SiteSetting::typeOptions()))], 'options' => [SiteSetting::class, 'typeOptions']],
+                            ['name' => 'is_public', 'label' => 'Saytda foydalaniladi', 'type' => 'checkbox', 'rules' => ['nullable', 'boolean']],
                             ['name' => 'value', 'label' => 'Qiymat', 'type' => 'textarea', 'rules' => fn (?Model $record, array $resource, Request $request): array => array_filter(['nullable', 'string', $request->input('type') === 'json' ? 'json' : null, $request->input('type') === 'url' ? 'url:http,https' : null]), 'rows' => 6, 'column_span' => 2],
                         ],
                     ],
@@ -798,7 +797,7 @@ class AdminResourceRegistry
                 'columns' => [
                     ['key' => 'name', 'label' => 'Ism'],
                     ['key' => 'login', 'label' => 'Login'],
-                    ['key' => 'email', 'label' => 'Email'],
+                    ['key' => 'email', 'label' => 'Elektron pochta'],
                     ['key' => 'created_at', 'label' => 'Qoʻshilgan', 'type' => 'date'],
                 ],
                 'prepare_form_data' => function (?Model $record, array $data): array {
@@ -819,8 +818,8 @@ class AdminResourceRegistry
                         'fields' => [
                             ['name' => 'name', 'label' => 'Ism', 'type' => 'text', 'rules' => ['required', 'string', 'max:255']],
                             ['name' => 'login', 'label' => 'Login', 'type' => 'text', 'rules' => fn (?Model $record): array => ['required', 'string', 'max:255', Rule::unique('users', 'login')->ignore($record?->getKey())]],
-                            ['name' => 'email', 'label' => 'Email', 'type' => 'email', 'rules' => fn (?Model $record): array => ['required', 'email', 'max:255', Rule::unique('users', 'email')->ignore($record?->getKey())]],
-                            ['name' => 'role', 'label' => 'Rol', 'type' => 'select', 'rules' => ['required', 'string', Rule::exists('roles', 'name')->where('guard_name', 'web')], 'options' => fn (): array => Role::query()->where('guard_name', 'web')->orderBy('name')->pluck('name', 'name')->all()],
+                            ['name' => 'email', 'label' => 'Elektron pochta', 'type' => 'email', 'rules' => fn (?Model $record): array => ['required', 'email', 'max:255', Rule::unique('users', 'email')->ignore($record?->getKey())]],
+                            ['name' => 'role', 'label' => 'Ruxsat darajasi', 'type' => 'select', 'rules' => ['required', 'string', Rule::exists('roles', 'name')->where('guard_name', 'web')], 'options' => fn (): array => Role::query()->where('guard_name', 'web')->orderBy('name')->pluck('name', 'name')->all()],
                             ['name' => 'password', 'label' => 'Parol', 'type' => 'password', 'rules' => fn (?Model $record): array => [$record ? 'nullable' : 'required', 'string', 'min:8']],
                         ],
                     ],
@@ -851,7 +850,8 @@ class AdminResourceRegistry
         return array_merge([
             'key' => $key,
             'create' => true,
-            'delete' => true,
+            'delete' => ! ($definition['singleton'] ?? false),
+            'singleton' => false,
             'defaults' => [],
             'nav_note' => null,
             'nav_meta' => null,
@@ -889,7 +889,7 @@ class AdminResourceRegistry
         }
 
         return self::resource('delivery-settings', [
-            'group' => 'Kontent', 'label' => 'Yetkazish va to‘lov', 'singular' => 'Yetkazish sozlamasi',
+            'group' => 'Kontent', 'label' => 'Yetkazib berish', 'singular' => 'Yetkazib berish',
             'description' => 'Olib ketish, yetkazib berish, to‘lov va qaytarish shartlarini tahrirlang.',
             'nav_meta' => 'Yetkazish', 'form_columns' => 1, 'model' => ContentBlock::class,
             'singleton' => true,
@@ -940,7 +940,7 @@ class AdminResourceRegistry
             'fields' => $fields,
             'meta_fields' => $metaFields,
             'column_span' => 2,
-            'help' => 'UZ matn asosiy maydonlarda saqlanadi. RU va EN matnlar shu panelda kiritiladi; bo‘sh qolsa, sayt UZ variantini ko‘rsatadi.',
+            'help' => 'Ruscha va inglizcha matnlarni kiriting. Bo‘sh qoldirsangiz, saytda o‘zbekcha matn ko‘rsatiladi.',
         ];
     }
 
@@ -982,8 +982,47 @@ class AdminResourceRegistry
         return $data;
     }
 
-    private static function mutateBannerPayload(array $data, ?Model $record): array
+    private static function bannerDestinationOptions(): array
     {
+        return [
+            '#katalog' => 'Mahsulotlar katalogi',
+            '#maxsus-kashta' => 'Maxsus kashta buyurtmasi',
+            '#buyurtma' => 'Savat va buyurtma',
+            '#atelye' => 'Atelye haqida',
+            '#ishlarimiz' => 'Ishlarimiz',
+            '#aloqa' => 'Aloqa',
+            '#kashta-jarayoni' => 'Kashta jarayoni',
+        ];
+    }
+
+    private static function mutateBannerPayload(array $data, ?Model $record, Request $request): array
+    {
+        // A short content edit must leave the folded, optional settings intact.
+        foreach (['subtitle', 'link', 'primary_label', 'secondary_label', 'secondary_link'] as $name) {
+            if (! $request->exists($name)) {
+                unset($data[$name]);
+            }
+        }
+        if (! $record) {
+            $data += ['subtitle' => 'GULZODA ATELYESI', 'link' => '#katalog'];
+        }
+        if (! $request->exists('translations')) {
+            unset($data['translations']);
+        } else {
+            $translations = Arr::wrap($record?->translations);
+            $clean = $data['translations'];
+            foreach (['ru', 'en'] as $locale) {
+                foreach (['title', 'subtitle', 'content', 'meta.primary_label', 'meta.secondary_label'] as $path) {
+                    if (Arr::has($request->input('translations', []), $locale.'.'.$path)) {
+                        Arr::forget($translations, $locale.'.'.$path);
+                        if (Arr::has($clean, $locale.'.'.$path)) {
+                            Arr::set($translations, $locale.'.'.$path, Arr::get($clean, $locale.'.'.$path));
+                        }
+                    }
+                }
+            }
+            $data['translations'] = $translations;
+        }
         $existingMeta = self::bannerMetaDefaults(Arr::wrap($record?->meta));
         $metaKeys = array_keys(self::bannerMetaDefaults());
         $nextMeta = [];
@@ -996,8 +1035,8 @@ class AdminResourceRegistry
         }
 
         $data['type'] = ContentBlock::TYPE_BANNER;
-        $data['key'] = $data['key'] ?? $record?->key ?? 'gulzoda-hero';
-        $data['sort_order'] = $data['sort_order'] ?? $record?->sort_order ?? 1;
+        $data['key'] = 'gulzoda-hero';
+        $data['sort_order'] = $record?->sort_order ?? 1;
         $data['meta'] = array_merge($existingMeta, Arr::wrap($data['meta'] ?? []), $nextMeta, ['gulzoda' => true]);
 
         return $data;

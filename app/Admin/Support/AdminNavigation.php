@@ -4,6 +4,34 @@ namespace App\Admin\Support;
 
 class AdminNavigation
 {
+    public static function sections(string $group, array $items): array
+    {
+        if ($group !== 'Sayt sahifalari') {
+            return [['key' => null, 'label' => null, 'items' => $items]];
+        }
+
+        $definitions = [
+            'appearance' => ['label' => 'Asosiy ko‘rinish', 'keys' => ['banners', 'footer-settings']],
+            'atelier' => ['label' => 'Atelye va jarayon', 'keys' => ['atelier-settings', 'gallery-settings', 'craft-process', 'craft-gallery']],
+            'order-help' => ['label' => 'Buyurtma va yordam', 'keys' => ['order-steps', 'custom-settings', 'faq-settings']],
+        ];
+        $remaining = collect($items)->keyBy('key');
+        $sections = [];
+        foreach ($definitions as $key => $definition) {
+            $children = $remaining->only($definition['keys']);
+            if ($children->isEmpty()) {
+                continue;
+            }
+            $sections[] = ['key' => $key, 'label' => $definition['label'], 'items' => $children->values()->all()];
+            $remaining = $remaining->except($definition['keys']);
+        }
+        if ($remaining->isNotEmpty()) {
+            $sections[] = ['key' => 'other', 'label' => 'Boshqa bo‘limlar', 'items' => $remaining->values()->all()];
+        }
+
+        return $sections;
+    }
+
     public static function groups(): array
     {
         $resources = AdminResourceRegistry::all();

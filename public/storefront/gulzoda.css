@@ -25,6 +25,12 @@ button:disabled{cursor:not-allowed;opacity:.45}.header-actions{flex-shrink:0}.br
 .detail-image-area>.detail-nav{position:absolute;inset:auto;top:50%;width:42px;height:42px;display:grid;place-items:center;padding:9px;border:1px solid #d9c8b5;border-radius:50%;background:#fffaf3e8;z-index:2;transform:translateY(-50%)}.detail-image-area>.detail-nav.prev{left:10px;transform:translateY(-50%) rotate(180deg)}.detail-image-area>.detail-nav.next{right:10px}
 .hero-media>.hero-main-image{clip-path:polygon(19.8% 0,100% 0,100% 100%,0 100%)}@media(max-width:800px){.hero-media>.hero-main-image{clip-path:none}}
 .craft-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:38px}.craft-photo{padding:0;border:1px solid #dac9ae;border-radius:4px;background:var(--cream);overflow:hidden;text-align:left;color:var(--wine);cursor:zoom-in}.craft-photo img{width:100%;height:260px;object-fit:cover;object-position:center 44%;transition:transform .3s}.craft-photo:hover img{transform:scale(1.025)}.craft-photo span{display:block;padding:13px 16px;font:700 18px/1.3 var(--serif)}.craft-photo:nth-child(2) img{object-position:center}.intro-photos .large-photo{object-position:center 27%}.service-card:first-child>img{object-position:center 44%}
+#ishlarimiz .gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:260px}
+#ishlarimiz .gallery-item{display:block;min-width:0;width:100%;height:100%;grid-row:auto;grid-column:auto}
+#ishlarimiz .gallery-item img{width:100%;height:100%;object-fit:cover}
+#ishlarimiz .gallery-item span{max-width:calc(100% - 24px);white-space:normal;font-size:14px;line-height:1.3}
+#ishlarimiz .filter-note{font-size:14px;line-height:1.6;margin:-8px 0 20px}
+@media(max-width:800px){#ishlarimiz .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:200px}}
 @media(max-width:800px){.craft-photos{gap:12px;margin-top:26px}.craft-photo img{height:190px}.craft-photo span{font-size:15px;padding:11px}}
 @media(max-width:600px){.craft-photos{grid-template-columns:1fr}.craft-photo{display:grid;grid-template-columns:120px 1fr;align-items:center}.craft-photo img{height:130px}.craft-photo span{font-size:18px;padding:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

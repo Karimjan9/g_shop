@@ -1,0 +1,335 @@
+{
+  "date": "2026-11-30",
+  "url": "http://127.0.0.1:8016/admin/banners",
+  "purpose": "Simplify the main banner editor for everyday administrators.",
+  "visible": [
+    "Sarlavha",
+    "Qisqa matn",
+    "Banner rasmi",
+    "Banner saytda ko‘rinsin"
+  ],
+  "optionalCollapsed": [
+    "Tugmalar va kichik yozuv",
+    "Tarjimalar"
+  ],
+  "removedFromEditor": [
+    "type",
+    "key",
+    "sort_order",
+    "meta JSON"
+  ],
+  "buttonDestinations": "Plain section names in two dropdowns; existing custom anchor is retained.",
+  "preview": "Live text and local file preview, original approved banner crop, visibility notice; saving is still explicit.",
+  "preservation": "Server-owned banner identity; existing sort order, photo, unknown meta and omitted settings/translations retained. Explicit blank translations clear only their owned paths. Invalid form input retains draft and unchecked visibility.",
+  "validation": {
+    "php": {
+      "totalTests": 29,
+      "totalAssertions": 397,
+      "runs": [
+        {
+          "tests": 28,
+          "assertions": 384,
+          "suites": [
+            "AdminBannerSimplicityTest",
+            "AdminPageContentTest",
+            "AdminSingletonEditorTest",
+            "AdminFormUsabilityTest"
+          ]
+        },
+        {
+          "tests": 1,
+          "assertions": 13,
+          "suites": [
+            "AdminBannerSimplicityTest validation recovery"
+          ]
+        }
+      ]
+    },
+    "build": "npm run build passed",
+    "browser": {
+      "passed": 41,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "Banner singleton opens directly to editor",
+          "passed": true
+        },
+        {
+          "name": "Main three content fields and visibility are visible",
+          "passed": true
+        },
+        {
+          "name": "Technical key/type/sort/meta fields absent",
+          "passed": true
+        },
+        {
+          "name": "Only two advanced sections: button text and translations",
+          "passed": true
+        },
+        {
+          "name": "Both advanced sections start folded",
+          "passed": true
+        },
+        {
+          "name": "One banner preview, visible image and save explanation",
+          "passed": true
+        },
+        {
+          "name": "Default image is rendered once in preview",
+          "passed": true
+        },
+        {
+          "name": "1440: no horizontal overflow and sections separate",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "preview": {
+              "x": 886.296875,
+              "y": 190.078125,
+              "w": 510.6875,
+              "h": 564.25
+            },
+            "fields": {
+              "x": 299,
+              "y": 190.078125,
+              "w": 587.296875,
+              "h": 648.625
+            },
+            "horizontal": true,
+            "vertical": false
+          }
+        },
+        {
+          "name": "1440: main inputs and preview stay in content bounds",
+          "passed": true
+        },
+        {
+          "name": "1024: no horizontal overflow and sections separate",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "preview": {
+              "x": 277,
+              "y": 836.703125,
+              "w": 726,
+              "h": 525.0625
+            },
+            "fields": {
+              "x": 277,
+              "y": 188.078125,
+              "w": 726,
+              "h": 648.625
+            },
+            "horizontal": false,
+            "vertical": true
+          }
+        },
+        {
+          "name": "1024: main inputs and preview stay in content bounds",
+          "passed": true
+        },
+        {
+          "name": "390: no horizontal overflow and sections separate",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "preview": {
+              "x": 13,
+              "y": 874.6875,
+              "w": 364,
+              "h": 536.796875
+            },
+            "fields": {
+              "x": 13,
+              "y": 206.6875,
+              "w": 364,
+              "h": 668
+            },
+            "horizontal": false,
+            "vertical": true
+          }
+        },
+        {
+          "name": "390: main inputs and preview stay in content bounds",
+          "passed": true
+        },
+        {
+          "name": "320: no horizontal overflow and sections separate",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "preview": {
+              "x": 13,
+              "y": 896.375,
+              "w": 294,
+              "h": 610.828125
+            },
+            "fields": {
+              "x": 13,
+              "y": 228.375,
+              "w": 294,
+              "h": 668
+            },
+            "horizontal": false,
+            "vertical": true
+          }
+        },
+        {
+          "name": "320: main inputs and preview stay in content bounds",
+          "passed": true
+        },
+        {
+          "name": "Button settings expand on demand",
+          "passed": true
+        },
+        {
+          "name": "Both destinations are plain-language selects with selected values",
+          "passed": true,
+          "detail": [
+            {
+              "tag": "SELECT",
+              "value": "#katalog",
+              "labels": [
+                "Tanlang",
+                "Mahsulotlar katalogi",
+                "Maxsus kashta buyurtmasi",
+                "Savat va buyurtma",
+                "Atelye haqida",
+                "Ishlarimiz",
+                "Aloqa",
+                "Kashta jarayoni"
+              ],
+              "selected": "Mahsulotlar katalogi"
+            },
+            {
+              "tag": "SELECT",
+              "value": "#maxsus-kashta",
+              "labels": [
+                "Tanlang",
+                "Mahsulotlar katalogi",
+                "Maxsus kashta buyurtmasi",
+                "Savat va buyurtma",
+                "Atelye haqida",
+                "Ishlarimiz",
+                "Aloqa",
+                "Kashta jarayoni"
+              ],
+              "selected": "Maxsus kashta buyurtmasi"
+            }
+          ]
+        },
+        {
+          "name": "Both button labels and small text update live",
+          "passed": true
+        },
+        {
+          "name": "Advanced button fields can be folded again",
+          "passed": true
+        },
+        {
+          "name": "Translations expand only when requested",
+          "passed": true
+        },
+        {
+          "name": "Title and multiline content update live",
+          "passed": true
+        },
+        {
+          "name": "Literal HTML stays harmless preview text",
+          "passed": true
+        },
+        {
+          "name": "Visibility off shows honest hidden notice",
+          "passed": true
+        },
+        {
+          "name": "Visibility on hides hidden notice",
+          "passed": true
+        },
+        {
+          "name": "Selected local photo previews through blob without upload",
+          "passed": true
+        },
+        {
+          "name": "Clearing unsubmitted file restores original preview",
+          "passed": true
+        },
+        {
+          "name": "Keyboard focus remains visible on next content field",
+          "passed": true
+        },
+        {
+          "name": "Dark theme toggles normally",
+          "passed": true,
+          "recheck": "dark-recheck.json"
+        },
+        {
+          "name": "Dirty form warns before navigating away",
+          "passed": true
+        },
+        {
+          "name": "Dismissing warning keeps draft on banner editor",
+          "passed": true
+        },
+        {
+          "name": "No JavaScript errors",
+          "passed": true,
+          "detail": []
+        },
+        {
+          "name": "No failed local HTTP assets",
+          "passed": true,
+          "detail": []
+        },
+        {
+          "name": "No admin writes or business mutation requests",
+          "passed": true,
+          "detail": []
+        },
+        {
+          "name": "Final picker: Uzbek label and >=44px target",
+          "passed": true
+        },
+        {
+          "name": "Final picker: native file input receives keyboard focus inside visible focus frame",
+          "passed": true
+        },
+        {
+          "name": "Final picker: native selected photo previews and filename updates",
+          "passed": true
+        },
+        {
+          "name": "Final picker: clearing selection restores approved image",
+          "passed": true
+        },
+        {
+          "name": "Final picker 1440: no overflow",
+          "passed": true
+        },
+        {
+          "name": "Final picker 390: no overflow",
+          "passed": true
+        },
+        {
+          "name": "Final picker dark: theme and button remain visible",
+          "passed": true
+        },
+        {
+          "name": "Final picker: no JavaScript, HTTP errors or admin mutation requests",
+          "passed": true,
+          "detail": {
+            "errors": [],
+            "httpErrors": [],
+            "mutations": []
+          }
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "mutations": []
+    },
+    "extraBoundsProbe": "Fonts-ready translation text stays inside left column; no fix necessary.",
+    "localBusinessWrites": false,
+    "deployed": false
+  }
+}

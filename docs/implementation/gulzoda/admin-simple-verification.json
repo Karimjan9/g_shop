@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-30",
+  "base_url": "http://127.0.0.1:8016/admin",
+  "requirement": "Admin must be simple, convenient and understandable to its operator.",
+  "changes": [
+    "Three clear daily actions start the dashboard: add product, review orders, edit website.",
+    "Secondary reports and featured products stay available in an optional expandable section.",
+    "The site editing overview explains and links directly to eleven page/contact editors.",
+    "Product creation shows core fields first and puts technical identifiers and optional settings behind an expandable section.",
+    "Blank product and portfolio slugs are generated server-side; editing preserves existing slugs.",
+    "Common labels and help text use plain Uzbek."
+  ],
+  "php": {
+    "targeted_passed": 27,
+    "targeted_assertions": 333,
+    "coverage": ["automatic slugs", "dashboard tasks", "site overview access", "form validation", "navigation", "product variants"],
+    "full_suite": "133 passed; one obsolete heading assertion was updated, then all eight product-variant tests passed. No unresolved failures."
+  },
+  "vite_build": "passed",
+  "browser": {
+    "passed": 33,
+    "failed": 0,
+    "widths": [320, 390, 1440],
+    "themes": ["atelier", "nocturne"],
+    "javascript_errors": [],
+    "application_http_errors": [],
+    "livewire_refresh": "HTTP 200; expanded report stays open",
+    "coverage": ["three daily tasks", "all eleven editor routes", "collapsed technical fields", "optional slug", "product input uniqueness", "responsive layout"],
+    "business_writes": 0
+  },
+  "screenshots": ["admin-simple-dashboard.png", "admin-simple-site-editor.png", "admin-simple-mobile.png"]
+}

@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-30",
+  "status": "Atelye dastxati approved and permanently applied to the default homepage. Other concepts remain historical previews.",
+  "selected": "dastxat",
+  "default_url": "/",
+  "comparison": "/design/gulzoda/menyular/",
+  "destinations": [
+    "#katalog",
+    "#maxsus-kashta",
+    "#ishlarimiz",
+    "#atelye",
+    "#aloqa"
+  ],
+  "concepts": [
+    {
+      "key": "ip",
+      "name": "Oltin ip",
+      "url": "/?menyu=ip",
+      "font": "Cormorant Garamond 600",
+      "treatment": "Tailored serif, fine gold thread and needle line"
+    },
+    {
+      "key": "dastxat",
+      "name": "Atelye dastxati",
+      "url": "/?menyu=dastxat",
+      "font": "Marck Script 400",
+      "treatment": "Handwritten lettering on fabric-colored stitched labels; long text wraps and labels keep equal height"
+    },
+    {
+      "key": "zardoz",
+      "name": "Zardo‘z lavha",
+      "url": "/?menyu=zardoz",
+      "font": "Forum 400",
+      "treatment": "Classic uppercase lettering, small embroidery emblems and double gold rules"
+    }
+  ],
+  "font_sources": "/storefront/fonts/nav/sources.json",
+  "font_licences": [
+    "OFL-cormorantgaramond.txt",
+    "OFL-marckscript.txt",
+    "OFL-forum.txt"
+  ],
+  "runtime_font_network": "Self-hosted WOFF2 only. Default, explicit Dastxat and invalid queries load the approved Marck Script font; there is no runtime Google Fonts request.",
+  "locales": [
+    "uz",
+    "ru",
+    "en"
+  ],
+  "widths": [
+    1860,
+    1440,
+    1280,
+    1024,
+    900,
+    810,
+    390,
+    320
+  ],
+  "initialPreviewValidation": {
+    "main": {
+      "passed": 441,
+      "failed": 0
+    },
+    "gallery": {
+      "passed": 151,
+      "failed": 0
+    },
+    "targeted_spacing_rechecks": {
+      "passed": 25,
+      "failed": 0
+    },
+    "final_shared_css_gallery_recheck": {
+      "passed": 9,
+      "failed": 0
+    },
+    "javascript_errors": [],
+    "application_http_errors": [],
+    "application_mutations": [],
+    "coverage": [
+      "default and invalid URL isolation",
+      "local font rendering",
+      "three-language copy and glyphs",
+      "all five desktop and mobile destinations",
+      "tablet hamburger",
+      "label and stitch padding",
+      "preview switches preserve document, scroll, product options and cart",
+      "language, favorite and cart controls",
+      "combined side ornament preview",
+      "comparison sample links and mobile rendering"
+    ]
+  },
+  "screenshots": [
+    "comparison.png",
+    "mobile-comparison.png",
+    "ip-header.png",
+    "dastxat-header.png",
+    "zardoz-header.png",
+    "selected-production-uz-header-1440.png",
+    "selected-production-uz-menu-390.png"
+  ],
+  "implementation": [
+    "public/storefront/nav-concepts.css",
+    "public/storefront/nav-concepts-preview.js",
+    "public/design/gulzoda/menyular/",
+    "resources/views/index.blade.php"
+  ],
+  "selectedValidation": {
+    "local": {
+      "passed": 30,
+      "failed": 0,
+      "report": "selected-local-verification.json"
+    },
+    "production": {
+      "passed": 30,
+      "failed": 0,
+      "report": "selected-production-verification.json"
+    },
+    "php": {
+      "tests": 18,
+      "assertions": 267,
+      "suite": "GulzodaStorefrontTest"
+    },
+    "production_url": "https://new.art-mokhitobon.uz/"
+  }
+}

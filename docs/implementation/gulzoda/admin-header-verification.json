@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-30",
+  "url": "http://127.0.0.1:8016/admin",
+  "changes": [
+    "Matching 40px toolbar controls with icons, rounded borders and theme states.",
+    "Account disclosure with profile header, website shortcut and distinct logout action.",
+    "ArrowDown opens and focuses the first action; Escape returns focus to the trigger.",
+    "Outside click and focus leaving the account close the disclosure."
+  ],
+  "php": {"passed": 9, "assertions": 117},
+  "vite_build": "passed",
+  "browser": {
+    "passed": 20,
+    "failed": 0,
+    "widths": [320, 390, 768, 1024, 1440],
+    "themes": ["atelier", "nocturne"],
+    "javascript_errors": [],
+    "checks": ["40px control alignment", "dropdown viewport bounds", "horizontal overflow", "open/close", "ArrowDown", "Tab", "Escape and focus restoration", "outside click", "focus leaving", "logout POST and CSRF", "website target", "theme switching"]
+  },
+  "screenshots": ["admin-header-menu.png", "admin-header-menu-dark.png", "admin-header-menu-mobile.png"]
+}

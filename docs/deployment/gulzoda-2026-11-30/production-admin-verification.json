@@ -1,0 +1,170 @@
+{
+  "checkedAt": "2026-11-30T16:26:33.542Z",
+  "base": "https://new.art-mokhitobon.uz",
+  "checks": [
+    {
+      "name": "Guest redirected to login",
+      "pass": true
+    },
+    {
+      "name": "Login CSS loaded",
+      "pass": true
+    },
+    {
+      "name": "Strong production admin login works",
+      "pass": true
+    },
+    {
+      "name": "Dashboard rendered",
+      "pass": true
+    },
+    {
+      "name": "Admin assets use HTTPS",
+      "pass": true
+    },
+    {
+      "name": "Dedicated secure session cookie",
+      "pass": true
+    },
+    {
+      "name": "Account dropdown works",
+      "pass": true
+    },
+    {
+      "name": "Escape closes account dropdown",
+      "pass": false
+    },
+    {
+      "name": "Admin section orders",
+      "pass": true
+    },
+    {
+      "name": "Admin section custom-orders",
+      "pass": true
+    },
+    {
+      "name": "Admin section customers",
+      "pass": true
+    },
+    {
+      "name": "Admin section feedback",
+      "pass": true
+    },
+    {
+      "name": "Admin section products",
+      "pass": true
+    },
+    {
+      "name": "Admin section categories",
+      "pass": true
+    },
+    {
+      "name": "Admin section portfolio-items",
+      "pass": true
+    },
+    {
+      "name": "Admin section banners",
+      "pass": true
+    },
+    {
+      "name": "Admin section atelier-settings",
+      "pass": true
+    },
+    {
+      "name": "Admin section gallery-settings",
+      "pass": true
+    },
+    {
+      "name": "Admin section craft-process",
+      "pass": true
+    },
+    {
+      "name": "Admin section craft-gallery",
+      "pass": true
+    },
+    {
+      "name": "Admin section order-steps",
+      "pass": true
+    },
+    {
+      "name": "Admin section custom-settings",
+      "pass": true
+    },
+    {
+      "name": "Admin section faq-settings",
+      "pass": true
+    },
+    {
+      "name": "Admin section footer-settings",
+      "pass": true
+    },
+    {
+      "name": "Admin section contact-settings",
+      "pass": true
+    },
+    {
+      "name": "Admin section delivery-settings",
+      "pass": true
+    },
+    {
+      "name": "Admin section users",
+      "pass": true
+    },
+    {
+      "name": "Admin section site-settings",
+      "pass": true
+    },
+    {
+      "name": "Admin section content-blocks",
+      "pass": true
+    },
+    {
+      "name": "Admin section notification-logs",
+      "pass": true
+    },
+    {
+      "name": "Admin section site-pages",
+      "pass": true
+    },
+    {
+      "name": "Simple banner title available",
+      "pass": true
+    },
+    {
+      "name": "Banner preview available",
+      "pass": true
+    },
+    {
+      "name": "No raw metadata field",
+      "pass": true
+    },
+    {
+      "name": "Mobile admin no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Mobile menu opens",
+      "pass": true
+    },
+    {
+      "name": "Mobile menu closes",
+      "pass": true
+    },
+    {
+      "name": "Logout works",
+      "pass": true
+    },
+    {
+      "name": "No JS errors",
+      "pass": true
+    },
+    {
+      "name": "No failed application responses",
+      "pass": true
+    }
+  ],
+  "pageErrors": [],
+  "failedResponses": [],
+  "passed": 39,
+  "failed": 1
+}

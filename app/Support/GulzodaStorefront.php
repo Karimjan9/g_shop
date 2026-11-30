@@ -95,7 +95,7 @@ class GulzodaStorefront
                     'delivery_available' => (bool) $product->delivery_available,
                     'can_order' => $madeToOrder || ($product->stock_status !== Product::STOCK_OUT && $product->stock_quantity > 0),
                     'demo' => $this->isSampleProduct($product),
-                    'external' => $product->sku === 'GZ-501' && $this->isSampleProduct($product),
+                    'external' => $this->isExternalReference($images[0]),
                 ];
             })->filter()->values()->all();
     }
@@ -112,7 +112,7 @@ class GulzodaStorefront
                 'id' => $slug,
                 'name' => $record?->translated('name', $locale) ?: ($category[$locale] ?? $category['name']),
                 'note' => $record?->translated('description', $locale) ?: ($category['notes'][$locale] ?? $category['note']),
-                'image' => $items->first()['images'][0] ?? $this->image($config['asset_path'].$category['image']),
+                'image' => $this->image($config['asset_path'].$category['image']) ?? $items->first()['images'][0] ?? null,
                 'count' => $items->count(),
             ];
         })->values()->all();
@@ -233,6 +233,7 @@ class GulzodaStorefront
                     'image' => $image,
                     'images' => collect([$image, ...(is_array($item->gallery) ? $item->gallery : [])])->map(fn ($path) => $this->image($path))->filter()->unique()->values()->all(),
                     'featured' => (bool) $item->is_featured,
+                    'external' => $this->isExternalReference($image),
                 ];
             })->filter()->values()->all();
 
@@ -305,6 +306,14 @@ class GulzodaStorefront
                 $contact[$field.'_url'] = null;
             }
         }
+        // A verified bot can be live while phone/address/social samples remain marked as demo.
+        $contact['telegram_is_bot'] = false;
+        $botUsername = config('gulzoda.telegram_bot_username', '');
+        if (empty($contact['telegram_url']) && is_string($botUsername) && preg_match('/\A[A-Za-z][A-Za-z0-9_]{4,31}\z/', $botUsername) && str_ends_with(strtolower($botUsername), 'bot')) {
+            $contact['telegram'] = '@'.$botUsername;
+            $contact['telegram_url'] = 'https://t.me/'.$botUsername;
+            $contact['telegram_is_bot'] = true;
+        }
         $contact['map'] = is_array($contact['map']) ? array_replace($config['contact']['map'], $contact['map']) : $config['contact']['map'];
         $validCoordinates = is_numeric($contact['map']['lat']) && is_numeric($contact['map']['lng']);
         if (! $validCoordinates) {
@@ -370,6 +379,17 @@ class GulzodaStorefront
     private function isSampleProduct(Product $product): bool
     {
         return preg_match('/^GZ-\d{3}$/', (string) $product->sku) === 1 && $product->slug === 'gulzoda-'.Str::lower($product->sku);
+    }
+
+    private function isExternalReference(string $image): bool
+    {
+        $references = [
+            ...array_column(config('gulzoda-collection.products', []), 'image'),
+            ...array_column(config('gulzoda-collection.portfolio', []), 'image'),
+            'aksessuar-gul-kashtali-xaltacha.jpg',
+        ];
+
+        return in_array($image, array_map(static fn (string $file): string => config('gulzoda.asset_path').$file, $references), true);
     }
 
     private function image(mixed $path): ?string

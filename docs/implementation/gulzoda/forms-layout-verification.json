@@ -2,12 +2,13 @@
   "date": "2026-11-30",
   "preview": "http://127.0.0.1:8016/",
   "purpose": "Separate checkout from public feedback and give each form a layout suited to its task.",
-  "section_sequence": ["bosh-sahifa", "atelye", "kashta-jarayoni", "ishlarimiz", "tanlanganlar", "katalog", "jarayon", "buyurtma", "maxsus-kashta", "savollar", "aloqa", "yetkazish", "mijoz-fikrlari"],
+  "section_sequence": ["bosh-sahifa", "atelye", "kashta-jarayoni", "ishlarimiz", "tanlanganlar", "katalog", "jarayon", "maxsus-kashta", "savollar", "aloqa", "buyurtma", "yetkazish", "mijoz-fikrlari"],
   "page_groups": 7,
   "checkout": {
     "layout": "Dedicated cart summary and grouped contact, delivery and order-note fields.",
     "modes": "Catalogue order, custom embroidery and consultation retain their existing request types. Custom fields are enabled only for custom orders; consultation shows contacts and an optional question.",
-    "summary": "Sticky on desktop; stacked on mobile. Custom and consultation modes show relevant inquiry guidance instead of the cart."
+    "summary": "Sticky on desktop; stacked on mobile. Custom and consultation modes show relevant inquiry guidance instead of the cart.",
+    "placement_followup": "Moved immediately before delivery at the user's request. Browser checks at 1440px and 390px confirm one checkout, direct checkout/delivery adjacency, reviews immediately above the footer, seven page groups, working consultation jump and focus, no horizontal overflow or JavaScript errors, and no business POSTs. Evidence: .codex/checkout-position/results.json."
   },
   "feedback": {
     "layout": "Testimonials and one compact feedback form are the last homepage section, immediately above the footer, as requested in the later placement update.",

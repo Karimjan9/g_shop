@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="480" viewBox="0 0 120 480" fill="none">
+  <title>Gulzoda — Zardo‘z hoshiya</title>
+  <desc>Ikki nozik oltin chiziq orasidagi romb va lola naqshlari, igna iziga o‘xshash mayda tikuvlar.</desc>
+  <defs>
+    <g id="diamond">
+      <path d="M60 0L84 34L60 68L36 34Z" stroke="#b18a47" stroke-width="1.1"/>
+      <path d="M60 7L79 34L60 61L41 34Z" stroke="#b18a47" stroke-opacity=".55" stroke-width=".75"/>
+      <path d="M60 15L72 34L60 53L48 34Z" fill="#800827" fill-opacity=".09" stroke="#800827" stroke-opacity=".48" stroke-width=".9"/>
+      <path d="M60 22L67 34L60 46L53 34Z" stroke="#b18a47" stroke-width="1"/>
+      <circle cx="60" cy="34" r="2.3" fill="#800827" fill-opacity=".62"/>
+      <path d="M44 18L47 16M48 12L51 10M69 10L72 12M73 16L76 18M76 50L73 52M72 56L69 58M51 58L48 56M47 52L44 50" stroke="#b18a47" stroke-opacity=".65" stroke-width=".8"/>
+    </g>
+    <g id="tulip">
+      <path d="M60 0V52M60 33C49 31 42 24 42 15C51 16 58 23 60 33ZM60 43C71 40 78 33 78 25C69 26 63 33 60 43Z" stroke="#b18a47" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M60 18C48 14 48 1 50-8L57-2L60-12L63-2L70-8C72 1 72 14 60 18Z" fill="#800827" fill-opacity=".53" stroke="#b18a47" stroke-width=".85"/>
+      <path d="M60 12V-5M54 4L56 11M66 4L64 11" stroke="#b18a47" stroke-width=".8"/>
+      <path d="M60 56L64 60L60 64L56 60Z" fill="#b18a47" fill-opacity=".68"/>
+    </g>
+    <g id="tile">
+      <use href="#diamond" transform="translate(0 12)"/>
+      <use href="#tulip" transform="translate(0 100)"/>
+      <use href="#diamond" transform="translate(0 172) scale(1 .7)"/>
+      <path d="M60 0V12M60 80V86M60 164V172M60 220V240" stroke="#b18a47" stroke-width="1"/>
+      <path d="M29 16L32 20M29 45L32 49M29 74L32 78M29 103L32 107M29 132L32 136M29 161L32 165M29 190L32 194M29 219L32 223M88 16L91 20M88 45L91 49M88 74L91 78M88 103L91 107M88 132L91 136M88 161L91 165M88 190L91 194M88 219L91 223" stroke="#b18a47" stroke-opacity=".7" stroke-width=".8"/>
+      <path d="M18 116L21 120L18 124L15 120ZM102 116L105 120L102 124L99 120Z" fill="#800827" fill-opacity=".38"/>
+    </g>
+  </defs>
+  <path d="M24 0V480M35 0V480M85 0V480M96 0V480" stroke="#b18a47" stroke-opacity=".62" stroke-width=".7"/>
+  <path d="M28 0V480M92 0V480" stroke="#b18a47" stroke-opacity=".3" stroke-width=".6" stroke-dasharray="1 5"/>
+  <use href="#tile"/>
+  <use href="#tile" transform="translate(0 240)"/>
+</svg>

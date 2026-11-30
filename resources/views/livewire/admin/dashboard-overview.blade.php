@@ -1,22 +1,21 @@
 <div class="admin-workspace" wire:poll.45s>
     <section class="admin-workspace-welcome" aria-labelledby="workspace-title">
         <div>
-            <p class="admin-workspace-eyebrow">Gulzoda atelyesi · Ish stoli</p>
-            <h1 id="workspace-title" class="admin-workspace-title">Bugungi ishlar</h1>
-            <p class="admin-workspace-muted">Buyurtmalarni ko‘rib chiqing, mahsulot qo‘shing va saytni yangilang.</p>
+            <p class="admin-workspace-eyebrow">Gulzoda atelyesi</p>
+            <h2 id="workspace-title" class="admin-workspace-title">Nimadan boshlaymiz?</h2>
+            <p class="admin-workspace-muted">Kerakli ishni tanlang. Har bir bo‘limda ma’lumotni o‘zgartirib, saqlashingiz mumkin.</p>
         </div>
         <time class="admin-workspace-date" datetime="{{ now()->toDateString() }}">{{ now()->format('d.m.Y') }}</time>
     </section>
 
-    <nav class="admin-workspace-actions" aria-label="Tezkor amallar">
-        <a href="{{ route('admin.resources.create', ['resource' => 'products'], false) }}" class="admin-workspace-action is-primary"><span aria-hidden="true">＋</span> Mahsulot qo‘shish</a>
-        <a href="{{ route('admin.resources.index', ['resource' => 'orders', 'status' => 'new'], false) }}" class="admin-workspace-action">Yangi buyurtmalar</a>
-        <a href="{{ route('admin.resources.index', ['resource' => 'custom-orders', 'status' => 'new'], false) }}" class="admin-workspace-action">Kashta so‘rovlari</a>
-        <a href="{{ route('home', [], false) }}" target="_blank" rel="noopener" class="admin-workspace-action">Saytni ko‘rish <span aria-hidden="true">↗</span></a>
+    <nav class="admin-start-actions" aria-label="Asosiy ishlar">
+        <a href="{{ route('admin.resources.create', ['resource' => 'products'], false) }}" class="admin-start-action is-primary"><span class="admin-editor-icon"><x-admin.nav-icon name="products" /></span><span><strong>Mahsulot qo‘shish</strong><span>Nomi, surati va narxini kiriting.</span></span><span class="admin-editor-arrow" aria-hidden="true">→</span></a>
+        <a href="{{ route('admin.resources.index', ['resource' => 'orders'], false) }}" class="admin-start-action"><span class="admin-editor-icon"><x-admin.nav-icon name="orders" /></span><span><strong>Buyurtmalarni ko‘rish</strong><span>Mijoz va buyurtma holatini ko‘ring.</span></span><span class="admin-editor-arrow" aria-hidden="true">→</span></a>
+        <a href="{{ route('admin.site-pages', [], false) }}" class="admin-start-action"><span class="admin-editor-icon"><x-admin.nav-icon name="nav-pages" /></span><span><strong>Saytni tahrirlash</strong><span>Matn, surat va aloqalarni yangilang.</span></span><span class="admin-editor-arrow" aria-hidden="true">→</span></a>
     </nav>
 
     <section aria-labelledby="attention-title">
-        <h2 id="attention-title" class="admin-workspace-section-title">E’tibor kutilmoqda</h2>
+        <h2 id="attention-title" class="admin-workspace-section-title">Ko‘rib chiqish kerak</h2>
         <div class="admin-workspace-attention-grid">
             <article class="admin-workspace-attention {{ $newOrdersCount === 0 ? 'is-clear' : '' }}" data-attention="orders">
                 <a href="{{ route('admin.resources.index', ['resource' => 'orders', 'status' => 'new'], false) }}" class="admin-workspace-attention-link">
@@ -43,16 +42,6 @@
                 </a>
             </article>
         </div>
-    </section>
-
-    <section class="admin-workspace-stats" aria-label="Asosiy ko‘rsatkichlar">
-        @foreach ($statCards as $card)
-            <article class="admin-workspace-stat">
-                <p>{{ $card['label'] }}</p>
-                <p class="admin-workspace-stat-value">{{ $card['value'] }}</p>
-                <p class="admin-workspace-stat-hint">{{ $card['hint'] }}</p>
-            </article>
-        @endforeach
     </section>
 
     <div class="admin-workspace-columns">
@@ -83,23 +72,6 @@
         </section>
 
         <aside class="admin-workspace-aside">
-            <section class="admin-workspace-panel" aria-labelledby="selected-products-title">
-                <div class="admin-workspace-panel-header"><h2 id="selected-products-title" class="admin-workspace-panel-title">Saralangan mahsulotlar</h2><a class="admin-workspace-inline-link" href="{{ route('admin.resources.index', ['resource' => 'products'], false) }}">Katalog →</a></div>
-                @if ($selectedProducts->isNotEmpty())
-                    <div class="admin-workspace-product-list">
-                        @foreach ($selectedProducts as $product)
-                            @php($image = \App\Support\UploadedMedia::url($product->main_image))
-                            <a class="admin-workspace-product" href="{{ route('admin.resources.edit', ['resource' => 'products', 'record' => $product->id], false) }}" aria-label="{{ $product->name }} — tahrirlash">
-                                @if ($image)<img src="{{ $image }}" alt="" class="admin-workspace-thumbnail" width="64" height="72" loading="lazy">@else<span class="admin-workspace-thumbnail is-placeholder" aria-hidden="true">G</span>@endif
-                                <span class="admin-workspace-product-copy"><strong class="admin-workspace-product-name">{{ $product->name }}</strong><span class="admin-workspace-product-meta">{{ number_format((float) $product->price, 0, '.', ' ') }} so‘m</span>@if ($product->sku)<small class="admin-workspace-muted">{{ $product->sku }}</small>@endif</span>
-                                <span aria-hidden="true">→</span>
-                            </a>
-                        @endforeach
-                    </div>
-                @else
-                    <div class="admin-workspace-empty"><p>Saralangan mahsulot hali yo‘q.</p><p class="admin-workspace-muted">Katalogdagi mahsulotni ochib, saralangan deb belgilang.</p><a class="admin-workspace-inline-link" href="{{ route('admin.resources.create', ['resource' => 'products'], false) }}">Mahsulot qo‘shish →</a></div>
-                @endif
-            </section>
             <section class="admin-workspace-panel" aria-labelledby="custom-requests-title">
                 <div class="admin-workspace-panel-header"><h2 id="custom-requests-title" class="admin-workspace-panel-title">Ishdagi kashta so‘rovlari</h2><a class="admin-workspace-inline-link" href="{{ route('admin.resources.index', ['resource' => 'custom-orders'], false) }}">Barchasi →</a></div>
                 @if ($customOrders->isNotEmpty())
@@ -118,6 +90,15 @@
         </aside>
     </div>
 
+    <details class="admin-overview-more" wire:ignore.self>
+        <summary>Hisobotlar va saralangan mahsulotlar <span aria-hidden="true">⌄</span></summary>
+        <div class="admin-overview-more-content">
+            <section class="admin-workspace-stats" aria-label="Asosiy ko‘rsatkichlar">
+                @foreach ($statCards as $card)
+                    <article class="admin-workspace-stat"><p>{{ $card['label'] }}</p><p class="admin-workspace-stat-value">{{ $card['value'] }}</p><p class="admin-workspace-stat-hint">{{ $card['hint'] }}</p></article>
+                @endforeach
+            </section>
+            @include('admin.dashboard.selected-products')
     <section class="admin-workspace-panel" aria-labelledby="order-statuses-title">
         <div class="admin-workspace-panel-header"><h2 id="order-statuses-title" class="admin-workspace-panel-title">Buyurtmalar holati</h2><p class="admin-workspace-muted">Barcha buyurtmalar bo‘yicha</p></div>
         <div class="admin-workspace-status-grid">
@@ -129,4 +110,6 @@
             @endforeach
         </div>
     </section>
+        </div>
+    </details>
 </div>

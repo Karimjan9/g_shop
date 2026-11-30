@@ -1,0 +1,27 @@
+{
+  "verified_at": "2026-11-30T16:33:48+00:00",
+  "environment": "production",
+  "debug": false,
+  "url": "https://new.art-mokhitobon.uz",
+  "database": "gulzoda_shop",
+  "counts": {
+    "products": 23,
+    "categories": 5,
+    "portfolio_items": 6,
+    "content_blocks": 11,
+    "users": 1,
+    "orders": 0,
+    "custom_orders": 0,
+    "feedback": 0
+  },
+  "runtime_sha256": {
+    "config/gulzoda.php": "5453e8a07fbe5fc290cd546deab1b2bf96cf4195fcfb4b16a6e913cc7cd2b843",
+    "app/Support/GulzodaStorefront.php": "5faea07d68d7d75e6186b915805a08bace8fc45acf3576623537caa326f5a489",
+    "public/storefront/gulzoda.js": "a9f4f7b256a82d83b5e24415824ea0f377c069b44f89542b84a179b697616b7a"
+  },
+  "session_cookie": "gulzoda_shop_session",
+  "secure_session": true,
+  "private_storage_permissions": "700",
+  "telegram_username": "gulzoda_shop_bot",
+  "patched_files_match_local": true
+}

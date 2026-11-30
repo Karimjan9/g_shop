@@ -1,0 +1,157 @@
+{
+    "downloaded_at":  "2026-11-30",
+    "purpose":  "Local Gulzoda navigation design previews",
+    "provider":  "Google Fonts official font delivery and google/fonts official repository",
+    "stylesheet_source":  "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600\u0026family=Forum\u0026family=Marck+Script\u0026display=swap",
+    "modified":  false,
+    "notes":  [
+                  "Original WOFF2 subsets downloaded without conversion or alteration.",
+                  "Latin subsets include curly quotation marks U+2018/U+2019 and modifier letters U+02BB/U+02BC used in Uzbek Latin spelling.",
+                  "Cyrillic subsets cover Russian navigation text; Cormorant Garamond and Forum also include official Cyrillic extended subsets.",
+                  "Marck Script has no separate Cyrillic extended subset in the official stylesheet; unprovided characters use the CSS fallback family.",
+                  "Only fonts.css rewrites download URLs to local relative paths. Font binaries and license files retain their original bytes."
+              ],
+    "licenses":  [
+                     {
+                         "family_directory":  "cormorantgaramond",
+                         "license":  "SIL Open Font License 1.1",
+                         "file":  "OFL-cormorantgaramond.txt",
+                         "source":  "https://raw.githubusercontent.com/google/fonts/main/ofl/cormorantgaramond/OFL.txt"
+                     },
+                     {
+                         "family_directory":  "forum",
+                         "license":  "SIL Open Font License 1.1",
+                         "file":  "OFL-forum.txt",
+                         "source":  "https://raw.githubusercontent.com/google/fonts/main/ofl/forum/OFL.txt"
+                     },
+                     {
+                         "family_directory":  "marckscript",
+                         "license":  "SIL Open Font License 1.1",
+                         "file":  "OFL-marckscript.txt",
+                         "source":  "https://raw.githubusercontent.com/google/fonts/main/ofl/marckscript/OFL.txt"
+                     }
+                 ],
+    "files":  [
+                  {
+                      "file":  "cormorant-garamond-600-italic-cyrillic-ext.woff2",
+                      "family":  "Cormorant Garamond",
+                      "weight":  600,
+                      "style":  "italic",
+                      "subset":  "cyrillic-ext",
+                      "unicode_range":  "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F",
+                      "source":  "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd5LDf-hdM8Efs.woff2",
+                      "bytes":  14940,
+                      "sha256":  "a4be182ad5c9fdfa821ac1be04111a8651ba55956529e22300146315fa5d2699"
+                  },
+                  {
+                      "file":  "cormorant-garamond-600-italic-cyrillic.woff2",
+                      "family":  "Cormorant Garamond",
+                      "weight":  600,
+                      "style":  "italic",
+                      "subset":  "cyrillic",
+                      "unicode_range":  "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116",
+                      "source":  "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd5LDf-jNM8Efs.woff2",
+                      "bytes":  12868,
+                      "sha256":  "cb92ea139b34821f3145ff5735ef3ffcfb3070125fa75c73fbd993c7e9a861cb"
+                  },
+                  {
+                      "file":  "cormorant-garamond-600-italic-latin.woff2",
+                      "family":  "Cormorant Garamond",
+                      "weight":  600,
+                      "style":  "italic",
+                      "subset":  "latin",
+                      "unicode_range":  "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+                      "source":  "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd5LDf-iNM8.woff2",
+                      "bytes":  23784,
+                      "sha256":  "0b6719b25266b8f7f0b48e84eb8094db8d243c5b089a5fa48d350bc93f57127b"
+                  },
+                  {
+                      "file":  "cormorant-garamond-600-normal-cyrillic-ext.woff2",
+                      "family":  "Cormorant Garamond",
+                      "weight":  600,
+                      "style":  "normal",
+                      "subset":  "cyrillic-ext",
+                      "unicode_range":  "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F",
+                      "source":  "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_iE9KnnOiss4.woff2",
+                      "bytes":  14184,
+                      "sha256":  "c7e2b743c908a6ce81639cff1d0847f2c8b3d7d7a3ae10cbfa34eb31c1a2b26d"
+                  },
+                  {
+                      "file":  "cormorant-garamond-600-normal-cyrillic.woff2",
+                      "family":  "Cormorant Garamond",
+                      "weight":  600,
+                      "style":  "normal",
+                      "subset":  "cyrillic",
+                      "unicode_range":  "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116",
+                      "source":  "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_iE9KnDOiss4.woff2",
+                      "bytes":  13016,
+                      "sha256":  "012bad3c47fada69f033bab125a60357379d69080ecfd37282e636f8390c6bf9"
+                  },
+                  {
+                      "file":  "cormorant-garamond-600-normal-latin.woff2",
+                      "family":  "Cormorant Garamond",
+                      "weight":  600,
+                      "style":  "normal",
+                      "subset":  "latin",
+                      "unicode_range":  "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+                      "source":  "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_iE9KnTOig.woff2",
+                      "bytes":  23396,
+                      "sha256":  "ae062b6d5ae308e7edf61b28b07b9984bbb6e961b1f34d9b2c2f4389c33f21ea"
+                  },
+                  {
+                      "file":  "forum-400-normal-cyrillic-ext.woff2",
+                      "family":  "Forum",
+                      "weight":  400,
+                      "style":  "normal",
+                      "subset":  "cyrillic-ext",
+                      "unicode_range":  "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F",
+                      "source":  "https://fonts.gstatic.com/s/forum/v19/6aey4Ky-Vb8Ew8IcOpIq3g.woff2",
+                      "bytes":  15036,
+                      "sha256":  "489e57c9f0b467c2a1aed6a293a0a4225ab51fb6da7b0d82d4119a3fa6bcb186"
+                  },
+                  {
+                      "file":  "forum-400-normal-cyrillic.woff2",
+                      "family":  "Forum",
+                      "weight":  400,
+                      "style":  "normal",
+                      "subset":  "cyrillic",
+                      "unicode_range":  "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116",
+                      "source":  "https://fonts.gstatic.com/s/forum/v19/6aey4Ky-Vb8Ew8IVOpIq3g.woff2",
+                      "bytes":  16528,
+                      "sha256":  "d3440e242c8a3edd35c4a5190bd2754ff99a4cd140a1f7a8d166d9279dcd78f6"
+                  },
+                  {
+                      "file":  "forum-400-normal-latin.woff2",
+                      "family":  "Forum",
+                      "weight":  400,
+                      "style":  "normal",
+                      "subset":  "latin",
+                      "unicode_range":  "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+                      "source":  "https://fonts.gstatic.com/s/forum/v19/6aey4Ky-Vb8Ew8IROpI.woff2",
+                      "bytes":  23820,
+                      "sha256":  "21eb0ef1c5f416bd7837e9bcf5c0ba1b026a9d56e5aed213871957ff442cae1d"
+                  },
+                  {
+                      "file":  "marck-script-400-normal-cyrillic.woff2",
+                      "family":  "Marck Script",
+                      "weight":  400,
+                      "style":  "normal",
+                      "subset":  "cyrillic",
+                      "unicode_range":  "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116",
+                      "source":  "https://fonts.gstatic.com/s/marckscript/v22/nwpTtK2oNgBA3Or78gapdwuyzCg_WMM.woff2",
+                      "bytes":  10528,
+                      "sha256":  "457f5ae9dd211fb276e605a4ce3ecb35cbe1aee8bb1a54698c81d7834873ed06"
+                  },
+                  {
+                      "file":  "marck-script-400-normal-latin.woff2",
+                      "family":  "Marck Script",
+                      "weight":  400,
+                      "style":  "normal",
+                      "subset":  "latin",
+                      "unicode_range":  "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+                      "source":  "https://fonts.gstatic.com/s/marckscript/v22/nwpTtK2oNgBA3Or78gapdwuyyCg_.woff2",
+                      "bytes":  13352,
+                      "sha256":  "b32acf77642711e18c14d57aabeefa02ee25664a7f40929ee5f72396557b6e76"
+                  }
+              ]
+}

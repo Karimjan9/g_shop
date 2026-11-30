@@ -1,0 +1,2245 @@
+{
+  "date": "2026-11-30",
+  "status": "Kashta yorlig‘i approved and enabled on the default homepage.",
+  "comparison": "http://127.0.0.1:8016/design/gulzoda/ikonkalar/",
+  "concepts": [
+    {
+      "key": "ip",
+      "name": "Oltin ip",
+      "url": "http://127.0.0.1:8016/?ikonka=ip",
+      "details": "Fine double gold thread ring; needle-handle magnifier, thread heart, floral tote."
+    },
+    {
+      "key": "chok",
+      "name": "Kashta yorlig‘i",
+      "url": "http://127.0.0.1:8016/?ikonka=chok",
+      "details": "Cream fabric labels, stitched edges, filled wine heart, stitched tote."
+    },
+    {
+      "key": "meros",
+      "name": "Meros nishoni",
+      "url": "http://127.0.0.1:8016/?ikonka=meros",
+      "details": "Wine floral medallions, gold floral glyphs and gold counter badge."
+    }
+  ],
+  "implementation": {
+    "originalVectors": "public/storefront/icon-concepts-art.js",
+    "styles": "public/storefront/icon-concepts.css",
+    "module": "public/storefront/icon-concepts-preview.js",
+    "gallery": "public/design/gulzoda/ikonkalar/",
+    "meaning": [
+      "search",
+      "saved",
+      "cart"
+    ],
+    "glyphSize": 32,
+    "minTargetSize": 44,
+    "defaultUnchanged": false,
+    "selectionPersisted": false,
+    "originalNativeButtonNodesPreserved": true,
+    "realCountersPreserved": true,
+    "mobileSearchRulePreserved": true,
+    "externalAssets": [],
+    "galleryBadge3": "Explicit visual sample; live storefront counters use real browser cart/favorites.",
+    "directActions": "Whitelisted belgi=search|saved|cart invokes existing frontend action.",
+    "combinedPreview": "menyu and naqsh remain active; their older preview toolbars hide to avoid collision.",
+    "approvedDefault": "chok"
+  },
+  "initialPreviewValidation": {
+    "main": {
+      "passed": 72,
+      "failed": 0,
+      "widths": [
+        1440,
+        1024,
+        390,
+        320
+      ],
+      "combinedWidths": [
+        1440,
+        1024,
+        320
+      ],
+      "locales": [
+        "uz",
+        "ru",
+        "en"
+      ],
+      "errors": [],
+      "failedHttp": [],
+      "businessRequests": [],
+      "checks": [
+        {
+          "name": "ip 1440: three native buttons decorated and accessible",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 1088.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 1137.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 1186.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "ip 1440: no overflow or action overlap",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 1088.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 1137.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 1186.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 428.09375,
+              "y": 43.5,
+              "w": 474.140625,
+              "h": 17,
+              "visible": true
+            },
+            "actions": {
+              "x": 1088.328125,
+              "y": 30,
+              "w": 251.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 100,
+              "y": 4,
+              "w": 142,
+              "h": 96,
+              "visible": true
+            },
+            "body": "ip"
+          }
+        },
+        {
+          "name": "ip 1440: visible targets >=44 and mobile search stays hidden",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 1088.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 1137.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 1186.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "ip 1024: three native buttons decorated and accessible",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 752.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 801.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 850.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "ip 1024: no overflow or action overlap",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 752.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 801.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 850.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 255.671875,
+              "y": 44.5,
+              "w": 388,
+              "h": 15,
+              "visible": true
+            },
+            "actions": {
+              "x": 752.328125,
+              "y": 30,
+              "w": 251.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 20,
+              "y": 4,
+              "w": 127,
+              "h": 96,
+              "visible": true
+            },
+            "body": "ip"
+          }
+        },
+        {
+          "name": "ip 1024: visible targets >=44 and mobile search stays hidden",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 752.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 801.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 850.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "ip 390: three native buttons decorated and accessible",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 187.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 233.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "ip 390: no overflow or action overlap",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0,
+                "visible": false,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 187.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 233.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false
+            },
+            "actions": {
+              "x": 187.328125,
+              "y": 17.5,
+              "w": 186.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 16,
+              "y": 3.5,
+              "w": 72,
+              "h": 72,
+              "visible": true
+            },
+            "body": "ip"
+          }
+        },
+        {
+          "name": "ip 390: visible targets >=44 and mobile search stays hidden",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 187.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 233.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "ip 320: three native buttons decorated and accessible",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 117.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 163.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "ip 320: no overflow or action overlap",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0,
+                "visible": false,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 117.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 163.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false
+            },
+            "actions": {
+              "x": 117.328125,
+              "y": 17.5,
+              "w": 186.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 16,
+              "y": 3.5,
+              "w": 72,
+              "h": 72,
+              "visible": true
+            },
+            "body": "ip"
+          }
+        },
+        {
+          "name": "ip 320: visible targets >=44 and mobile search stays hidden",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 117.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 163.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "chok 1440: three native buttons decorated and accessible",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 1088.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 1137.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 1186.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "chok 1440: no overflow or action overlap",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 1088.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 1137.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 1186.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 428.09375,
+              "y": 43.5,
+              "w": 474.140625,
+              "h": 17,
+              "visible": true
+            },
+            "actions": {
+              "x": 1088.328125,
+              "y": 30,
+              "w": 251.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 100,
+              "y": 4,
+              "w": 142,
+              "h": 96,
+              "visible": true
+            },
+            "body": "chok"
+          }
+        },
+        {
+          "name": "chok 1440: visible targets >=44 and mobile search stays hidden",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 1088.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 1137.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 1186.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "chok 1024: three native buttons decorated and accessible",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 752.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 801.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 850.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "chok 1024: no overflow or action overlap",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 752.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 801.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 850.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 255.671875,
+              "y": 44.5,
+              "w": 388,
+              "h": 15,
+              "visible": true
+            },
+            "actions": {
+              "x": 752.328125,
+              "y": 30,
+              "w": 251.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 20,
+              "y": 4,
+              "w": 127,
+              "h": 96,
+              "visible": true
+            },
+            "body": "chok"
+          }
+        },
+        {
+          "name": "chok 1024: visible targets >=44 and mobile search stays hidden",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 752.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 801.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 850.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "chok 390: three native buttons decorated and accessible",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 187.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 233.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "chok 390: no overflow or action overlap",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0,
+                "visible": false,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 187.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 233.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false
+            },
+            "actions": {
+              "x": 187.328125,
+              "y": 17.5,
+              "w": 186.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 16,
+              "y": 3.5,
+              "w": 72,
+              "h": 72,
+              "visible": true
+            },
+            "body": "chok"
+          }
+        },
+        {
+          "name": "chok 390: visible targets >=44 and mobile search stays hidden",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 187.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 233.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "chok 320: three native buttons decorated and accessible",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 117.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 163.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "chok 320: no overflow or action overlap",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0,
+                "visible": false,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 117.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 163.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false
+            },
+            "actions": {
+              "x": 117.328125,
+              "y": 17.5,
+              "w": 186.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 16,
+              "y": 3.5,
+              "w": 72,
+              "h": 72,
+              "visible": true
+            },
+            "body": "chok"
+          }
+        },
+        {
+          "name": "chok 320: visible targets >=44 and mobile search stays hidden",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 117.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 163.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "meros 1440: three native buttons decorated and accessible",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 1088.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 1137.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 1186.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "meros 1440: no overflow or action overlap",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 1088.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 1137.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 1186.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 428.09375,
+              "y": 43.5,
+              "w": 474.140625,
+              "h": 17,
+              "visible": true
+            },
+            "actions": {
+              "x": 1088.328125,
+              "y": 30,
+              "w": 251.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 100,
+              "y": 4,
+              "w": 142,
+              "h": 96,
+              "visible": true
+            },
+            "body": "meros"
+          }
+        },
+        {
+          "name": "meros 1440: visible targets >=44 and mobile search stays hidden",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 1088.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 1137.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 1186.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "meros 1024: three native buttons decorated and accessible",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 752.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 801.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 850.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "meros 1024: no overflow or action overlap",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 752.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 801.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 850.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 255.671875,
+              "y": 44.5,
+              "w": 388,
+              "h": 15,
+              "visible": true
+            },
+            "actions": {
+              "x": 752.328125,
+              "y": 30,
+              "w": 251.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 20,
+              "y": 4,
+              "w": 127,
+              "h": 96,
+              "visible": true
+            },
+            "body": "meros"
+          }
+        },
+        {
+          "name": "meros 1024: visible targets >=44 and mobile search stays hidden",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 752.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 801.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 850.328125,
+              "y": 30,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "meros 390: three native buttons decorated and accessible",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 187.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 233.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "meros 390: no overflow or action overlap",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0,
+                "visible": false,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 187.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 233.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false
+            },
+            "actions": {
+              "x": 187.328125,
+              "y": 17.5,
+              "w": 186.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 16,
+              "y": 3.5,
+              "w": 72,
+              "h": 72,
+              "visible": true
+            },
+            "body": "meros"
+          }
+        },
+        {
+          "name": "meros 390: visible targets >=44 and mobile search stays hidden",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 187.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 233.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "meros 320: three native buttons decorated and accessible",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 117.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 163.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "meros 320: no overflow or action overlap",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0,
+                "visible": false,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 117.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 163.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false
+            },
+            "actions": {
+              "x": 117.328125,
+              "y": 17.5,
+              "w": 186.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 16,
+              "y": 3.5,
+              "w": 72,
+              "h": 72,
+              "visible": true
+            },
+            "body": "meros"
+          }
+        },
+        {
+          "name": "meros 320: visible targets >=44 and mobile search stays hidden",
+          "passed": true,
+          "detail": [
+            {
+              "role": "search",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false,
+              "label": "Mahsulot qidirish"
+            },
+            {
+              "role": "saved",
+              "x": 117.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Saqlanganlar"
+            },
+            {
+              "role": "cart",
+              "x": 163.328125,
+              "y": 17.5,
+              "w": 44,
+              "h": 44,
+              "visible": true,
+              "label": "Savat"
+            }
+          ]
+        },
+        {
+          "name": "combined 1440: layout fits",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 1088.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 1137.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 1186.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 266,
+              "y": 18,
+              "w": 798.328125,
+              "h": 68,
+              "visible": true
+            },
+            "actions": {
+              "x": 1088.328125,
+              "y": 30,
+              "w": 251.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 100,
+              "y": 4,
+              "w": 142,
+              "h": 96,
+              "visible": true
+            },
+            "body": "chok"
+          }
+        },
+        {
+          "name": "combined 1440: original two toolbars hidden, all skins retained",
+          "passed": true
+        },
+        {
+          "name": "combined 1024: layout fits",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 752.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 801.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 850.328125,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 153,
+              "y": 19.109375,
+              "w": 581.328125,
+              "h": 65.78125,
+              "visible": true
+            },
+            "actions": {
+              "x": 752.328125,
+              "y": 30,
+              "w": 251.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 20,
+              "y": 4,
+              "w": 115,
+              "h": 96,
+              "visible": true
+            },
+            "body": "chok"
+          }
+        },
+        {
+          "name": "combined 1024: original two toolbars hidden, all skins retained",
+          "passed": true
+        },
+        {
+          "name": "combined 320: layout fits",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0,
+                "visible": false,
+                "label": "Mahsulot qidirish"
+              },
+              {
+                "role": "saved",
+                "x": 117.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saqlanganlar"
+              },
+              {
+                "role": "cart",
+                "x": 163.328125,
+                "y": 17.5,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Savat"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "visible": false
+            },
+            "actions": {
+              "x": 117.328125,
+              "y": 17.5,
+              "w": 186.671875,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 16,
+              "y": 3.5,
+              "w": 72,
+              "h": 72,
+              "visible": true
+            },
+            "body": "chok"
+          }
+        },
+        {
+          "name": "combined 320: original two toolbars hidden, all skins retained",
+          "passed": true
+        },
+        {
+          "name": "ip: empty live cart/favorite badges hidden",
+          "passed": true
+        },
+        {
+          "name": "ip: search focuses real catalog input",
+          "passed": true
+        },
+        {
+          "name": "ip: favorite icon shows real count",
+          "passed": true
+        },
+        {
+          "name": "ip: saved icon toggles actual catalog filter",
+          "passed": true
+        },
+        {
+          "name": "ip: cart icon opens real cart dialog",
+          "passed": true
+        },
+        {
+          "name": "chok: empty live cart/favorite badges hidden",
+          "passed": true
+        },
+        {
+          "name": "chok: search focuses real catalog input",
+          "passed": true
+        },
+        {
+          "name": "chok: favorite icon shows real count",
+          "passed": true
+        },
+        {
+          "name": "chok: saved icon toggles actual catalog filter",
+          "passed": true
+        },
+        {
+          "name": "chok: cart icon opens real cart dialog",
+          "passed": true
+        },
+        {
+          "name": "meros: empty live cart/favorite badges hidden",
+          "passed": true
+        },
+        {
+          "name": "meros: search focuses real catalog input",
+          "passed": true
+        },
+        {
+          "name": "meros: favorite icon shows real count",
+          "passed": true
+        },
+        {
+          "name": "meros: saved icon toggles actual catalog filter",
+          "passed": true
+        },
+        {
+          "name": "meros: cart icon opens real cart dialog",
+          "passed": true
+        },
+        {
+          "name": "real configurable product added and live cart count 1",
+          "passed": true,
+          "detail": "[{\"id\":\"16\",\"qty\":1,\"options\":{\"color\":\"ivory\",\"material\":\"cotton\",\"method\":\"hand\",\"size\":\"s\"}}]"
+        },
+        {
+          "name": "preview switch preserves native button identity, configured cart and scroll",
+          "passed": true
+        },
+        {
+          "name": "preview switch updates URL and pressed selector",
+          "passed": true
+        },
+        {
+          "name": "ru: labels and title stay localized",
+          "passed": true
+        },
+        {
+          "name": "ru: header remains aligned",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 1086.765625,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Поиск изделий"
+              },
+              {
+                "role": "saved",
+                "x": 1135.765625,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Избранное"
+              },
+              {
+                "role": "cart",
+                "x": 1184.765625,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Корзина"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 334.3125,
+              "y": 43.5,
+              "w": 660.140625,
+              "h": 17,
+              "visible": true
+            },
+            "actions": {
+              "x": 1086.765625,
+              "y": 30,
+              "w": 253.234375,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 100,
+              "y": 4,
+              "w": 142,
+              "h": 96,
+              "visible": true
+            },
+            "body": "meros"
+          }
+        },
+        {
+          "name": "en: labels and title stay localized",
+          "passed": true
+        },
+        {
+          "name": "en: header remains aligned",
+          "passed": true,
+          "detail": {
+            "overflow": 0,
+            "targets": [
+              {
+                "role": "search",
+                "x": 1087.546875,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Search products"
+              },
+              {
+                "role": "saved",
+                "x": 1136.546875,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Saved"
+              },
+              {
+                "role": "cart",
+                "x": 1185.546875,
+                "y": 30,
+                "w": 44,
+                "h": 44,
+                "visible": true,
+                "label": "Cart"
+              }
+            ],
+            "overlaps": false,
+            "nav": {
+              "x": 392.4375,
+              "y": 43.5,
+              "w": 544.6875,
+              "h": 17,
+              "visible": true
+            },
+            "actions": {
+              "x": 1087.546875,
+              "y": 30,
+              "w": 252.453125,
+              "h": 44,
+              "visible": true
+            },
+            "brand": {
+              "x": 100,
+              "y": 4,
+              "w": 142,
+              "h": 96,
+              "visible": true
+            },
+            "body": "meros"
+          }
+        },
+        {
+          "name": "direct comparison search: opens actual action",
+          "passed": true
+        },
+        {
+          "name": "direct comparison saved: opens actual action",
+          "passed": true
+        },
+        {
+          "name": "direct comparison cart: opens actual action",
+          "passed": true
+        },
+        {
+          "name": "/: default icon DOM and no toolbar remain",
+          "passed": true
+        },
+        {
+          "name": "/?ikonka=wrong: default icon DOM and no toolbar remain",
+          "passed": true
+        },
+        {
+          "name": "no browser JavaScript errors",
+          "passed": true,
+          "detail": []
+        },
+        {
+          "name": "no failed local HTTP assets",
+          "passed": true,
+          "detail": []
+        },
+        {
+          "name": "no business POST requests",
+          "passed": true,
+          "detail": []
+        }
+      ]
+    },
+    "gallery": {
+      "passed": 42,
+      "total": 42,
+      "widths": [
+        1440,
+        1024,
+        390,
+        320
+      ]
+    },
+    "visualInspection": [
+      "comparison.png",
+      "mobile-comparison.png",
+      "ip-header.png",
+      "chok-header.png",
+      "meros-header.png",
+      "chok-mobile-header.png"
+    ],
+    "backendChanged": false,
+    "deployed": false
+  },
+  "selectedVariant": "chok",
+  "approvedDate": "2026-11-30",
+  "defaultUrl": "http://127.0.0.1:8016/",
+  "selectedValidation": {
+    "passed": 20,
+    "failed": 0,
+    "checks": [
+      {
+        "name": "1440: permanent three icons accessible and fit header",
+        "passed": true,
+        "detail": {
+          "skin": "chok",
+          "overflow": 0,
+          "overlap": false,
+          "navOverlap": false,
+          "icons": [
+            {
+              "role": "search",
+              "label": "Mahsulot qidirish",
+              "title": "Mahsulot qidirish",
+              "visible": true,
+              "w": 44,
+              "h": 44
+            },
+            {
+              "role": "saved",
+              "label": "Saqlanganlar",
+              "title": "Saqlanganlar",
+              "visible": true,
+              "w": 44,
+              "h": 44
+            },
+            {
+              "role": "cart",
+              "label": "Savat",
+              "title": "Savat",
+              "visible": true,
+              "w": 44,
+              "h": 44
+            }
+          ]
+        }
+      },
+      {
+        "name": "1024: permanent three icons accessible and fit header",
+        "passed": true,
+        "detail": {
+          "skin": "chok",
+          "overflow": 0,
+          "overlap": false,
+          "navOverlap": false,
+          "icons": [
+            {
+              "role": "search",
+              "label": "Mahsulot qidirish",
+              "title": "Mahsulot qidirish",
+              "visible": true,
+              "w": 44,
+              "h": 44
+            },
+            {
+              "role": "saved",
+              "label": "Saqlanganlar",
+              "title": "Saqlanganlar",
+              "visible": true,
+              "w": 44,
+              "h": 44
+            },
+            {
+              "role": "cart",
+              "label": "Savat",
+              "title": "Savat",
+              "visible": true,
+              "w": 44,
+              "h": 44
+            }
+          ]
+        }
+      },
+      {
+        "name": "390: permanent three icons accessible and fit header",
+        "passed": true,
+        "detail": {
+          "skin": "chok",
+          "overflow": 0,
+          "overlap": false,
+          "navOverlap": false,
+          "icons": [
+            {
+              "role": "search",
+              "label": "Mahsulot qidirish",
+              "title": "Mahsulot qidirish",
+              "visible": false,
+              "w": 0,
+              "h": 0
+            },
+            {
+              "role": "saved",
+              "label": "Saqlanganlar",
+              "title": "Saqlanganlar",
+              "visible": true,
+              "w": 44,
+              "h": 44
+            },
+            {
+              "role": "cart",
+              "label": "Savat",
+              "title": "Savat",
+              "visible": true,
+              "w": 44,
+              "h": 44
+            }
+          ]
+        }
+      },
+      {
+        "name": "320: permanent three icons accessible and fit header",
+        "passed": true,
+        "detail": {
+          "skin": "chok",
+          "overflow": 0,
+          "overlap": false,
+          "navOverlap": false,
+          "icons": [
+            {
+              "role": "search",
+              "label": "Mahsulot qidirish",
+              "title": "Mahsulot qidirish",
+              "visible": false,
+              "w": 0,
+              "h": 0
+            },
+            {
+              "role": "saved",
+              "label": "Saqlanganlar",
+              "title": "Saqlanganlar",
+              "visible": true,
+              "w": 44,
+              "h": 44
+            },
+            {
+              "role": "cart",
+              "label": "Savat",
+              "title": "Savat",
+              "visible": true,
+              "w": 44,
+              "h": 44
+            }
+          ]
+        }
+      },
+      {
+        "name": "Default icons need no query rewrite or preview controls",
+        "passed": true
+      },
+      {
+        "name": "Approved Islimiy remains selected with two decorative rails",
+        "passed": true
+      },
+      {
+        "name": "Permanent search focuses actual catalog input",
+        "passed": true
+      },
+      {
+        "name": "Permanent favorite badge displays real saved count",
+        "passed": true
+      },
+      {
+        "name": "Permanent saved icon filters actual catalog",
+        "passed": true
+      },
+      {
+        "name": "Configured real product stays in local cart and updates badge",
+        "passed": true
+      },
+      {
+        "name": "Permanent cart icon opens actual populated cart",
+        "passed": true
+      },
+      {
+        "name": "Default approved icons leave navigation preview controls visible",
+        "passed": true
+      },
+      {
+        "name": "chok explicit query uses approved icons without controls",
+        "passed": true
+      },
+      {
+        "name": "invalid explicit query uses approved icons without controls",
+        "passed": true
+      },
+      {
+        "name": "Historical alternative retains its explicit preview panel",
+        "passed": true
+      },
+      {
+        "name": "Alternative return restores approved icons and preserves other query/hash",
+        "passed": true,
+        "detail": {
+          "href": "http://127.0.0.1:8016/?sample=kept#katalog",
+          "text": "Tanlangan ko‘rinishga qaytish"
+        }
+      },
+      {
+        "name": "Russian accessible icon names and permanent layout work",
+        "passed": true
+      },
+      {
+        "name": "No JavaScript errors",
+        "passed": true,
+        "detail": []
+      },
+      {
+        "name": "No failed local HTTP assets",
+        "passed": true,
+        "detail": []
+      },
+      {
+        "name": "No business POST requests",
+        "passed": true,
+        "detail": []
+      }
+    ],
+    "errors": [],
+    "httpErrors": [],
+    "posts": []
+  }
+}

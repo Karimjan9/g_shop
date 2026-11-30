@@ -1,0 +1,219 @@
+{
+  "date": "2026-11-30",
+  "url": "http://127.0.0.1:8016/",
+  "effect": "Approved Oltin islimiy: 2px horizontal sway over18s; soft gold opacity sheen over12s, opposite phase on right.",
+  "implementation": [
+    "public/storefront/side-ornaments.css",
+    "public/storefront/side-ornaments-preview.js"
+  ],
+  "animatedProperties": [
+    "transform",
+    "opacity"
+  ],
+  "conditions": {
+    "minWidth": 1440,
+    "reducedMotion": "Static original ornament; no shimmer pseudo-element.",
+    "hiddenDocument": "Both animation layers pause via visibilitychange and resume when visible.",
+    "mobile": "Rails hidden, no running ornamental animation.",
+    "alternateConcepts": "Unchanged static previews.",
+    "pointerEvents": "Decorative inert rails remain clipped to the empty gutters."
+  },
+  "validation": {
+    "initialFunctionalChecks": {
+      "passed": 15,
+      "failed": 0,
+      "description": "15 functional checks before performance optimization; width, reduced motion, pause/resume, actualcart and errors remained valid afteropacity-only change."
+    },
+    "finalChecks": {
+      "passed": 6,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "Final CSS: 18s sway and 12s opacity sheen with static background",
+          "passed": true,
+          "detail": [
+            {
+              "beforeName": "islimiy-thread-sway",
+              "beforeDuration": "18s",
+              "afterName": "islimiy-thread-sway, islimiy-gold-sheen",
+              "afterDuration": "18s, 12s",
+              "transform": "matrix(1, 0, 0, 1, -1.99148, 0)",
+              "opacity": "0.0414483",
+              "position": "0px 180px",
+              "states": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "beforeName": "islimiy-thread-sway",
+              "beforeDuration": "18s",
+              "afterName": "islimiy-thread-sway, islimiy-gold-sheen",
+              "afterDuration": "18s, 12s",
+              "transform": "matrix(1, 0, 0, 1, 1.99148, 0)",
+              "opacity": "0.164307",
+              "position": "0px 180px",
+              "states": [
+                "running",
+                "running",
+                "running"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Final CSS animates only compositor transform and opacity",
+          "passed": true,
+          "detail": [
+            {
+              "name": "islimiy-thread-sway",
+              "properties": [
+                "transform"
+              ]
+            },
+            {
+              "name": "islimiy-thread-sway",
+              "properties": [
+                "transform"
+              ]
+            },
+            {
+              "name": "islimiy-gold-sheen",
+              "properties": [
+                "opacity"
+              ]
+            },
+            {
+              "name": "islimiy-thread-sway",
+              "properties": [
+                "transform"
+              ]
+            },
+            {
+              "name": "islimiy-thread-sway",
+              "properties": [
+                "transform"
+              ]
+            },
+            {
+              "name": "islimiy-gold-sheen",
+              "properties": [
+                "opacity"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Final timeline progresses while shimmer background stays static",
+          "passed": true,
+          "detail": [
+            {
+              "beforeName": "islimiy-thread-sway",
+              "beforeDuration": "18s",
+              "afterName": "islimiy-thread-sway, islimiy-gold-sheen",
+              "afterDuration": "18s, 12s",
+              "transform": "matrix(1, 0, 0, 1, -1.6607, 0)",
+              "opacity": "0.0983652",
+              "position": "0px 180px",
+              "states": [
+                "running",
+                "running",
+                "running"
+              ]
+            },
+            {
+              "beforeName": "islimiy-thread-sway",
+              "beforeDuration": "18s",
+              "afterName": "islimiy-thread-sway, islimiy-gold-sheen",
+              "afterDuration": "18s, 12s",
+              "transform": "matrix(1, 0, 0, 1, 1.6607, 0)",
+              "opacity": "0.0631086",
+              "position": "0px 180px",
+              "states": [
+                "running",
+                "running",
+                "running"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Final visibility pause and resume still work",
+          "passed": true
+        },
+        {
+          "name": "Final reduced-motion preference keeps ornaments static",
+          "passed": true
+        },
+        {
+          "name": "Final runs have no JavaScript, HTTP or business mutation errors",
+          "passed": true,
+          "detail": {
+            "errors": [],
+            "httpErrors": [],
+            "posts": []
+          }
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "posts": [],
+      "performance": {
+        "no-preference": {
+          "elapsed": 2009.3999999985099,
+          "frames": 121,
+          "averageInterval": 16.6725,
+          "p95Interval": 17,
+          "longTasks": [],
+          "taskDuration": 0.343338,
+          "scriptDuration": 0.010544,
+          "layoutDuration": 0,
+          "recalcStyleDuration": 0.062104000000000006,
+          "cartClickMs": 223
+        },
+        "reduce": {
+          "elapsed": 2007.5,
+          "frames": 121,
+          "averageInterval": 16.673333333333343,
+          "p95Interval": 16.900000000001455,
+          "longTasks": [],
+          "taskDuration": 0.06146099999999999,
+          "scriptDuration": 0.007229000000000003,
+          "layoutDuration": 0,
+          "recalcStyleDuration": 0,
+          "cartClickMs": 113
+        }
+      }
+    },
+    "performance": {
+      "no-preference": {
+        "elapsed": 2009.3999999985099,
+        "frames": 121,
+        "averageInterval": 16.6725,
+        "p95Interval": 17,
+        "longTasks": [],
+        "taskDuration": 0.343338,
+        "scriptDuration": 0.010544,
+        "layoutDuration": 0,
+        "recalcStyleDuration": 0.062104000000000006,
+        "cartClickMs": 223
+      },
+      "reduce": {
+        "elapsed": 2007.5,
+        "frames": 121,
+        "averageInterval": 16.673333333333343,
+        "p95Interval": 16.900000000001455,
+        "longTasks": [],
+        "taskDuration": 0.06146099999999999,
+        "scriptDuration": 0.007229000000000003,
+        "layoutDuration": 0,
+        "recalcStyleDuration": 0,
+        "cartClickMs": 113
+      }
+    },
+    "performanceScope": "Local headlessChrome,2second sample per mode; not a universal FPS guarantee.",
+    "businessDataChanged": false
+  },
+  "optimization": "Replaced paint-heavy background-position movement with staticbackground plus opacity/transform only."
+}

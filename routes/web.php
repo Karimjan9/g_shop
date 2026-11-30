@@ -52,6 +52,7 @@ Route::post('/feedback', [FeedbackController::class, 'store'])->middleware('thro
 Route::prefix('admin')->name('admin.')->group(function (): void {
     Route::middleware(['auth', 'admin'])->group(function (): void {
         Route::get('/', DashboardController::class)->name('dashboard');
+        Route::get('/site-pages', [DashboardController::class, 'sitePages'])->name('site-pages');
         Route::post('/logout', [AuthController::class, 'destroy'])->name('logout');
         Route::get('/custom-orders/{customOrder}/sample-image', [CustomOrderController::class, 'sampleImage'])->name('custom-orders.sample-image');
 

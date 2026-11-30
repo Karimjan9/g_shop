@@ -112,11 +112,12 @@ class GulzodaPageSections
 
                 return $data;
             },
-            'mutate_before_save' => function (array $data, ?Model $record) use ($section): array {
+            'mutate_before_save' => function (array $data, ?Model $record) use ($section, $itemFields): array {
                 self::assertSingleBlock($section, $record);
                 $data['type'] = ContentBlock::TYPE_HOME_TEXT;
                 $data['key'] = 'gulzoda-'.str_replace('_', '-', $section);
                 $data['sort_order'] = $record?->sort_order ?? 1;
+                $data['translations'] = self::listTranslations($data['translations'] ?? [], $data['items'], $itemFields);
                 $data['meta'] = array_merge(Arr::wrap($record?->meta), ['gulzoda' => true, 'items' => $data['items']]);
                 unset($data['items']);
 
@@ -159,6 +160,35 @@ class GulzodaPageSections
             }],
             'help' => 'Matn: {"ru":{"title":"...","content":"..."}}. Kartalar: {"en":{"meta":{"items":[{"title":"...","text":"..."}]}}}. Galereyada title/image, savol-javobda question/answer ishlatiladi. Surat manzillari joriy kartadagi lokal manzil bo‘lishi kerak.',
         ]]];
+    }
+
+    private static function listTranslations(array $translations, array $items, array $fields): array
+    {
+        foreach ($translations as &$translation) {
+            if (!isset($translation['meta']['items']) || !is_array($translation['meta']['items'])) {
+                continue;
+            }
+
+            $translatedItems = array_values($translation['meta']['items']);
+            $translation['meta']['items'] = [];
+
+            foreach ($items as $index => $item) {
+                $translated = is_array($translatedItems[$index] ?? null) ? $translatedItems[$index] : [];
+                $localized = array_replace($item, $translated);
+
+                foreach ($fields as $field) {
+                    $name = $field['name'];
+                    $value = $translated[$name] ?? null;
+                    $localized[$name] = $field['type'] !== 'image' && is_string($value) && trim($value) !== ''
+                        ? $value
+                        : ($item[$name] ?? null);
+                }
+
+                $translation['meta']['items'][] = $localized;
+            }
+        }
+
+        return $translations;
     }
 
     private static function stepFields(): array

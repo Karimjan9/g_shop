@@ -35,21 +35,28 @@ class GulzodaCatalogSeeder extends Seeder
 
         foreach ($this->samples() as [$sku, $name, $category, $price, $images, $description, $featured, $ru, $en]) {
             $slug = 'gulzoda-'.Str::lower($sku);
+            $reference = config('gulzoda-collection.products.'.$sku);
+            $story = $reference ? config('gulzoda-collection.story.uz') : null;
             $translations = [
                 'ru' => ['name' => $ru, 'short_description' => $config['product_descriptions'][$sku]['ru'], 'full_description' => $config['product_descriptions'][$sku]['ru']],
                 'en' => ['name' => $en, 'short_description' => $config['product_descriptions'][$sku]['en'], 'full_description' => $config['product_descriptions'][$sku]['en']],
             ];
+            if ($reference) {
+                foreach (['ru', 'en'] as $locale) {
+                    $translations[$locale]['product_story'] = config('gulzoda-collection.story.'.$locale);
+                }
+            }
             $existing = Product::query()->where('sku', $sku)->orWhere('slug', $slug)->first();
             if ($existing) {
                 if ($existing->sku === $sku && $existing->slug === $slug) {
-                    $this->fillMissingTranslations($existing, ['name' => $name, 'short_description' => $description, 'full_description' => $description], $translations);
+                    $this->fillMissingTranslations($existing, ['name' => $name, 'short_description' => $description, 'full_description' => $description, 'product_story' => $story], $translations);
                     // Upgrade only unchanged presentation samples. An empty array
                     // is an explicit admin choice to offer no selectable options.
                     if ($existing->variant_options === null && $existing->is_made_to_order
                         && $existing->name === $name && $existing->short_description === $description
                         && $existing->main_image === $config['asset_path'].$images[0]
                         && $existing->category_id === $categories[$category]->id) {
-                        $existing->update(['variant_options' => config('gulzoda-options.'.$category, [])]);
+                        $existing->update(['variant_options' => array_replace(config('gulzoda-options.'.$category, []), config('gulzoda-collection.product_variant_options.'.$sku, []))]);
                     }
                 }
 
@@ -61,13 +68,14 @@ class GulzodaCatalogSeeder extends Seeder
                 'short_description' => $description, 'full_description' => $description,
                 'main_image' => $config['asset_path'].$images[0],
                 'gallery' => array_map(fn ($image) => $config['asset_path'].$image, array_slice($images, 1)),
-                'is_active' => true, 'is_featured' => $featured,
+                'is_active' => true, 'is_featured' => $reference ? $featured : false,
                 // Samples do not assert that photographed pieces are in ready stock.
                 'stock_quantity' => 0, 'stock_status' => Product::STOCK_OUT,
                 'availability_mode' => Product::AVAILABILITY_MADE_TO_ORDER,
                 'is_made_to_order' => true, 'custom_order_available' => true,
                 'delivery_available' => true,
-                'variant_options' => config('gulzoda-options.'.$category, []),
+                'variant_options' => array_replace(config('gulzoda-options.'.$category, []), config('gulzoda-collection.product_variant_options.'.$sku, [])),
+                'product_story' => $story,
                 'translations' => $translations,
             ]);
         }
@@ -123,21 +131,24 @@ class GulzodaCatalogSeeder extends Seeder
 
     private function portfolio(array $config): void
     {
-        $samples = collect($this->samples())->filter(fn ($item) => in_array($item[0], ['GZ-101', 'GZ-201', 'GZ-301', 'GZ-401', 'GZ-204', 'GZ-205'], true));
-        foreach ($samples->values() as $index => [$sku, $name, $category, $price, $images, $description, $featured, $ru, $en]) {
+        $index = 0;
+        foreach (config('gulzoda-collection.portfolio', []) as $sku => $sample) {
+            $category = $sample['category'];
+            $name = $sample['name']['uz'];
+            $description = $sample['description']['uz'];
             $translations = [
-                'ru' => ['title' => $ru, 'project_type' => $config['categories'][$category]['ru'], 'excerpt' => $config['product_descriptions'][$sku]['ru'], 'description' => $config['product_descriptions'][$sku]['ru']],
-                'en' => ['title' => $en, 'project_type' => $config['categories'][$category]['en'], 'excerpt' => $config['product_descriptions'][$sku]['en'], 'description' => $config['product_descriptions'][$sku]['en']],
+                'ru' => ['title' => $sample['name']['ru'], 'project_type' => $config['categories'][$category]['ru'], 'excerpt' => $sample['description']['ru'], 'description' => $sample['description']['ru']],
+                'en' => ['title' => $sample['name']['en'], 'project_type' => $config['categories'][$category]['en'], 'excerpt' => $sample['description']['en'], 'description' => $sample['description']['en']],
             ];
             $record = PortfolioItem::query()->firstOrCreate(['slug' => 'gulzoda-portfolio-'.Str::lower($sku)], [
                 'title' => $name, 'project_type' => $config['categories'][$category]['name'],
                 'excerpt' => $description, 'description' => $description,
-                'cover_image' => $config['asset_path'].$images[0],
-                'gallery' => array_map(fn ($image) => $config['asset_path'].$image, array_slice($images, 1)),
-                'is_featured' => $featured, 'is_active' => true, 'sort_order' => $index * 10,
+                'cover_image' => $config['asset_path'].$sample['image'], 'gallery' => [],
+                'is_featured' => $index < 4, 'is_active' => true, 'sort_order' => $index * 10,
                 'translations' => $translations,
             ]);
             $this->fillMissingTranslations($record, ['title' => $name, 'project_type' => $config['categories'][$category]['name'], 'excerpt' => $description, 'description' => $description], $translations);
+            $index++;
         }
     }
 
@@ -162,6 +173,11 @@ class GulzodaCatalogSeeder extends Seeder
 
     private function samples(): array
     {
+        $references = [];
+        foreach (config('gulzoda-collection.products', []) as $sku => $sample) {
+            $references[] = [$sku, $sample['name']['uz'], $sample['category'], $sample['price'], [$sample['image']], $sample['description']['uz'], $sample['featured'], $sample['name']['ru'], $sample['name']['en']];
+        }
+
         return [
             ['GZ-101', 'Gul kashtali jaket', 'kiyimlar', 680000, ['jaket-och-rang-gul-kashtali-modelda.jpg'], 'Och rangli jaketda ko‘k, qizg‘ish va oltin tusli gul hamda novda naqshlari.', true, 'Жакет с цветочной вышивкой', 'Floral embroidered jacket'],
             ['GZ-201', 'Anor naqshli suzana', 'suzanalar', 1850000, ['suzana-och-rang-anor-va-gul-naqshli.jpg'], 'Och rangli asosda anorlar, yirik gullar va nozik novdalardan tuzilgan kompozitsiya.', true, 'Сюзане с гранатовым узором', 'Pomegranate suzani'],
@@ -177,6 +193,7 @@ class GulzodaCatalogSeeder extends Seeder
             ['GZ-204', 'Romb naqshli devor suzanasi', 'suzanalar', 1980000, ['suzana-romb-va-gul-naqshli-devorda.jpg'], 'Rombsimon bo‘limlar, yirik gul medalyonlari va naqshli hoshiyadan iborat devor bezagi.', false, 'Настенное сюзане с ромбами', 'Diamond-pattern wall suzani'],
             ['GZ-403', 'Qizil gulli kashtali sumka', 'sumkalar', 295000, ['sumka-krem-qizil-gul-kashtali.jpg'], 'Qizil gullar va yashil novdalar bilan bezatilgan och rangli mato sumka.', false, 'Вышитая сумка с красными цветами', 'Red floral embroidered bag'],
             ['GZ-205', 'Romb va anor naqshli kashtali mato', 'suzanalar', 990000, ['suzana-romb-naqshli-yolak-umumiy.jpg', 'suzana-romb-naqshli-yolak-yaqin.jpg'], 'Och rangli to‘rtburchak matoda rombsimon bo‘limlar, gul va anor naqshlari hamda kashtali hoshiya. Suratlarda matoning umumiy va yaqin ko‘rinishlari berilgan.', false, 'Вышитое полотно с ромбами и гранатами', 'Embroidered textile with diamond and pomegranate motifs'],
+            ...$references,
         ];
     }
 }
