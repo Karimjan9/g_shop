@@ -1,6 +1,5 @@
 import defaultTheme from 'tailwindcss/defaultTheme';
 import daisyui from 'daisyui';
-import flowbite from 'flowbite/plugin';
 
 export default {
     content: [
@@ -11,7 +10,6 @@ export default {
         './resources/**/*.js',
         './resources/**/*.scss',
         './vendor/livewire/**/*.blade.php',
-        './node_modules/flowbite/**/*.js',
     ],
     theme: {
         extend: {
@@ -28,7 +26,7 @@ export default {
             },
         },
     },
-    plugins: [flowbite, daisyui],
+    plugins: [daisyui],
     daisyui: {
         themes: [
             {

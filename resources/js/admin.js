@@ -1,36 +1,16 @@
-import './bootstrap';
 import '../css/admin.css';
 import '../scss/admin.scss';
 import '../scss/workspace.scss';
-import '../scss/login.scss';
 import { Livewire, Alpine } from '../../vendor/livewire/livewire/dist/livewire.esm';
-import { initDropdowns } from 'flowbite';
 import { productVariantEditor } from './admin/product-variants';
 import { adminWorkspaceNavigation } from './admin/navigation';
 import { initAdminBannerEditors } from './admin/banner-editor';
+import { initAdminConfirmations } from './admin/confirm-actions';
 
 window.Alpine = Alpine;
 Alpine.data('productVariantEditor', productVariantEditor);
 Alpine.data('adminWorkspaceNavigation', adminWorkspaceNavigation);
 Livewire.start();
-
-let adminSwiperDependenciesPromise;
-
-const loadAdminSwiperDependencies = async () => {
-    if (!adminSwiperDependenciesPromise) {
-        adminSwiperDependenciesPromise = Promise.all([
-            import('swiper'),
-            import('swiper/modules'),
-            import('swiper/css'),
-            import('swiper/css/pagination'),
-        ]).then(([swiperModule, modules]) => ({
-            Swiper: swiperModule.default,
-            modules,
-        }));
-    }
-
-    return adminSwiperDependenciesPromise;
-};
 
 const initAdminTheme = () => {
     const storageKey = 'gulzoda-admin-theme';
@@ -80,56 +60,9 @@ const initAdminTheme = () => {
     });
 };
 
-const initAdminSwipers = async () => {
-    const elements = Array.from(document.querySelectorAll('[data-admin-swiper]'))
-        .filter((element) => element.dataset.swiperReady !== 'true' && element.dataset.swiperReady !== 'loading');
-
-    if (!elements.length) {
-        return;
-    }
-
-    elements.forEach((element) => {
-        element.dataset.swiperReady = 'loading';
-    });
-
-    try {
-        const {
-            Swiper,
-            modules: { Autoplay, Pagination },
-        } = await loadAdminSwiperDependencies();
-
-        elements.forEach((element) => {
-            new Swiper(element, {
-                modules: [Autoplay, Pagination],
-                slidesPerView: 1.08,
-                spaceBetween: 16,
-                autoplay: {
-                    delay: 5000,
-                },
-                pagination: {
-                    el: element.parentElement?.querySelector('.swiper-pagination'),
-                    clickable: true,
-                },
-                breakpoints: {
-                    960: {
-                        slidesPerView: 2.05,
-                    },
-                },
-            });
-
-            element.dataset.swiperReady = 'true';
-        });
-    } catch {
-        elements.forEach((element) => {
-            delete element.dataset.swiperReady;
-        });
-    }
-};
-
 const bootAdminUi = () => {
+    initAdminConfirmations();
     initAdminTheme();
-    initDropdowns();
-    void initAdminSwipers();
     initAdminForms();
     initAdminBannerEditors();
     initAdminNavigation();

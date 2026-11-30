@@ -1,0 +1,107 @@
+{
+  "scope": "Storefront data generation against the existing local MySQL catalog; read-only profiling. No HTML, session, CSRF or cross-request catalog cache.",
+  "deterministic_results": {
+    "before_queries_per_render": 7,
+    "after_queries_per_render": 6,
+    "before_public_file_checks": 56,
+    "after_public_file_checks": 46,
+    "products": 23,
+    "categories": 5,
+    "portfolio": 6,
+    "all_three_locale_payloads_unchanged": true
+  },
+  "before": {
+    "uz": {
+      "iterations": 15,
+      "median_ms": 858.748,
+      "min_ms": 549.44,
+      "query_count": 7,
+      "query_ms": 41.85,
+      "file_checks": 56,
+      "distinct_file_checks": 46,
+      "products": 23,
+      "categories": 5,
+      "portfolio": 6,
+      "payload_json_bytes": 44404
+    },
+    "ru": {
+      "iterations": 15,
+      "median_ms": 759.325,
+      "min_ms": 584.632,
+      "query_count": 7,
+      "query_ms": 154.15,
+      "file_checks": 56,
+      "distinct_file_checks": 46,
+      "products": 23,
+      "categories": 5,
+      "portfolio": 6,
+      "payload_json_bytes": 56859
+    },
+    "en": {
+      "iterations": 15,
+      "median_ms": 1214.917,
+      "min_ms": 735.232,
+      "query_count": 7,
+      "query_ms": 38.42,
+      "file_checks": 56,
+      "distinct_file_checks": 46,
+      "products": 23,
+      "categories": 5,
+      "portfolio": 6,
+      "payload_json_bytes": 44071
+    }
+  },
+  "after": {
+    "uz": {
+      "iterations": 15,
+      "median_ms": 766.507,
+      "min_ms": 385.304,
+      "query_count": 6,
+      "query_ms": 934.2,
+      "file_checks": 46,
+      "distinct_file_checks": 46,
+      "products": 23,
+      "categories": 5,
+      "portfolio": 6,
+      "payload_json_bytes": 44404
+    },
+    "ru": {
+      "iterations": 15,
+      "median_ms": 711.928,
+      "min_ms": 453.826,
+      "query_count": 6,
+      "query_ms": 605.66,
+      "file_checks": 46,
+      "distinct_file_checks": 46,
+      "products": 23,
+      "categories": 5,
+      "portfolio": 6,
+      "payload_json_bytes": 56859
+    },
+    "en": {
+      "iterations": 15,
+      "median_ms": 1294.057,
+      "min_ms": 677.694,
+      "query_count": 6,
+      "query_ms": 790.61,
+      "file_checks": 46,
+      "distinct_file_checks": 46,
+      "products": 23,
+      "categories": 5,
+      "portfolio": 6,
+      "payload_json_bytes": 44071
+    }
+  },
+  "timing_limit": "Local Windows measurements overlapped other CPU and disk work. SQL duration varied materially. These samples establish query/file-check counts and payload equivalence; they are not a reliable production latency comparison.",
+  "freshness_checks": [
+    "Price, stock, options, category visibility, public contact settings and content visibility changes are visible on the next data() call, even when the same service instance is reused.",
+    "UZ and EN option labels remain separate when reusing the service.",
+    "A shared public-storage path is checked once within a render, and missing files are rechecked on the next render.",
+    "Adding 20 products leaves the query count at six; there is no per-product category query."
+  ],
+  "tests": {
+    "new_tests": 3,
+    "new_assertions": 16,
+    "targeted_existing_tests_passed": 30
+  }
+}

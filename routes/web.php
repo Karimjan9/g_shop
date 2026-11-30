@@ -24,10 +24,22 @@ Route::get('/language/{locale}', function (Request $request, string $locale): Re
     $previousUrl = url()->previous();
     $currentUrl = $request->fullUrl();
 
-    if ($previousUrl === $currentUrl || str_contains($previousUrl, '/language/')) {
-        $redirectUrl = route('home', [], false);
-    } else {
-        $redirectUrl = $previousUrl;
+    $redirectUrl = route('home', [], false);
+    $previous = strlen($previousUrl) <= 4096 && ! preg_match('/[\\\\\x00-\x20\x7f]/', $previousUrl)
+        ? parse_url($previousUrl)
+        : false;
+    if (is_array($previous)
+        && ! isset($previous['user']) && ! isset($previous['pass'])
+        && ($previous['scheme'] ?? $request->getScheme()) === $request->getScheme()
+        && strtolower($previous['host'] ?? $request->getHost()) === strtolower($request->getHost())
+        && ($previous['port'] ?? $request->getPort()) === $request->getPort()
+        && $previousUrl !== $currentUrl
+        && ! str_contains($previous['path'] ?? '', '/language/')) {
+        $path = $previous['path'] ?? '/';
+        if (str_starts_with($path, '/') && ! str_starts_with($path, '//')) {
+            $redirectUrl = $path.(isset($previous['query']) ? '?'.$previous['query'] : '')
+                .(isset($previous['fragment']) ? '#'.$previous['fragment'] : '');
+        }
     }
 
     if ($request->expectsJson()) {
@@ -45,12 +57,12 @@ Route::post('/login', [AuthController::class, 'store'])
     ->middleware('throttle:login')
     ->name('login.attempt');
 
-Route::post('/orders', [OrderController::class, 'store'])->middleware('throttle:10,1,gulzoda-orders')->name('orders.store');
-Route::post('/custom-orders', [CustomOrderController::class, 'store'])->middleware('throttle:10,1,gulzoda-custom-orders')->name('custom-orders.store');
-Route::post('/feedback', [FeedbackController::class, 'store'])->middleware('throttle:3,1,gulzoda-feedback')->name('feedback.store');
+Route::post('/orders', [OrderController::class, 'store'])->middleware('throttle:orders')->name('orders.store');
+Route::post('/custom-orders', [CustomOrderController::class, 'store'])->middleware('throttle:custom-orders')->name('custom-orders.store');
+Route::post('/feedback', [FeedbackController::class, 'store'])->middleware('throttle:feedback')->name('feedback.store');
 
 Route::prefix('admin')->name('admin.')->group(function (): void {
-    Route::middleware(['auth', 'admin'])->group(function (): void {
+    Route::middleware(['auth', 'auth.session', 'admin'])->group(function (): void {
         Route::get('/', DashboardController::class)->name('dashboard');
         Route::get('/site-pages', [DashboardController::class, 'sitePages'])->name('site-pages');
         Route::post('/logout', [AuthController::class, 'destroy'])->name('logout');

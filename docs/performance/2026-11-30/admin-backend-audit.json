@@ -1,0 +1,71 @@
+{
+  "scope": "Read-only local MySQL audit of rendered admin resource views and dashboard data. Auth user set only in memory; no login POST, writes, business submissions or record edits.",
+  "method_limit": "Counts measure the controller/view layer directly, excluding HTTP middleware/session/authentication overhead. Empty orders currently need only their pagination count. Timing samples overlap concurrent Windows workloads and are not used as a latency benchmark.",
+  "result": "No material remaining per-row query bottleneck confirmed in the current admin workload. No additional admin backend changes or speculative database indexes were introduced.",
+  "observations": [
+    "All multi-record resource lists paginate 12 records.",
+    "Product categories and order relations are eager-loaded before rendering list rows.",
+    "Dashboard recent orders, featured products and custom requests have explicit 6/4/4 limits and select only displayed fields.",
+    "Dashboard aggregates are recalculated from the database; prices and operational queues are not persistently cached.",
+    "Product category filter options are read for validation and rendering; this is one small duplicated lookup rather than a per-product query.",
+    "Large future order volume can justify measured aggregate/date-range/index work, but current data does not establish that need."
+  ],
+  "profile": {
+    "products": {
+      "query_count": 5,
+      "query_ms": 624.8,
+      "html_bytes": 78338,
+      "query_tables": [
+        "categories",
+        "products"
+      ]
+    },
+    "orders": {
+      "query_count": 1,
+      "query_ms": 124.13,
+      "html_bytes": 34960,
+      "query_tables": [
+        "orders"
+      ]
+    },
+    "categories": {
+      "query_count": 2,
+      "query_ms": 156.84,
+      "html_bytes": 43624,
+      "query_tables": [
+        "categories"
+      ]
+    },
+    "users": {
+      "query_count": 2,
+      "query_ms": 75.8,
+      "html_bytes": 36001,
+      "query_tables": [
+        "users"
+      ]
+    },
+    "portfolio-items": {
+      "query_count": 2,
+      "query_ms": 172.64,
+      "html_bytes": 54039,
+      "query_tables": [
+        "portfolio_items"
+      ]
+    },
+    "banners": {
+      "query_count": 1,
+      "query_ms": 71.96,
+      "html_bytes": 62898,
+      "query_tables": [
+        "content_blocks"
+      ]
+    },
+    "dashboard_data": {
+      "query_count": 10,
+      "query_ms": 218.69,
+      "recent_orders_limit": 6,
+      "featured_products_limit": 4,
+      "custom_requests_limit": 4
+    }
+  }
+}

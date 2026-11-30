@@ -13,18 +13,20 @@ class SelectedHomepageTest extends TestCase
 
     public function test_homepage_loads_the_chosen_design_with_managed_bootstrap_and_real_submission_endpoints(): void
     {
-        $this->get('/')
+        $response = $this->get('/')
             ->assertOk()
             ->assertSee('Gulzoda — Liboslar va kashtali buyumlar')
             ->assertSee('data-variant="1" data-selected="true"', false)
-            ->assertSee('/storefront/gulzoda.css', false)
-            ->assertSee('/storefront/gulzoda.js', false)
+            ->assertSee('/build/assets/storefront-', false)
             ->assertSee('window.GULZODA_STOREFRONT =', false)
             ->assertSee('custom-orders', false)
             ->assertSee('csrf-token', false)
             ->assertViewHas('storefront', fn (array $data) => $data['products'] === [] && count($data['categories']) === 5)
             ->assertDontSee('/design/gulzoda/app.js', false)
             ->assertDontSee('Suzani Shop');
+
+        $this->assertMatchesRegularExpression('~<link[^>]+href="[^"]*/build/assets/storefront-[^"]+\.css"~', $response->getContent());
+        $this->assertMatchesRegularExpression('~<script[^>]+src="[^"]*/build/assets/storefront-[^"]+\.js"~', $response->getContent());
     }
 
     public function test_matching_admin_products_with_available_images_are_passed_to_the_storefront(): void

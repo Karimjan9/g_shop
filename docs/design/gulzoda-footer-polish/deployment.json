@@ -1,0 +1,26 @@
+{
+  "changed_at": "2026-11-30T17:14:18.305615+00:00",
+  "baseline_commit": "63cb926b0a9c0f163262bf8f2a78fe849620ab8a",
+  "purpose": "Meros footer icons and button refinement",
+  "files": {
+    "public/storefront/footer-icons.js": {
+      "before_sha256": null,
+      "after_sha256": "cc9a17fd0b3a99519b10307fa38e6d98c045fd30923f9917a8f495cd56061d87"
+    },
+    "public/storefront/footer-variants.js": {
+      "before_sha256": "7d151d44d5e466ce56b02524417431c006940503512bbfffcb92819c138fa0ad",
+      "after_sha256": "c771de22996e601f770e8c537a1c9c101da7d4d6033023973808773bc11855cf"
+    },
+    "public/storefront/footer-variants.css": {
+      "before_sha256": "31eb6092a1adae79dc7de32e494846085136e8cd8c25f3789ee4517dd023b0d0",
+      "after_sha256": "d19a237d13d0f980fdb62b940e7201ff3ed3c2a1b28c56417f24c0fd17a26b2f"
+    },
+    "public/storefront/gulzoda.js": {
+      "before_sha256": "a9f4f7b256a82d83b5e24415824ea0f377c069b44f89542b84a179b697616b7a",
+      "after_sha256": "666920a8635665c367b5acb4f8084898bed226b5afa01861c2f5ad846e1fcd5a"
+    }
+  },
+  "url": "https://new.art-mokhitobon.uz/",
+  "release": "/var/www/gulzoda_shop/releases/20261130T160912Z",
+  "all_remote_hashes_match_local": true
+}

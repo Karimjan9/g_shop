@@ -1,0 +1,318 @@
+{
+  "checkedAt": "2026-11-30T18:45:28.401Z",
+  "base": "https://new.art-mokhitobon.uz",
+  "label": "production",
+  "checks": [
+    {
+      "name": "1440/uz: approved design and all products",
+      "pass": true
+    },
+    {
+      "name": "1440/uz: bundled CSS and script",
+      "pass": true
+    },
+    {
+      "name": "1440/uz: responsive artwork, logo and products",
+      "pass": true
+    },
+    {
+      "name": "1440/uz: menu font and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "1440/uz: indexed search",
+      "pass": true
+    },
+    {
+      "name": "1440/uz: category filter",
+      "pass": true
+    },
+    {
+      "name": "1440/uz: variant cart add and transformed detail",
+      "pass": true
+    },
+    {
+      "name": "1440/uz: original quality zoom",
+      "pass": true
+    },
+    {
+      "name": "1440/uz: exact cart removal",
+      "pass": true
+    },
+    {
+      "name": "1440/uz: gallery still opens original photo",
+      "pass": true
+    },
+    {
+      "name": "1440/uz: footer details remain",
+      "pass": true
+    },
+    {
+      "name": "1440/uz: visible photos are healthy",
+      "pass": true
+    },
+    {
+      "name": "1440/ru: approved design and all products",
+      "pass": true
+    },
+    {
+      "name": "1440/ru: bundled CSS and script",
+      "pass": true
+    },
+    {
+      "name": "1440/ru: responsive artwork, logo and products",
+      "pass": true
+    },
+    {
+      "name": "1440/ru: menu font and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "1440/ru: indexed search",
+      "pass": true
+    },
+    {
+      "name": "1440/ru: category filter",
+      "pass": true
+    },
+    {
+      "name": "1440/ru: variant cart add and transformed detail",
+      "pass": true
+    },
+    {
+      "name": "1440/ru: original quality zoom",
+      "pass": true
+    },
+    {
+      "name": "1440/ru: exact cart removal",
+      "pass": true
+    },
+    {
+      "name": "1440/ru: gallery still opens original photo",
+      "pass": true
+    },
+    {
+      "name": "1440/ru: footer details remain",
+      "pass": true
+    },
+    {
+      "name": "1440/ru: visible photos are healthy",
+      "pass": true
+    },
+    {
+      "name": "1440/en: approved design and all products",
+      "pass": true
+    },
+    {
+      "name": "1440/en: bundled CSS and script",
+      "pass": true
+    },
+    {
+      "name": "1440/en: responsive artwork, logo and products",
+      "pass": true
+    },
+    {
+      "name": "1440/en: menu font and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "1440/en: indexed search",
+      "pass": true
+    },
+    {
+      "name": "1440/en: category filter",
+      "pass": true
+    },
+    {
+      "name": "1440/en: variant cart add and transformed detail",
+      "pass": true
+    },
+    {
+      "name": "1440/en: original quality zoom",
+      "pass": true
+    },
+    {
+      "name": "1440/en: exact cart removal",
+      "pass": true
+    },
+    {
+      "name": "1440/en: gallery still opens original photo",
+      "pass": true
+    },
+    {
+      "name": "1440/en: footer details remain",
+      "pass": true
+    },
+    {
+      "name": "1440/en: visible photos are healthy",
+      "pass": true
+    },
+    {
+      "name": "390/uz: approved design and all products",
+      "pass": true
+    },
+    {
+      "name": "390/uz: bundled CSS and script",
+      "pass": true
+    },
+    {
+      "name": "390/uz: responsive artwork, logo and products",
+      "pass": true
+    },
+    {
+      "name": "390/uz: menu font and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "390/uz: indexed search",
+      "pass": true
+    },
+    {
+      "name": "390/uz: category filter",
+      "pass": true
+    },
+    {
+      "name": "390/uz: variant cart add and transformed detail",
+      "pass": true
+    },
+    {
+      "name": "390/uz: original quality zoom",
+      "pass": true
+    },
+    {
+      "name": "390/uz: exact cart removal",
+      "pass": true
+    },
+    {
+      "name": "390/uz: gallery still opens original photo",
+      "pass": true
+    },
+    {
+      "name": "390/uz: footer details remain",
+      "pass": true
+    },
+    {
+      "name": "390/uz: visible photos are healthy",
+      "pass": true
+    },
+    {
+      "name": "390/ru: approved design and all products",
+      "pass": true
+    },
+    {
+      "name": "390/ru: bundled CSS and script",
+      "pass": true
+    },
+    {
+      "name": "390/ru: responsive artwork, logo and products",
+      "pass": true
+    },
+    {
+      "name": "390/ru: menu font and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "390/ru: indexed search",
+      "pass": true
+    },
+    {
+      "name": "390/ru: category filter",
+      "pass": true
+    },
+    {
+      "name": "390/ru: variant cart add and transformed detail",
+      "pass": true
+    },
+    {
+      "name": "390/ru: original quality zoom",
+      "pass": true
+    },
+    {
+      "name": "390/ru: exact cart removal",
+      "pass": true
+    },
+    {
+      "name": "390/ru: gallery still opens original photo",
+      "pass": true
+    },
+    {
+      "name": "390/ru: footer details remain",
+      "pass": true
+    },
+    {
+      "name": "390/ru: visible photos are healthy",
+      "pass": true
+    },
+    {
+      "name": "390/en: approved design and all products",
+      "pass": true
+    },
+    {
+      "name": "390/en: bundled CSS and script",
+      "pass": true
+    },
+    {
+      "name": "390/en: responsive artwork, logo and products",
+      "pass": true
+    },
+    {
+      "name": "390/en: menu font and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "390/en: indexed search",
+      "pass": true
+    },
+    {
+      "name": "390/en: category filter",
+      "pass": true
+    },
+    {
+      "name": "390/en: variant cart add and transformed detail",
+      "pass": true
+    },
+    {
+      "name": "390/en: original quality zoom",
+      "pass": true
+    },
+    {
+      "name": "390/en: exact cart removal",
+      "pass": true
+    },
+    {
+      "name": "390/en: gallery still opens original photo",
+      "pass": true
+    },
+    {
+      "name": "390/en: footer details remain",
+      "pass": true
+    },
+    {
+      "name": "390/en: visible photos are healthy",
+      "pass": true
+    },
+    {
+      "name": "No JavaScript errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "No CSP violations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "No failed application assets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "No business requests submitted",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "violations": [],
+  "failedResponses": [],
+  "blockedMutations": []
+}

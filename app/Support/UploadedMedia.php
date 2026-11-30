@@ -6,17 +6,16 @@ use Illuminate\Support\Str;
 
 class UploadedMedia
 {
-    public static function url(null|string $path): ?string
+    public static function url(?string $path): ?string
     {
         if (blank($path)) {
             return null;
         }
 
-        if (Str::startsWith($path, 'data:')) {
-            return $path;
-        }
-
-        if (Str::startsWith($path, ['http://', 'https://', '//'])) {
+        $decoded = rawurldecode($path);
+        if (preg_match('/[\x00-\x20\x7f]/', $decoded) || str_contains($decoded, ':') || str_contains($decoded, '\\')
+            || str_contains($decoded, '?') || str_contains($decoded, '#') || str_starts_with($decoded, '//')
+            || preg_match('~(?:\A|/)\.{1,2}(?:/|\z)~', $decoded) || rawurldecode($decoded) !== $decoded) {
             return null;
         }
 
@@ -27,8 +26,8 @@ class UploadedMedia
         return '/storage/'.ltrim($path, '/');
     }
 
-    public static function isManaged(null|string $path): bool
+    public static function isManaged(?string $path): bool
     {
-        return filled($path) && Str::startsWith($path, 'admin-uploads/');
+        return is_string($path) && self::url($path) !== null && Str::startsWith($path, 'admin-uploads/');
     }
 }

@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\CustomOrder;
+use App\Rules\SafeRasterImage;
 use App\Support\CustomerContact;
 use App\Support\SubmissionKey;
 use Illuminate\Database\QueryException;
@@ -33,7 +34,7 @@ class CustomOrderController extends Controller
             'size' => ['nullable', 'string', 'max:120'],
             'color' => ['nullable', 'string', 'max:120'],
             'budget' => ['nullable', 'string', 'max:120'],
-            'sample_image' => ['nullable', 'file', 'image', 'mimes:jpg,jpeg,png,webp', 'max:5120', 'dimensions:max_width=10000,max_height=10000'],
+            'sample_image' => ['bail', 'nullable', 'file', 'image', 'max:5120', ...SafeRasterImage::rules()],
         ], trans('storefront.validation'), trans('storefront.attributes'));
 
         $validated['phone'] = CustomerContact::normalizePhone($validated['phone']);
@@ -100,7 +101,14 @@ class CustomOrderController extends Controller
         $path = $customOrder->sample_image;
         abort_unless($path && preg_match('/\Acustom-order-samples\/[a-zA-Z0-9]+\.(?:jpe?g|png|webp)\z/D', $path) && Storage::disk('local')->exists($path), 404);
 
-        return Storage::disk('local')->download($path, $customOrder->order_number.'.'.pathinfo($path, PATHINFO_EXTENSION));
+        $filename = preg_replace('/[^A-Za-z0-9_-]/', '', $customOrder->order_number) ?: 'sample';
+
+        return Storage::disk('local')->download($path, $filename.'.'.pathinfo($path, PATHINFO_EXTENSION), [
+            'Content-Type' => 'application/octet-stream',
+            'Cache-Control' => 'private, no-store, max-age=0',
+            'Pragma' => 'no-cache',
+            'X-Content-Type-Options' => 'nosniff',
+        ]);
     }
 
     private function submitted(CustomOrder $order, int $status = 201): JsonResponse

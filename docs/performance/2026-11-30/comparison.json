@@ -1,0 +1,48 @@
+{
+  "conditions": {
+    "viewport": "390x844",
+    "deviceScaleFactor": 2,
+    "downloadMbps": 1.6,
+    "latencyMs": 100,
+    "cpuSlowdown": 4,
+    "coldCache": true
+  },
+  "before": {
+    "cold_initial_transfer_bytes": 8686428,
+    "mean_initial_transfer_bytes": 8686427.666666666,
+    "initial_transfer_range_bytes": [
+      8686426,
+      8686429
+    ],
+    "initial_requests": 45,
+    "initial_request_range": [
+      45,
+      45
+    ],
+    "lcp_ms": 46304,
+    "fcp_ms": 5024,
+    "layout_shift": 0.0005331105632087192,
+    "login_transfer_bytes": 1738990
+  },
+  "after": {
+    "cold_initial_transfer_bytes": 544875,
+    "mean_initial_transfer_bytes": 951973.6666666666,
+    "initial_transfer_range_bytes": [
+      544875,
+      1766171
+    ],
+    "initial_requests": 13,
+    "initial_request_range": [
+      13,
+      18
+    ],
+    "lcp_ms": 4460,
+    "fcp_ms": 4460,
+    "layout_shift": 0,
+    "login_transfer_bytes": 68160
+  },
+  "initial_transfer_reduction_percent": 93.73,
+  "lcp_reduction_percent": 90.37,
+  "note": "Three fresh-browser mobile lab runs per version, medians. LCP is a lab diagnostic, not a field-user guarantee or Lighthouse score. Transfer window includes nearby lazy images.",
+  "mean_initial_transfer_reduction_percent": 89.04
+}

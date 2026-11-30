@@ -1,0 +1,192 @@
+{
+  "checked_at": "2026-11-30T18:41:43.567608+00:00",
+  "base": "https://new.art-mokhitobon.uz",
+  "runtime": {
+    "at": "2026-11-30T18:41:43+00:00",
+    "release": "20261130T183507Z",
+    "laravel": "12.74.0",
+    "livewire": "v4.4.10",
+    "environment": "production",
+    "debug": false,
+    "url": "https://new.art-mokhitobon.uz",
+    "session": {
+      "encrypted": true,
+      "secure": true,
+      "http_only": true,
+      "same_site": "lax",
+      "cookie": "gulzoda_shop_session"
+    },
+    "database": "gulzoda_shop",
+    "counts": {
+      "products": 23,
+      "categories": 5,
+      "portfolio_items": 6,
+      "content_blocks": 11,
+      "users": 1,
+      "orders": 0,
+      "order_items": 0,
+      "customers": 1,
+      "custom_orders": 0,
+      "feedback": 0
+    },
+    "public_upload_extensions": [],
+    "env_mode": "640",
+    "private_storage_mode": "700"
+  },
+  "checks": [
+    {
+      "name": "HTTPS storefront serves successfully with validated certificate",
+      "passed": true
+    },
+    {
+      "name": "One enforced nonce CSP",
+      "passed": true
+    },
+    {
+      "name": "Bootstrap script uses response nonce",
+      "passed": true
+    },
+    {
+      "name": "Public policy blocks inline handlers and eval",
+      "passed": true
+    },
+    {
+      "name": "One unambiguous DENY frame header",
+      "passed": true
+    },
+    {
+      "name": "MIME sniffing disabled",
+      "passed": true
+    },
+    {
+      "name": "PHP and Nginx versions hidden",
+      "passed": true
+    },
+    {
+      "name": "HSTS enabled",
+      "passed": true
+    },
+    {
+      "name": "Sensitive browser capabilities disabled",
+      "passed": true
+    },
+    {
+      "name": "Secure HttpOnly SameSite session cookie",
+      "passed": true
+    },
+    {
+      "name": "Nonce changes per response",
+      "passed": true
+    },
+    {
+      "name": "Login available and not cacheable",
+      "passed": true
+    },
+    {
+      "name": "Admin eval exception remains nonce scoped",
+      "passed": true
+    },
+    {
+      "name": "Guest admin redirects to local login",
+      "passed": true
+    },
+    {
+      "name": "Private or executable path denied: /.env",
+      "passed": true
+    },
+    {
+      "name": "Private or executable path denied: /.git/config",
+      "passed": true
+    },
+    {
+      "name": "Private or executable path denied: /composer.json",
+      "passed": true
+    },
+    {
+      "name": "Private or executable path denied: /bootstrap/cache/config.php",
+      "passed": true
+    },
+    {
+      "name": "Private or executable path denied: /vendor/autoload.php",
+      "passed": true
+    },
+    {
+      "name": "Private or executable path denied: /storage/probe.php",
+      "passed": true
+    },
+    {
+      "name": "Private or executable path denied: /storage/probe.html",
+      "passed": true
+    },
+    {
+      "name": "Private or executable path denied: /storage/probe.svg",
+      "passed": true
+    },
+    {
+      "name": "Private or executable path denied: /unexpected.php",
+      "passed": true
+    },
+    {
+      "name": "Private or executable path denied: /database.sql",
+      "passed": true
+    },
+    {
+      "name": "Public logo remains available",
+      "passed": true
+    },
+    {
+      "name": "http new.art-mokhitobon.uz redirects to canonical HTTPS",
+      "passed": true
+    },
+    {
+      "name": "http www.new.art-mokhitobon.uz redirects to canonical HTTPS",
+      "passed": true
+    },
+    {
+      "name": "https www.new.art-mokhitobon.uz redirects to canonical HTTPS",
+      "passed": true
+    },
+    {
+      "name": "Business records preserved",
+      "passed": true
+    },
+    {
+      "name": "Production debug disabled",
+      "passed": true
+    },
+    {
+      "name": "Dedicated sessions encrypted",
+      "passed": true
+    },
+    {
+      "name": "Private uploads have owner-only directory",
+      "passed": true
+    },
+    {
+      "name": "Other FPM user cannot read /var/www/gulzoda_shop/shared/.env",
+      "passed": true
+    },
+    {
+      "name": "Other FPM user cannot read /var/www/gulzoda_shop/current/bootstrap/cache/config.php",
+      "passed": true
+    },
+    {
+      "name": "Other FPM user cannot read /var/www/gulzoda_shop/shared/storage/logs/laravel.log",
+      "passed": true
+    },
+    {
+      "name": "Own FPM user can read its configuration",
+      "passed": true
+    },
+    {
+      "name": "nginx remains active",
+      "passed": true
+    },
+    {
+      "name": "php8.3-fpm remains active",
+      "passed": true
+    }
+  ],
+  "passed": 38,
+  "failed": 0
+}

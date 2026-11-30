@@ -1,0 +1,18 @@
+{
+  "testedAt": "2026-11-30T17:42:29.907Z",
+  "mode": "isolated synthetic browser; no app/server/database writes",
+  "enforcedCsp": "default-src 'none'; script-src 'self'; script-src-attr 'none'; form-action 'self'; base-uri 'none'",
+  "checks": [
+    "Cancel sends no POST under enforced CSP",
+    "Cancel keeps the list open",
+    "Repeated initialization shows exactly one dialog",
+    "Keyboard cancellation sends no POST",
+    "Dynamically inserted forms are also protected",
+    "Confirmation scripts produce no CSP violations",
+    "Approval submits exactly one simulated DELETE form",
+    "Unavailable dialogs fail closed without a POST",
+    "No uncaught JavaScript errors"
+  ],
+  "total": 9,
+  "errors": []
+}

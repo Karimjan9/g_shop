@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-11-30T17:53:33.754948+00:00",
+  "composer": {
+    "exit_code": 0,
+    "vulnerable_packages": 0
+  },
+  "npm": {
+    "exit_code": 0,
+    "vulnerable_packages": 0
+  }
+}

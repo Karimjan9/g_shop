@@ -1,0 +1,1278 @@
+{
+  "codec": "Pillow 12.2.0 / WebP",
+  "sources_unchanged": true,
+  "source_count": 48,
+  "source_bytes": 19156797,
+  "card_320_bytes": 1421042,
+  "display_640_bytes": 4319300,
+  "derivative_bytes": 15917302,
+  "items": [
+    {
+      "source": "/brand/gulzoda-logo.png",
+      "sha256": "3d24a5d975edf807d0574c7e2725d260c406a527754b18ce716d48b85aceff4e",
+      "bytes": 997894,
+      "width": 1254,
+      "height": 1254,
+      "variants": [
+        {
+          "src": "/storefront/optimized/gulzoda-logo-692c21d2adf5-128.webp",
+          "width": 128,
+          "height": 128,
+          "bytes": 15772
+        },
+        {
+          "src": "/storefront/optimized/gulzoda-logo-692c21d2adf5-256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 47444
+        },
+        {
+          "src": "/storefront/optimized/gulzoda-logo-692c21d2adf5-384.webp",
+          "width": 384,
+          "height": 384,
+          "bytes": 98588
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/aksessuar-gul-kashtali-xaltacha.jpg",
+      "sha256": "59c9779a1b0a671dd5990eb64762e85595ebdfeff2162ed0798854e101d04d22",
+      "bytes": 139944,
+      "width": 1200,
+      "height": 1799,
+      "variants": [
+        {
+          "src": "/storefront/optimized/aksessuar-gul-kashtali-xaltacha-1e267fa550e6-320.webp",
+          "width": 320,
+          "height": 480,
+          "bytes": 11580
+        },
+        {
+          "src": "/storefront/optimized/aksessuar-gul-kashtali-xaltacha-1e267fa550e6-640.webp",
+          "width": 640,
+          "height": 959,
+          "bytes": 35152
+        },
+        {
+          "src": "/storefront/optimized/aksessuar-gul-kashtali-xaltacha-1e267fa550e6-1200.webp",
+          "width": 1200,
+          "height": 1799,
+          "bytes": 95748
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/approved-atelier-reference.png",
+      "sha256": "d35213895a01d376721764337942685ae96b87fc15876b3798b3b913b773f4b9",
+      "bytes": 2189642,
+      "width": 921,
+      "height": 1708,
+      "variants": [
+        {
+          "src": "/storefront/optimized/approved-atelier-reference-1bf5ced93ccb-921.webp",
+          "width": 921,
+          "height": 1708,
+          "bytes": 338562
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/baxmal-libos-kashta-detali.jpg",
+      "sha256": "8a0dc3308e922c7cd5ae06a137e3268e63c1f02e542f012ed297dd2469289359",
+      "bytes": 885471,
+      "width": 803,
+      "height": 1200,
+      "variants": [
+        {
+          "src": "/storefront/optimized/baxmal-libos-kashta-detali-f1f005a075f7-320.webp",
+          "width": 320,
+          "height": 478,
+          "bytes": 49000
+        },
+        {
+          "src": "/storefront/optimized/baxmal-libos-kashta-detali-f1f005a075f7-640.webp",
+          "width": 640,
+          "height": 956,
+          "bytes": 149106
+        },
+        {
+          "src": "/storefront/optimized/baxmal-libos-kashta-detali-f1f005a075f7-803.webp",
+          "width": 803,
+          "height": 1200,
+          "bytes": 207330
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/bordo-geometrik-xoch-kashtali-yostiq.jpg",
+      "sha256": "ef9b144d8896756f11ee72694e7b56b1e5586bac4c8af84848c2050102d005c0",
+      "bytes": 112791,
+      "width": 500,
+      "height": 500,
+      "variants": [
+        {
+          "src": "/storefront/optimized/bordo-geometrik-xoch-kashtali-yostiq-20b6e8e8e45f-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 38408
+        },
+        {
+          "src": "/storefront/optimized/bordo-geometrik-xoch-kashtali-yostiq-20b6e8e8e45f-500.webp",
+          "width": 500,
+          "height": 500,
+          "bytes": 94944
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/botanik-kashtali-tabiiy-sumka.jpg",
+      "sha256": "319ac6ab33a14ed08b5757aecd9098f2b60f4b6245a006f7a938335691452c7e",
+      "bytes": 316396,
+      "width": 1200,
+      "height": 1562,
+      "variants": [
+        {
+          "src": "/storefront/optimized/botanik-kashtali-tabiiy-sumka-b9c564ee1b46-320.webp",
+          "width": 320,
+          "height": 417,
+          "bytes": 19886
+        },
+        {
+          "src": "/storefront/optimized/botanik-kashtali-tabiiy-sumka-b9c564ee1b46-640.webp",
+          "width": 640,
+          "height": 833,
+          "bytes": 84534
+        },
+        {
+          "src": "/design/gulzoda/assets/botanik-kashtali-tabiiy-sumka.jpg",
+          "width": 1200,
+          "height": 1562,
+          "bytes": 316396
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/buxoro-kashtali-sumkalar.jpg",
+      "sha256": "7437fb01c845e901c959f4bf1d701580f5a1499329f8fa5bbe442dfbdacd8329",
+      "bytes": 425635,
+      "width": 1280,
+      "height": 960,
+      "variants": [
+        {
+          "src": "/storefront/optimized/buxoro-kashtali-sumkalar-f4f3ae549322-320.webp",
+          "width": 320,
+          "height": 240,
+          "bytes": 34244
+        },
+        {
+          "src": "/storefront/optimized/buxoro-kashtali-sumkalar-f4f3ae549322-640.webp",
+          "width": 640,
+          "height": 480,
+          "bytes": 107712
+        },
+        {
+          "src": "/storefront/optimized/buxoro-kashtali-sumkalar-f4f3ae549322-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 350380
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/buxoro-suzana-yirik-gullar.jpg",
+      "sha256": "7baea2a977e693a218c858adf6ec51ade2c725d1de78bbcca81d8de3ac802d9d",
+      "bytes": 880489,
+      "width": 1280,
+      "height": 1923,
+      "variants": [
+        {
+          "src": "/storefront/optimized/buxoro-suzana-yirik-gullar-eb0ce6359446-320.webp",
+          "width": 320,
+          "height": 481,
+          "bytes": 67210
+        },
+        {
+          "src": "/storefront/optimized/buxoro-suzana-yirik-gullar-eb0ce6359446-640.webp",
+          "width": 640,
+          "height": 962,
+          "bytes": 218070
+        },
+        {
+          "src": "/storefront/optimized/buxoro-suzana-yirik-gullar-eb0ce6359446-1280.webp",
+          "width": 1280,
+          "height": 1923,
+          "bytes": 731182
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/buxoro-zardozi-chopon.jpg",
+      "sha256": "2b62e70ca490164da54b8c98ae00423b297ce92ce2b39b773b769e26d4fc12d2",
+      "bytes": 934195,
+      "width": 800,
+      "height": 1200,
+      "variants": [
+        {
+          "src": "/storefront/optimized/buxoro-zardozi-chopon-5691ceb58d48-320.webp",
+          "width": 320,
+          "height": 480,
+          "bytes": 43180
+        },
+        {
+          "src": "/storefront/optimized/buxoro-zardozi-chopon-5691ceb58d48-640.webp",
+          "width": 640,
+          "height": 960,
+          "bytes": 141236
+        },
+        {
+          "src": "/storefront/optimized/buxoro-zardozi-chopon-5691ceb58d48-800.webp",
+          "width": 800,
+          "height": 1200,
+          "bytes": 205298
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/chambarakda-kashta-tikish-qollar.jpg",
+      "sha256": "8b638274627c8bb5874390c023bbb0dda13dd43feb6b1d9e74d776ef931e4446",
+      "bytes": 220839,
+      "width": 1600,
+      "height": 2400,
+      "variants": [
+        {
+          "src": "/storefront/optimized/chambarakda-kashta-tikish-qollar-316d1398cfc5-320.webp",
+          "width": 320,
+          "height": 480,
+          "bytes": 14086
+        },
+        {
+          "src": "/storefront/optimized/chambarakda-kashta-tikish-qollar-316d1398cfc5-640.webp",
+          "width": 640,
+          "height": 960,
+          "bytes": 32626
+        },
+        {
+          "src": "/storefront/optimized/chambarakda-kashta-tikish-qollar-316d1398cfc5-1280.webp",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 88502
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/chopon-och-rang-kok-gul-naqshli.jpg",
+      "sha256": "fb55eac034a74aa3ffe3cdff54bf3b749900928ff22a5b295726af85fbf27bae",
+      "bytes": 43772,
+      "width": 434,
+      "height": 652,
+      "variants": [
+        {
+          "src": "/storefront/optimized/chopon-och-rang-kok-gul-naqshli-de5cecfc9f97-320.webp",
+          "width": 320,
+          "height": 481,
+          "bytes": 22636
+        },
+        {
+          "src": "/storefront/optimized/chopon-och-rang-kok-gul-naqshli-de5cecfc9f97-434.webp",
+          "width": 434,
+          "height": 652,
+          "bytes": 32332
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/chopon-qora-rangli-gul-kashtali-ilgichda.jpg",
+      "sha256": "f9127563622bb9f8550dc34b87abe78c3c15619b9b1d68324dab47e87c2e3e92",
+      "bytes": 57554,
+      "width": 570,
+      "height": 688,
+      "variants": [
+        {
+          "src": "/storefront/optimized/chopon-qora-rangli-gul-kashtali-ilgichda-3fe6d8ccfe45-320.webp",
+          "width": 320,
+          "height": 386,
+          "bytes": 19080
+        },
+        {
+          "src": "/storefront/optimized/chopon-qora-rangli-gul-kashtali-ilgichda-3fe6d8ccfe45-570.webp",
+          "width": 570,
+          "height": 688,
+          "bytes": 43744
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/gulli-xoch-kashta-tagliklar-va-qaychi.jpg",
+      "sha256": "c8762256812d90394cd50076f413874634cca9ce3d68f3337454765b037bcd1c",
+      "bytes": 496263,
+      "width": 1600,
+      "height": 1600,
+      "variants": [
+        {
+          "src": "/storefront/optimized/gulli-xoch-kashta-tagliklar-va-qaychi-ea273e211306-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 34378
+        },
+        {
+          "src": "/storefront/optimized/gulli-xoch-kashta-tagliklar-va-qaychi-ea273e211306-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 119620
+        },
+        {
+          "src": "/storefront/optimized/gulli-xoch-kashta-tagliklar-va-qaychi-ea273e211306-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 351974
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/jaket-och-rang-gul-kashtali-modelda.jpg",
+      "sha256": "b0221228fba9feb24264bbf968af94964cf26d148727f1b5e3edbae5b389dcde",
+      "bytes": 172338,
+      "width": 853,
+      "height": 1280,
+      "variants": [
+        {
+          "src": "/storefront/optimized/jaket-och-rang-gul-kashtali-modelda-212b9d46bab3-320.webp",
+          "width": 320,
+          "height": 480,
+          "bytes": 28910
+        },
+        {
+          "src": "/storefront/optimized/jaket-och-rang-gul-kashtali-modelda-212b9d46bab3-640.webp",
+          "width": 640,
+          "height": 960,
+          "bytes": 86620
+        },
+        {
+          "src": "/storefront/optimized/jaket-och-rang-gul-kashtali-modelda-212b9d46bab3-853.webp",
+          "width": 853,
+          "height": 1280,
+          "bytes": 125900
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/kashta-detali-chambarakda.jpg",
+      "sha256": "233bef2ec0bc23dd89ceafb51cdca7b840f99aea0eb6df2be18cb773b28a051a",
+      "bytes": 236809,
+      "width": 1600,
+      "height": 901,
+      "variants": [
+        {
+          "src": "/storefront/optimized/kashta-detali-chambarakda-0609615ba0e7-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 18362
+        },
+        {
+          "src": "/storefront/optimized/kashta-detali-chambarakda-0609615ba0e7-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 56964
+        },
+        {
+          "src": "/storefront/optimized/kashta-detali-chambarakda-0609615ba0e7-1280.webp",
+          "width": 1280,
+          "height": 721,
+          "bytes": 161006
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/kok-binafsha-gul-kashtali-suzana.jpg",
+      "sha256": "8671cf4689a8ce0d94f50e5d848c825a93133876d8bf767029cb950353ee34f6",
+      "bytes": 557338,
+      "width": 1280,
+      "height": 960,
+      "variants": [
+        {
+          "src": "/storefront/optimized/kok-binafsha-gul-kashtali-suzana-4625cdffa138-320.webp",
+          "width": 320,
+          "height": 240,
+          "bytes": 43092
+        },
+        {
+          "src": "/storefront/optimized/kok-binafsha-gul-kashtali-suzana-4625cdffa138-640.webp",
+          "width": 640,
+          "height": 480,
+          "bytes": 140862
+        },
+        {
+          "src": "/storefront/optimized/kok-binafsha-gul-kashtali-suzana-4625cdffa138-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 489960
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/milliy-kashtali-yopinchiq.jpg",
+      "sha256": "d8a7b3f88b025b4577751aa594a85f45fd0481e3150c7514bed501668fbcd060",
+      "bytes": 407957,
+      "width": 1280,
+      "height": 1920,
+      "variants": [
+        {
+          "src": "/storefront/optimized/milliy-kashtali-yopinchiq-a769c877e5e1-320.webp",
+          "width": 320,
+          "height": 480,
+          "bytes": 24366
+        },
+        {
+          "src": "/storefront/optimized/milliy-kashtali-yopinchiq-a769c877e5e1-640.webp",
+          "width": 640,
+          "height": 960,
+          "bytes": 87288
+        },
+        {
+          "src": "/storefront/optimized/milliy-kashtali-yopinchiq-a769c877e5e1-1280.webp",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 297658
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/moychechak-gulli-kashtali-yostiqlar.jpg",
+      "sha256": "0b8b76b50adfcb249bce2453f028738b314aa772eefd1a9e88b7b66b3f6613a0",
+      "bytes": 262000,
+      "width": 1200,
+      "height": 1600,
+      "variants": [
+        {
+          "src": "/storefront/optimized/moychechak-gulli-kashtali-yostiqlar-e6331eaf4635-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 25010
+        },
+        {
+          "src": "/storefront/optimized/moychechak-gulli-kashtali-yostiqlar-e6331eaf4635-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 78774
+        },
+        {
+          "src": "/storefront/optimized/moychechak-gulli-kashtali-yostiqlar-e6331eaf4635-1200.webp",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 229672
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/nukus-suzana-devor-kashtasi.jpg",
+      "sha256": "f839c77d719d5714953cc634221b978bdde148f2b0800eb5cb2f07359e051b6e",
+      "bytes": 592601,
+      "width": 1280,
+      "height": 1075,
+      "variants": [
+        {
+          "src": "/storefront/optimized/nukus-suzana-devor-kashtasi-e3ed06639d3d-320.webp",
+          "width": 320,
+          "height": 269,
+          "bytes": 36218
+        },
+        {
+          "src": "/storefront/optimized/nukus-suzana-devor-kashtasi-e3ed06639d3d-640.webp",
+          "width": 640,
+          "height": 538,
+          "bytes": 140184
+        },
+        {
+          "src": "/storefront/optimized/nukus-suzana-devor-kashtasi-e3ed06639d3d-1280.webp",
+          "width": 1280,
+          "height": 1075,
+          "bytes": 525528
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/ochiq-havoda-gul-kashtalash-qollar.jpg",
+      "sha256": "48185414db18a9366501b27b8d91241a017a8d17fe8294a6dd5ada38aa317752",
+      "bytes": 140023,
+      "width": 1600,
+      "height": 900,
+      "variants": [
+        {
+          "src": "/storefront/optimized/ochiq-havoda-gul-kashtalash-qollar-7a53ce9b555c-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 7476
+        },
+        {
+          "src": "/storefront/optimized/ochiq-havoda-gul-kashtalash-qollar-7a53ce9b555c-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 19156
+        },
+        {
+          "src": "/storefront/optimized/ochiq-havoda-gul-kashtalash-qollar-7a53ce9b555c-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 81560
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/oq-suzana-rangli-rozetka-gullar.jpg",
+      "sha256": "88165ca262a76e7a801b3176fb2fa40deb92bdb27d3d33adecaec0686fc0c265",
+      "bytes": 1291475,
+      "width": 800,
+      "height": 1200,
+      "variants": [
+        {
+          "src": "/storefront/optimized/oq-suzana-rangli-rozetka-gullar-5bdff350df06-320.webp",
+          "width": 320,
+          "height": 480,
+          "bytes": 71830
+        },
+        {
+          "src": "/storefront/optimized/oq-suzana-rangli-rozetka-gullar-5bdff350df06-640.webp",
+          "width": 640,
+          "height": 960,
+          "bytes": 209206
+        },
+        {
+          "src": "/storefront/optimized/oq-suzana-rangli-rozetka-gullar-5bdff350df06-800.webp",
+          "width": 800,
+          "height": 1200,
+          "bytes": 290342
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/pushti-orxideya-kashtasi-asboblar.jpg",
+      "sha256": "4d4f5629975894831b0496c3ece1d21eab1bc6d9f4e5694337ecf8f0d001ad84",
+      "bytes": 540065,
+      "width": 1600,
+      "height": 2139,
+      "variants": [
+        {
+          "src": "/storefront/optimized/pushti-orxideya-kashtasi-asboblar-811891f94f89-320.webp",
+          "width": 320,
+          "height": 428,
+          "bytes": 35614
+        },
+        {
+          "src": "/storefront/optimized/pushti-orxideya-kashtasi-asboblar-811891f94f89-640.webp",
+          "width": 640,
+          "height": 856,
+          "bytes": 116508
+        },
+        {
+          "src": "/storefront/optimized/pushti-orxideya-kashtasi-asboblar-811891f94f89-1280.webp",
+          "width": 1280,
+          "height": 1711,
+          "bytes": 360388
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/qizil-gul-kashtali-bej-sumka.jpg",
+      "sha256": "352ad64989a52959f5c1d5a84f73c018928e22cbe55bf3313ef5734e827b9f1e",
+      "bytes": 65178,
+      "width": 1200,
+      "height": 800,
+      "variants": [
+        {
+          "src": "/storefront/optimized/qizil-gul-kashtali-bej-sumka-3480da1a8da6-320.webp",
+          "width": 320,
+          "height": 213,
+          "bytes": 6700
+        },
+        {
+          "src": "/storefront/optimized/qizil-gul-kashtali-bej-sumka-3480da1a8da6-640.webp",
+          "width": 640,
+          "height": 427,
+          "bytes": 18248
+        },
+        {
+          "src": "/storefront/optimized/qizil-gul-kashtali-bej-sumka-3480da1a8da6-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 46238
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/qizil-yengdagi-gul-kashta-detali.jpg",
+      "sha256": "36c4436944640465b9bbaef77e5e841e3655b10f311dc9e7cc58b23b7f64d53d",
+      "bytes": 275194,
+      "width": 1600,
+      "height": 2000,
+      "variants": [
+        {
+          "src": "/storefront/optimized/qizil-yengdagi-gul-kashta-detali-3afecaa6b53e-320.webp",
+          "width": 320,
+          "height": 400,
+          "bytes": 15422
+        },
+        {
+          "src": "/storefront/optimized/qizil-yengdagi-gul-kashta-detali-3afecaa6b53e-640.webp",
+          "width": 640,
+          "height": 800,
+          "bytes": 49554
+        },
+        {
+          "src": "/storefront/optimized/qizil-yengdagi-gul-kashta-detali-3afecaa6b53e-1280.webp",
+          "width": 1280,
+          "height": 1600,
+          "bytes": 158474
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/qolda-gul-kashtalash-jarayoni.jpg",
+      "sha256": "f5acc1693335f7656b977bf505d14b148dbb5cd525be6babe49e775ff36ea4f8",
+      "bytes": 237140,
+      "width": 1600,
+      "height": 2400,
+      "variants": [
+        {
+          "src": "/storefront/optimized/qolda-gul-kashtalash-jarayoni-143b43adeac9-320.webp",
+          "width": 320,
+          "height": 480,
+          "bytes": 12568
+        },
+        {
+          "src": "/storefront/optimized/qolda-gul-kashtalash-jarayoni-143b43adeac9-640.webp",
+          "width": 640,
+          "height": 960,
+          "bytes": 33802
+        },
+        {
+          "src": "/storefront/optimized/qolda-gul-kashtalash-jarayoni-143b43adeac9-1280.webp",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 96154
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/qora-matoda-qizil-gul-kashta.jpg",
+      "sha256": "6c449223873cbee2b90b6104a52a332a490046af25b721d491d1b29238e8e796",
+      "bytes": 542783,
+      "width": 1600,
+      "height": 1060,
+      "variants": [
+        {
+          "src": "/storefront/optimized/qora-matoda-qizil-gul-kashta-97bdb194f57e-320.webp",
+          "width": 320,
+          "height": 212,
+          "bytes": 32978
+        },
+        {
+          "src": "/storefront/optimized/qora-matoda-qizil-gul-kashta-97bdb194f57e-640.webp",
+          "width": 640,
+          "height": 424,
+          "bytes": 125400
+        },
+        {
+          "src": "/storefront/optimized/qora-matoda-qizil-gul-kashta-97bdb194f57e-1280.webp",
+          "width": 1280,
+          "height": 848,
+          "bytes": 426590
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/qora-naqsh-kashtali-oq-kofta.jpg",
+      "sha256": "69875f86c560fe1ce8200efeccd03a171c85b1a8d5f0ed7b70f7450c79ae55c5",
+      "bytes": 249042,
+      "width": 1200,
+      "height": 1600,
+      "variants": [
+        {
+          "src": "/storefront/optimized/qora-naqsh-kashtali-oq-kofta-13844c9d00e5-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 30394
+        },
+        {
+          "src": "/storefront/optimized/qora-naqsh-kashtali-oq-kofta-13844c9d00e5-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 83404
+        },
+        {
+          "src": "/storefront/optimized/qora-naqsh-kashtali-oq-kofta-13844c9d00e5-1200.webp",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 201216
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/qoraqalpoq-kashtali-doppilar.jpg",
+      "sha256": "967300ce0c339a168835288c2bd049fd7c32d24aae533b9d87a62be9108f3bd0",
+      "bytes": 209646,
+      "width": 1280,
+      "height": 700,
+      "variants": [
+        {
+          "src": "/storefront/optimized/qoraqalpoq-kashtali-doppilar-53fd66f5ca1e-320.webp",
+          "width": 320,
+          "height": 175,
+          "bytes": 16590
+        },
+        {
+          "src": "/storefront/optimized/qoraqalpoq-kashtali-doppilar-53fd66f5ca1e-640.webp",
+          "width": 640,
+          "height": 350,
+          "bytes": 52452
+        },
+        {
+          "src": "/storefront/optimized/qoraqalpoq-kashtali-doppilar-53fd66f5ca1e-1280.webp",
+          "width": 1280,
+          "height": 700,
+          "bytes": 153272
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/rangli-gullar-kashtalangan-mato-detali.jpg",
+      "sha256": "ecd8181e0eefedd2641410c35e41c118d0c47a5b8dfe80449c64cacc23b556ff",
+      "bytes": 640542,
+      "width": 1600,
+      "height": 1215,
+      "variants": [
+        {
+          "src": "/storefront/optimized/rangli-gullar-kashtalangan-mato-detali-341aee38e3db-320.webp",
+          "width": 320,
+          "height": 243,
+          "bytes": 40860
+        },
+        {
+          "src": "/storefront/optimized/rangli-gullar-kashtalangan-mato-detali-341aee38e3db-640.webp",
+          "width": 640,
+          "height": 486,
+          "bytes": 139864
+        },
+        {
+          "src": "/storefront/optimized/rangli-gullar-kashtalangan-mato-detali-341aee38e3db-1280.webp",
+          "width": 1280,
+          "height": 972,
+          "bytes": 475136
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/rangli-kashta-iplar-qutisi.jpg",
+      "sha256": "8dbea6d227fc68a4043952fa4fb63409003fd6b6b07e2d48121ce30e812e6688",
+      "bytes": 175092,
+      "width": 1600,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/storefront/optimized/rangli-kashta-iplar-qutisi-cdd70b1aff92-320.webp",
+          "width": 320,
+          "height": 213,
+          "bytes": 16996
+        },
+        {
+          "src": "/storefront/optimized/rangli-kashta-iplar-qutisi-cdd70b1aff92-640.webp",
+          "width": 640,
+          "height": 427,
+          "bytes": 39988
+        },
+        {
+          "src": "/storefront/optimized/rangli-kashta-iplar-qutisi-cdd70b1aff92-1280.webp",
+          "width": 1280,
+          "height": 854,
+          "bytes": 95030
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/rangli-osimlik-naqshli-kashtali-doppi.jpg",
+      "sha256": "46ac15eda1f3e7cec827a6cafd78048ecf4ba47bf71b2ce0c6cf9d9e91fc6973",
+      "bytes": 233333,
+      "width": 960,
+      "height": 1280,
+      "variants": [
+        {
+          "src": "/storefront/optimized/rangli-osimlik-naqshli-kashtali-doppi-451f03874cc5-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 27032
+        },
+        {
+          "src": "/storefront/optimized/rangli-osimlik-naqshli-kashtali-doppi-451f03874cc5-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 83174
+        },
+        {
+          "src": "/storefront/optimized/rangli-osimlik-naqshli-kashtali-doppi-451f03874cc5-960.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 165108
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/rangli-suzana-gul-naqshlari.jpg",
+      "sha256": "00425530069e2785c25107fb3b6d3166e4b69b843dfad845f024ae9cf9c59c08",
+      "bytes": 469985,
+      "width": 960,
+      "height": 1436,
+      "variants": [
+        {
+          "src": "/storefront/optimized/rangli-suzana-gul-naqshlari-5e6676ab370d-320.webp",
+          "width": 320,
+          "height": 479,
+          "bytes": 46242
+        },
+        {
+          "src": "/storefront/optimized/rangli-suzana-gul-naqshlari-5e6676ab370d-640.webp",
+          "width": 640,
+          "height": 957,
+          "bytes": 183818
+        },
+        {
+          "src": "/storefront/optimized/rangli-suzana-gul-naqshlari-5e6676ab370d-960.webp",
+          "width": 960,
+          "height": 1436,
+          "bytes": 385450
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/sariq-gul-kashtali-yashil-sumka.jpg",
+      "sha256": "b7128205ac7cebf5d668bd6067294f520ec7da7965864c55b4efecfe7a1c8799",
+      "bytes": 352639,
+      "width": 1200,
+      "height": 1800,
+      "variants": [
+        {
+          "src": "/storefront/optimized/sariq-gul-kashtali-yashil-sumka-10dc0ddad9f2-320.webp",
+          "width": 320,
+          "height": 480,
+          "bytes": 16092
+        },
+        {
+          "src": "/storefront/optimized/sariq-gul-kashtali-yashil-sumka-10dc0ddad9f2-640.webp",
+          "width": 640,
+          "height": 960,
+          "bytes": 78302
+        },
+        {
+          "src": "/design/gulzoda/assets/sariq-gul-kashtali-yashil-sumka.jpg",
+          "width": 1200,
+          "height": 1800,
+          "bytes": 352639
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/sham-yonida-qizil-gul-kashtalash.jpg",
+      "sha256": "094767dcb2056118a31b738393cbcae251a12a0e24652d43f895eda0faa1e533",
+      "bytes": 601871,
+      "width": 1600,
+      "height": 2133,
+      "variants": [
+        {
+          "src": "/storefront/optimized/sham-yonida-qizil-gul-kashtalash-3eac5e11e670-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 34306
+        },
+        {
+          "src": "/storefront/optimized/sham-yonida-qizil-gul-kashtalash-3eac5e11e670-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 115294
+        },
+        {
+          "src": "/storefront/optimized/sham-yonida-qizil-gul-kashtalash-3eac5e11e670-1280.webp",
+          "width": 1280,
+          "height": 1706,
+          "bytes": 406648
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/sumka-krem-anor-gul-kashtali-eshikda.jpg",
+      "sha256": "4a46105be6106e37de9994fae96373940991b15236aa86743bd37279963ef924",
+      "bytes": 171048,
+      "width": 1100,
+      "height": 1100,
+      "variants": [
+        {
+          "src": "/storefront/optimized/sumka-krem-anor-gul-kashtali-eshikda-ced49211b98b-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 16794
+        },
+        {
+          "src": "/storefront/optimized/sumka-krem-anor-gul-kashtali-eshikda-ced49211b98b-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 47314
+        },
+        {
+          "src": "/storefront/optimized/sumka-krem-anor-gul-kashtali-eshikda-ced49211b98b-1100.webp",
+          "width": 1100,
+          "height": 1100,
+          "bytes": 117050
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/sumka-krem-qizil-gul-kashtali.jpg",
+      "sha256": "5d27bc4d1d6a164559f768db044f7dfc2d2d7566b8b0e7683b952eb9d47070a2",
+      "bytes": 110690,
+      "width": 685,
+      "height": 1280,
+      "variants": [
+        {
+          "src": "/storefront/optimized/sumka-krem-qizil-gul-kashtali-65060cf3cfa0-320.webp",
+          "width": 320,
+          "height": 598,
+          "bytes": 27620
+        },
+        {
+          "src": "/storefront/optimized/sumka-krem-qizil-gul-kashtali-65060cf3cfa0-640.webp",
+          "width": 640,
+          "height": 1196,
+          "bytes": 66548
+        },
+        {
+          "src": "/storefront/optimized/sumka-krem-qizil-gul-kashtali-65060cf3cfa0-685.webp",
+          "width": 685,
+          "height": 1280,
+          "bytes": 72222
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/sumka-krem-qizil-kok-gul-kashtali.jpg",
+      "sha256": "8be7a721b570e2cae89941919d8216d65a93ab13a73e265a69c43e8a5f3eb7db",
+      "bytes": 239387,
+      "width": 1140,
+      "height": 1140,
+      "variants": [
+        {
+          "src": "/storefront/optimized/sumka-krem-qizil-kok-gul-kashtali-2d2033695073-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 21636
+        },
+        {
+          "src": "/storefront/optimized/sumka-krem-qizil-kok-gul-kashtali-2d2033695073-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 74046
+        },
+        {
+          "src": "/storefront/optimized/sumka-krem-qizil-kok-gul-kashtali-2d2033695073-1140.webp",
+          "width": 1140,
+          "height": 1140,
+          "bytes": 210198
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/suzana-daraxt-qush-va-hayvon-naqshli.jpg",
+      "sha256": "9d4cfb1f7f2a4b3a69096738cd8c0726149d98fe9c36cf66f4bcad2c0ded4f1c",
+      "bytes": 370709,
+      "width": 960,
+      "height": 1280,
+      "variants": [
+        {
+          "src": "/storefront/optimized/suzana-daraxt-qush-va-hayvon-naqshli-ad888961cd03-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 59632
+        },
+        {
+          "src": "/storefront/optimized/suzana-daraxt-qush-va-hayvon-naqshli-ad888961cd03-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 187740
+        },
+        {
+          "src": "/storefront/optimized/suzana-daraxt-qush-va-hayvon-naqshli-ad888961cd03-960.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 366248
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/suzana-och-rang-anor-va-gul-naqshli.jpg",
+      "sha256": "73bf3c7a766df4a0bd6193f4de8f44dcd2d23a72a2bea98e795afa096bc218fb",
+      "bytes": 269323,
+      "width": 960,
+      "height": 1280,
+      "variants": [
+        {
+          "src": "/storefront/optimized/suzana-och-rang-anor-va-gul-naqshli-808e2ca60839-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 46286
+        },
+        {
+          "src": "/storefront/optimized/suzana-och-rang-anor-va-gul-naqshli-808e2ca60839-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 126286
+        },
+        {
+          "src": "/storefront/optimized/suzana-och-rang-anor-va-gul-naqshli-808e2ca60839-960.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 226246
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/suzana-och-rang-gul-va-qush-naqshli.jpg",
+      "sha256": "10eea854e7e261443eedb899f77f865d011cf39009c55882168941c89cf21050",
+      "bytes": 248962,
+      "width": 960,
+      "height": 1280,
+      "variants": [
+        {
+          "src": "/storefront/optimized/suzana-och-rang-gul-va-qush-naqshli-6899b5e9c464-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 44404
+        },
+        {
+          "src": "/storefront/optimized/suzana-och-rang-gul-va-qush-naqshli-6899b5e9c464-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 116796
+        },
+        {
+          "src": "/storefront/optimized/suzana-och-rang-gul-va-qush-naqshli-6899b5e9c464-960.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 198356
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/suzana-romb-naqshli-yolak-umumiy.jpg",
+      "sha256": "d89b8d535d41a9cdc619de45f3d1ab8563761ac1560811dd6aae11a70b9b0b78",
+      "bytes": 295230,
+      "width": 960,
+      "height": 1280,
+      "variants": [
+        {
+          "src": "/storefront/optimized/suzana-romb-naqshli-yolak-umumiy-edbb64db7483-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 56432
+        },
+        {
+          "src": "/storefront/optimized/suzana-romb-naqshli-yolak-umumiy-edbb64db7483-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 150844
+        },
+        {
+          "src": "/storefront/optimized/suzana-romb-naqshli-yolak-umumiy-edbb64db7483-960.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 256700
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/suzana-romb-naqshli-yolak-yaqin.jpg",
+      "sha256": "80fcae436791e3d0c437cfb93bbdadc984a72cf770ba2e4d24db0c8373e2dcdf",
+      "bytes": 348759,
+      "width": 960,
+      "height": 1280,
+      "variants": [
+        {
+          "src": "/storefront/optimized/suzana-romb-naqshli-yolak-yaqin-d19abda55ad3-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 61350
+        },
+        {
+          "src": "/storefront/optimized/suzana-romb-naqshli-yolak-yaqin-d19abda55ad3-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 177062
+        },
+        {
+          "src": "/storefront/optimized/suzana-romb-naqshli-yolak-yaqin-d19abda55ad3-960.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 325290
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/suzana-romb-va-gul-naqshli-devorda.jpg",
+      "sha256": "3054c91cb7bf8bae271c079d9ff8199a34d3dfdca43e1715348ca5c63034873b",
+      "bytes": 168065,
+      "width": 1280,
+      "height": 766,
+      "variants": [
+        {
+          "src": "/storefront/optimized/suzana-romb-va-gul-naqshli-devorda-c52b5a357059-320.webp",
+          "width": 320,
+          "height": 192,
+          "bytes": 21650
+        },
+        {
+          "src": "/storefront/optimized/suzana-romb-va-gul-naqshli-devorda-c52b5a357059-640.webp",
+          "width": 640,
+          "height": 383,
+          "bytes": 75726
+        },
+        {
+          "src": "/design/gulzoda/assets/suzana-romb-va-gul-naqshli-devorda.jpg",
+          "width": 1280,
+          "height": 766,
+          "bytes": 168065
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/toshkent-gul-kashtali-doppi.jpg",
+      "sha256": "dbf60ca2b6e1ff7557e330a5041252990b85387a45df91192b1d9fac6219db03",
+      "bytes": 216589,
+      "width": 1280,
+      "height": 960,
+      "variants": [
+        {
+          "src": "/storefront/optimized/toshkent-gul-kashtali-doppi-262cd4a89e7b-320.webp",
+          "width": 320,
+          "height": 240,
+          "bytes": 11586
+        },
+        {
+          "src": "/storefront/optimized/toshkent-gul-kashtali-doppi-262cd4a89e7b-640.webp",
+          "width": 640,
+          "height": 480,
+          "bytes": 42924
+        },
+        {
+          "src": "/storefront/optimized/toshkent-gul-kashtali-doppi-262cd4a89e7b-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 168130
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/turkcha-kashtali-yostiq.jpg",
+      "sha256": "9623491f50e33af532b895d75f169709660a2a8030e89a77b4aadf014a20de75",
+      "bytes": 379487,
+      "width": 1280,
+      "height": 853,
+      "variants": [
+        {
+          "src": "/storefront/optimized/turkcha-kashtali-yostiq-ad52cae45ea1-320.webp",
+          "width": 320,
+          "height": 213,
+          "bytes": 25736
+        },
+        {
+          "src": "/storefront/optimized/turkcha-kashtali-yostiq-ad52cae45ea1-640.webp",
+          "width": 640,
+          "height": 426,
+          "bytes": 101706
+        },
+        {
+          "src": "/storefront/optimized/turkcha-kashtali-yostiq-ad52cae45ea1-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 330038
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/uy-va-osimlik-kashtali-oq-ustki-koylak.jpg",
+      "sha256": "4c0fcff1980b8ef8bf9cd45c1852b3d2be9d83b056ff2d5744c1e7831ffbafd9",
+      "bytes": 150964,
+      "width": 1200,
+      "height": 1800,
+      "variants": [
+        {
+          "src": "/storefront/optimized/uy-va-osimlik-kashtali-oq-ustki-koylak-d5263f2aae2d-320.webp",
+          "width": 320,
+          "height": 480,
+          "bytes": 15804
+        },
+        {
+          "src": "/storefront/optimized/uy-va-osimlik-kashtali-oq-ustki-koylak-d5263f2aae2d-640.webp",
+          "width": 640,
+          "height": 960,
+          "bytes": 41510
+        },
+        {
+          "src": "/storefront/optimized/uy-va-osimlik-kashtali-oq-ustki-koylak-d5263f2aae2d-1200.webp",
+          "width": 1200,
+          "height": 1800,
+          "bytes": 105100
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/yostiq-krem-kok-anor-naqshli-divanda.jpg",
+      "sha256": "8eda187ac276c7487d16643f3fceb8655cf5692414e83b83b103a9f1a9b128db",
+      "bytes": 37256,
+      "width": 335,
+      "height": 597,
+      "variants": [
+        {
+          "src": "/storefront/optimized/yostiq-krem-kok-anor-naqshli-divanda-7ce3d3334207-320.webp",
+          "width": 320,
+          "height": 570,
+          "bytes": 43596
+        },
+        {
+          "src": "/design/gulzoda/assets/yostiq-krem-kok-anor-naqshli-divanda.jpg",
+          "width": 335,
+          "height": 597,
+          "bytes": 37256
+        }
+      ]
+    },
+    {
+      "source": "/design/gulzoda/assets/yostiq-oq-qizil-kok-gul-kashtali-skameykada.jpg",
+      "sha256": "0878f1fccbed07be75485a832b9eb5c8a19f628c372afad1c4dfa37ea6efbbb1",
+      "bytes": 196392,
+      "width": 1000,
+      "height": 1181,
+      "variants": [
+        {
+          "src": "/storefront/optimized/yostiq-oq-qizil-kok-gul-kashtali-skameykada-2f7870210576-320.webp",
+          "width": 320,
+          "height": 378,
+          "bytes": 27770
+        },
+        {
+          "src": "/storefront/optimized/yostiq-oq-qizil-kok-gul-kashtali-skameykada-2f7870210576-640.webp",
+          "width": 640,
+          "height": 756,
+          "bytes": 75604
+        },
+        {
+          "src": "/storefront/optimized/yostiq-oq-qizil-kok-gul-kashtali-skameykada-2f7870210576-1000.webp",
+          "width": 1000,
+          "height": 1181,
+          "bytes": 136528
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "No source photograph, original logo or approved artwork was overwritten.",
+    "Derivatives only resize and encode public sources; they do not retouch, synthesize or alter photo subjects.",
+    "Photographs retain their aspect ratio and colour profile; logo WebP copies retain alpha and use lossless encoding.",
+    "Unknown or newly uploaded images retain the original URL until deliberately included in a later build.",
+    "Hero is the complete approved reference artwork encoded at its native dimensions; existing CSS crop coordinates are unchanged."
+  ]
+}

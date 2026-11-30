@@ -77,7 +77,7 @@
                                 <td class="admin-actions-cell" data-label="Amallar"><div class="admin-row-actions">
                                     <a href="{{ $editUrl }}" class="admin-row-edit" aria-label="{{ $resource['singular'] }} #{{ $record->getKey() }} — tahrirlash">Tahrirlash ↗</a>
                                     @if ($resource['delete'])
-                                        <form method="POST" action="{{ route('admin.resources.destroy', ['resource' => $resource['key'], 'record' => $record->getKey()], false) }}" onsubmit="return confirm('Bu yozuvni o‘chirasizmi? Bu amalni qaytarib bo‘lmaydi.');">@csrf @method('DELETE')<button type="submit" class="admin-row-delete">O‘chirish</button></form>
+                                        <form method="POST" action="{{ route('admin.resources.destroy', ['resource' => $resource['key'], 'record' => $record->getKey()], false) }}" data-confirm-message="{{ 'Bu yozuvni o‘chirasizmi? Bu amalni qaytarib bo‘lmaydi.' }}">@csrf @method('DELETE')<button type="submit" class="admin-row-delete">O‘chirish</button></form>
                                     @endif
                                 </div></td>
                             </tr>

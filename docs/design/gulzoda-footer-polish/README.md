@@ -1,0 +1,11 @@
+# Meros footer refinement — 2026-11-30
+
+The approved burgundy Meros footer keeps its existing opening, brand, catalog, atelier and contact placement. Category and atelier links now have individual gold embroidery icons, subtle framed rows and hover feedback. Contact buttons use circular icon badges and a balanced Telegram / Instagram / phone layout. The consultation action has a stitched cream label with a needle and floral detail; photo credits and the return-to-top link also have icons.
+
+Original code-native SVGs are in `public/storefront/footer-icons.js`. They are decorative, hidden from assistive technology and paired with visible labels. Styling is scoped to Meros; the Nafis and Imzo concepts retain their existing presentation. Labels remain at least 14px, Meros controls have at least 44px touch targets, keyboard focus stays visible, and reduced-motion preferences disable transitions.
+
+`footer-variants.js` preserves the existing catalog filters, section anchors, cart, consultation and source hooks. An optional content renderer in `contactLink()` allows the footer's contact styling while retaining the same URL validation, live Telegram bot link and demo phone/Instagram guards. The shared storefront module imports the changed footer with a new version query so visitors receive the new module after refreshing.
+
+Local browser checks cover UZ/RU/EN at 1440, 768, 390 and 320px, icon/label fit, real category and atelier navigation, cart/source actions, consultation focus, contact guards, hover/focus/reduced motion and historical-footer regression samples. All 30 passed. Relevant PHP verification: 18 tests / 267 assertions; JavaScript syntax and source whitespace checks passed. Browser tests create no business records. Reports and desktop/mobile screenshots are alongside this file; production results and the bounded deployment receipt are recorded separately.
+
+The four runtime files are deployed at https://new.art-mokhitobon.uz/#sayt-footer. Their previous live contents were checked against the committed baseline and backed up privately; all uploaded hashes match the local files. Production browser verification also passed all 30 checks with normal HTTPS certificate validation, zero JavaScript/HTTP failures and zero business mutations. See `production-verification.json`, `production-*.png` and `deployment.json`.

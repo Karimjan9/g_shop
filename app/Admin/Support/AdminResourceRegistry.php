@@ -820,7 +820,7 @@ class AdminResourceRegistry
                             ['name' => 'login', 'label' => 'Login', 'type' => 'text', 'rules' => fn (?Model $record): array => ['required', 'string', 'max:255', Rule::unique('users', 'login')->ignore($record?->getKey())]],
                             ['name' => 'email', 'label' => 'Elektron pochta', 'type' => 'email', 'rules' => fn (?Model $record): array => ['required', 'email', 'max:255', Rule::unique('users', 'email')->ignore($record?->getKey())]],
                             ['name' => 'role', 'label' => 'Ruxsat darajasi', 'type' => 'select', 'rules' => ['required', 'string', Rule::exists('roles', 'name')->where('guard_name', 'web')], 'options' => fn (): array => Role::query()->where('guard_name', 'web')->orderBy('name')->pluck('name', 'name')->all()],
-                            ['name' => 'password', 'label' => 'Parol', 'type' => 'password', 'rules' => fn (?Model $record): array => [$record ? 'nullable' : 'required', 'string', 'min:8']],
+                            ['name' => 'password', 'label' => 'Parol', 'type' => 'password', 'rules' => fn (?Model $record): array => [$record ? 'nullable' : 'required', 'string', 'min:8', 'max:1024']],
                         ],
                     ],
                 ],

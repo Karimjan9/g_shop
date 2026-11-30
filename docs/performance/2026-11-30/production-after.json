@@ -1,0 +1,487 @@
+{
+  "phase": "after",
+  "checkedAt": "2026-11-30T18:47:43.883Z",
+  "base": "https://new.art-mokhitobon.uz",
+  "conditions": {
+    "viewport": "390x844",
+    "deviceScaleFactor": 2,
+    "downloadMbps": 1.6,
+    "latencyMs": 100,
+    "cpuSlowdown": 4,
+    "coldCache": true
+  },
+  "runs": [
+    {
+      "name": "storefront-1",
+      "status": 200,
+      "metrics": {
+        "ttfb": 442.5,
+        "fcp": 5416,
+        "domContentLoaded": 2955.60000000149,
+        "load": 4929.10000000149,
+        "lcp": 5416,
+        "cls": 0,
+        "longTasks": 2303,
+        "lcpElement": "https://new.art-mokhitobon.uz/storefront/optimized/approved-atelier-reference-1bf5ced93ccb-921.webp",
+        "domNodes": 1857
+      },
+      "requestCount": 13,
+      "transferBytes": 544875,
+      "resources": [
+        {
+          "path": "/",
+          "type": "Document",
+          "mime": "text/html",
+          "status": 200,
+          "bytes": 77336,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/approved-atelier-reference-1bf5ced93ccb-921.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 339126,
+          "encoding": null
+        },
+        {
+          "path": "/build/assets/storefront-DbYRCO0W.css",
+          "type": "Stylesheet",
+          "mime": "text/css",
+          "status": 200,
+          "bytes": 28669,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/build/assets/storefront-D15Jflju.js",
+          "type": "Script",
+          "mime": "application/javascript",
+          "status": 200,
+          "bytes": 43589,
+          "encoding": "gzip"
+        },
+        {
+          "path": "image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23800827' stroke-width='1.5'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E",
+          "type": "Image",
+          "mime": "image/svg+xml",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/gulzoda-logo-692c21d2adf5-256.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 48006,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/buxoro-zardozi-chopon-5691ceb58d48-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/rangli-suzana-gul-naqshlari-5e6676ab370d-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/turkcha-kashtali-yostiq-ad52cae45ea1-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/gulzoda-icon-692c21d2adf5-64.png",
+          "type": "Other",
+          "mime": "image/png",
+          "status": 200,
+          "bytes": 8149,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/qoraqalpoq-kashtali-doppilar-53fd66f5ca1e-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/buxoro-kashtali-sumkalar-f4f3ae549322-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/ochiq-havoda-gul-kashtalash-qollar-7a53ce9b555c-1280.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "storefront-2",
+      "status": 200,
+      "metrics": {
+        "ttfb": 544.3999999985099,
+        "fcp": 3540,
+        "domContentLoaded": 2448.6999999955297,
+        "load": 9915.19999999553,
+        "lcp": 3888,
+        "cls": 0,
+        "longTasks": 946,
+        "lcpElement": "https://new.art-mokhitobon.uz/storefront/optimized/approved-atelier-reference-1bf5ced93ccb-921.webp",
+        "domNodes": 1857
+      },
+      "requestCount": 18,
+      "transferBytes": 1766171,
+      "resources": [
+        {
+          "path": "/",
+          "type": "Document",
+          "mime": "text/html",
+          "status": 200,
+          "bytes": 77329,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/approved-atelier-reference-1bf5ced93ccb-921.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 339126,
+          "encoding": null
+        },
+        {
+          "path": "/build/assets/storefront-DbYRCO0W.css",
+          "type": "Stylesheet",
+          "mime": "text/css",
+          "status": 200,
+          "bytes": 28669,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/build/assets/storefront-D15Jflju.js",
+          "type": "Script",
+          "mime": "application/javascript",
+          "status": 200,
+          "bytes": 43589,
+          "encoding": "gzip"
+        },
+        {
+          "path": "image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23800827' stroke-width='1.5'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E",
+          "type": "Image",
+          "mime": "image/svg+xml",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/gulzoda-logo-692c21d2adf5-256.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 48006,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/buxoro-zardozi-chopon-5691ceb58d48-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 141800,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/rangli-suzana-gul-naqshlari-5e6676ab370d-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 184382,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/turkcha-kashtali-yostiq-ad52cae45ea1-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 102270,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/buxoro-kashtali-sumkalar-f4f3ae549322-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 108276,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/ochiq-havoda-gul-kashtalash-qollar-7a53ce9b555c-1280.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 82123,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/qoraqalpoq-kashtali-doppilar-53fd66f5ca1e-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 53014,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/rangli-gullar-kashtalangan-mato-detali-341aee38e3db-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 140428,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/sham-yonida-qizil-gul-kashtalash-3eac5e11e670-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 115858,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/qizil-yengdagi-gul-kashta-detali-3afecaa6b53e-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 50116,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/qora-matoda-qizil-gul-kashta-97bdb194f57e-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 125964,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/pushti-orxideya-kashtasi-asboblar-811891f94f89-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 117072,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/gulzoda-icon-692c21d2adf5-64.png",
+          "type": "Other",
+          "mime": "image/png",
+          "status": 200,
+          "bytes": 8149,
+          "encoding": null
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "storefront-3",
+      "status": 200,
+      "metrics": {
+        "ttfb": 362.5,
+        "fcp": 4460,
+        "domContentLoaded": 2385.0999999940395,
+        "load": 4428.5999999940395,
+        "lcp": 4460,
+        "cls": 0,
+        "longTasks": 2367,
+        "lcpElement": "https://new.art-mokhitobon.uz/storefront/optimized/approved-atelier-reference-1bf5ced93ccb-921.webp",
+        "domNodes": 1857
+      },
+      "requestCount": 13,
+      "transferBytes": 544875,
+      "resources": [
+        {
+          "path": "/",
+          "type": "Document",
+          "mime": "text/html",
+          "status": 200,
+          "bytes": 77336,
+          "encoding": null
+        },
+        {
+          "path": "/build/assets/storefront-DbYRCO0W.css",
+          "type": "Stylesheet",
+          "mime": "text/css",
+          "status": 200,
+          "bytes": 28669,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/storefront/optimized/approved-atelier-reference-1bf5ced93ccb-921.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 339126,
+          "encoding": null
+        },
+        {
+          "path": "/build/assets/storefront-D15Jflju.js",
+          "type": "Script",
+          "mime": "application/javascript",
+          "status": 200,
+          "bytes": 43589,
+          "encoding": "gzip"
+        },
+        {
+          "path": "image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23800827' stroke-width='1.5'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E",
+          "type": "Image",
+          "mime": "image/svg+xml",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/gulzoda-logo-692c21d2adf5-256.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 48006,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/rangli-suzana-gul-naqshlari-5e6676ab370d-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/buxoro-zardozi-chopon-5691ceb58d48-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/turkcha-kashtali-yostiq-ad52cae45ea1-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/gulzoda-icon-692c21d2adf5-64.png",
+          "type": "Other",
+          "mime": "image/png",
+          "status": 200,
+          "bytes": 8149,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/buxoro-kashtali-sumkalar-f4f3ae549322-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/qoraqalpoq-kashtali-doppilar-53fd66f5ca1e-640.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/ochiq-havoda-gul-kashtalash-qollar-7a53ce9b555c-1280.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 0,
+          "encoding": null
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "login",
+      "status": 200,
+      "metrics": {
+        "ttfb": 366.5,
+        "fcp": 1228,
+        "domContentLoaded": 1084.2999999970198,
+        "load": 1324.1000000014901,
+        "lcp": 1228,
+        "cls": 0,
+        "longTasks": 0,
+        "lcpElement": "",
+        "domNodes": 72
+      },
+      "requestCount": 5,
+      "transferBytes": 68160,
+      "resources": [
+        {
+          "path": "/login",
+          "type": "Document",
+          "mime": "text/html",
+          "status": 200,
+          "bytes": 7906,
+          "encoding": null
+        },
+        {
+          "path": "/build/assets/login-DFPe-fen.css",
+          "type": "Stylesheet",
+          "mime": "text/css",
+          "status": 200,
+          "bytes": 2593,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/build/assets/login-Dvw_wqP0.js",
+          "type": "Script",
+          "mime": "application/javascript",
+          "status": 200,
+          "bytes": 1506,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/gulzoda-logo-692c21d2adf5-256.webp",
+          "type": "Image",
+          "mime": "image/webp",
+          "status": 200,
+          "bytes": 48006,
+          "encoding": null
+        },
+        {
+          "path": "/storefront/optimized/gulzoda-icon-692c21d2adf5-64.png",
+          "type": "Other",
+          "mime": "image/png",
+          "status": 200,
+          "bytes": 8149,
+          "encoding": null
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

@@ -25,19 +25,13 @@
     @endif
     <link rel="canonical" href="{{ url('/') }}">
     <title>Gulzoda — {{ $storefront['content']['hero']['title'] }}</title>
-    <link rel="icon" href="{{ asset('brand/gulzoda-logo.png') }}" type="image/png">
-    <link rel="apple-touch-icon" href="{{ asset('brand/gulzoda-logo.png') }}">
-    <link rel="stylesheet" href="{{ asset('storefront/gulzoda.css') }}?v={{ filemtime(public_path('storefront/gulzoda.css')) }}">
-    <link rel="stylesheet" href="{{ asset('storefront/hero-layout.css') }}?v={{ filemtime(public_path('storefront/hero-layout.css')) }}">
-    <link rel="stylesheet" href="{{ asset('storefront/footer-variants.css') }}?v={{ filemtime(public_path('storefront/footer-variants.css')) }}">
-    <link rel="stylesheet" href="{{ asset('storefront/side-ornaments.css') }}?v={{ filemtime(public_path('storefront/side-ornaments.css')) }}">
-    <link rel="stylesheet" href="{{ asset('storefront/nav-concepts.css') }}?v={{ filemtime(public_path('storefront/nav-concepts.css')) }}">
-    <link rel="stylesheet" href="{{ asset('storefront/icon-concepts.css') }}?v={{ filemtime(public_path('storefront/icon-concepts.css')) }}">
-    <script>window.GULZODA_STOREFRONT = {{ Illuminate\Support\Js::from($storefront) }};</script>
-    <script type="module" src="{{ asset('storefront/gulzoda.js') }}?v={{ filemtime(public_path('storefront/gulzoda.js')) }}"></script>
-    <script type="module" src="{{ asset('storefront/side-ornaments-preview.js') }}?v={{ filemtime(public_path('storefront/side-ornaments-preview.js')) }}"></script>
-    <script type="module" src="{{ asset('storefront/nav-concepts-preview.js') }}?v={{ filemtime(public_path('storefront/nav-concepts-preview.js')) }}"></script>
-    <script type="module" src="{{ asset('storefront/icon-concepts-preview.js') }}?v={{ filemtime(public_path('storefront/icon-concepts-preview.js')) }}"></script>
+    <link rel="icon" href="{{ asset(config('optimized-images.favicon', 'brand/gulzoda-logo.png')) }}" type="image/png">
+    <link rel="apple-touch-icon" href="{{ asset(config('optimized-images.apple_touch_icon', 'brand/gulzoda-logo.png')) }}">
+    @if (empty($storefront['content']['hero']['image']) && ($storefront['visibility']['hero'] ?? true) && config('optimized-images.hero'))
+        <link rel="preload" as="image" type="image/webp" href="{{ asset(config('optimized-images.hero')) }}" fetchpriority="high">
+    @endif
+    <script nonce="{{ request()->attributes->get('csp_nonce') }}">window.GULZODA_STOREFRONT = {{ Illuminate\Support\Js::from($storefront) }};</script>
+    @vite('resources/js/storefront.js')
 </head>
 <body class="g-icon-skin g-nav-skin" data-variant="1" data-selected="true" data-side-ornament="islimiy" data-icon-concept="chok" data-nav-concept="dastxat">
     <div id="app"></div>

@@ -16,6 +16,7 @@ const copy = {
   explore:['Kolleksiyani ko‘rish','Смотреть коллекцию','Explore the collection'],
   discuss:['Kashta haqida suhbat','Поговорим о вышивке','Let’s talk embroidery'],
   findUs:['Biz bilan bog‘laning','Свяжитесь с нами','Get in touch'],
+  buyerHelp:['Xaridorga yordam','Помощь покупателю','Customer help'],
   follow:['Gulzodaga yaqinroq','Ближе к Gulzoda','Closer to Gulzoda'],
   readMore:['Atelyeni kashf eting','Откройте для себя ателье','Discover the atelier'],
   quickHelp:['Tanlashdan buyurtmagacha','От выбора до заказа','From choosing to ordering'],

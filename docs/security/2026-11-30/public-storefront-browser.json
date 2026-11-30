@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-11-30T17:34:58.233Z",
+  "base": "http://127.0.0.1:8016",
+  "checks": [
+    {
+      "name": "Public storefront starts with hostile text and URL samples",
+      "passed": true
+    },
+    {
+      "name": "Injected markup remains text across cards, about and reviews",
+      "passed": true
+    },
+    {
+      "name": "No injected event handler or script executes",
+      "passed": true
+    },
+    {
+      "name": "Unsafe social and phone schemes do not become links",
+      "passed": true
+    },
+    {
+      "name": "Invalid hero URL uses the approved local fallback",
+      "passed": true
+    },
+    {
+      "name": "Product detail treats hostile description and story as text",
+      "passed": true
+    },
+    {
+      "name": "Cross-origin form endpoint is rejected before sending a CSRF token",
+      "passed": true
+    },
+    {
+      "name": "No request escapes to the hostile photo or social host",
+      "passed": true
+    },
+    {
+      "name": "No storefront JavaScript errors",
+      "passed": true
+    },
+    {
+      "name": "Mobile storefront remains within viewport",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "businessPosts": 0,
+  "externalLeaks": 0,
+  "method": "Client-only injected fixtures with all POST requests blocked; no business data written."
+}

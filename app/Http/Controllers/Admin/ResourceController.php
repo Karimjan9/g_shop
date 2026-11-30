@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Admin;
 
 use App\Admin\Support\AdminResourceRegistry;
 use App\Models\User;
+use App\Rules\SafeRasterImage;
 use App\Support\Locales;
 use App\Support\UploadedMedia;
 use Illuminate\Database\Eloquent\Builder;
@@ -21,6 +22,7 @@ use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
 use Illuminate\Validation\ValidationException;
 use Illuminate\View\View;
+use RuntimeException;
 use Throwable;
 
 class ResourceController extends Controller
@@ -315,8 +317,13 @@ class ResourceController extends Controller
 
             $rules[$name] = $fieldRules;
 
+            if (($field['type'] ?? 'text') === 'image') {
+                $rules[$name] = array_merge(['bail'], $fieldRules, SafeRasterImage::rules());
+            }
+
             if (($field['type'] ?? 'text') === 'images') {
-                $rules[$name.'.*'] = $field['file_rules'] ?? ['image', 'max:5120'];
+                $rules[$name][] = 'max:20';
+                $rules[$name.'.*'] = array_merge(['bail'], $field['file_rules'] ?? ['image', 'max:5120'], SafeRasterImage::rules());
             }
 
             if (($field['type'] ?? 'text') === 'translations') {
@@ -335,6 +342,9 @@ class ResourceController extends Controller
                 $rules[$name.'.*._remove'] = ['nullable', 'boolean'];
                 foreach ($field['fields'] as $childField) {
                     $rules[$name.'.*.'.$childField['name']] = $childField['rules'];
+                    if (($childField['type'] ?? 'text') === 'image') {
+                        $rules[$name.'.*.'.$childField['name']] = array_merge(['bail'], $childField['rules'], SafeRasterImage::rules());
+                    }
                 }
             }
         }
@@ -616,6 +626,9 @@ class ResourceController extends Controller
     private function storeImageFile(UploadedFile $file, string $name): string
     {
         $path = $file->store('admin-uploads/'.$name, 'public');
+        if (! is_string($path) || $path === '') {
+            throw new RuntimeException(trans('storefront.image_storage_failed'));
+        }
         $this->newMediaPaths[] = $path;
 
         return $path;

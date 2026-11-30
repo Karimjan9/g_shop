@@ -1,0 +1,1051 @@
+{
+  "checkedAt": "2026-11-30T18:19:19.031Z",
+  "base": "http://127.0.0.1:8016/",
+  "label": "before",
+  "conditions": "Cold browser cache, 390x844 mobile at DPR 1; CDP 1.6 Mbps down, 750 Kbps up, 150 ms latency, CPU 4x. Three independent contexts. Local measurements are comparative, not a field Core Web Vitals guarantee. longTaskBlockingTime includes startup work before first paint and is not Lighthouse TBT.",
+  "runs": [
+    {
+      "navigation": {
+        "ttfb": 2959.10000000149,
+        "domContentLoaded": 6868.69999999553,
+        "load": 47708.60000000149,
+        "htmlBytes": 75629
+      },
+      "paint": [
+        {
+          "name": "first-paint",
+          "time": 4284
+        },
+        {
+          "name": "first-contentful-paint",
+          "time": 6984
+        }
+      ],
+      "lcp": {
+        "startTime": 47732,
+        "size": 100982,
+        "url": "http://127.0.0.1:8016/design/gulzoda/assets/approved-atelier-reference.png",
+        "tag": "IMG",
+        "className": ""
+      },
+      "cls": 0.0005331105632087192,
+      "longTasks": [
+        {
+          "startTime": 5260.89999999851,
+          "duration": 404
+        },
+        {
+          "startTime": 24511.79999999702,
+          "duration": 73
+        },
+        {
+          "startTime": 27500.89999999851,
+          "duration": 83
+        }
+      ],
+      "resourceCount": 42,
+      "encodedResourceBytes": 8649752,
+      "imageRequests": 13,
+      "imageBytes": 8346962,
+      "resources": [
+        {
+          "url": "/storefront/gulzoda.css?v=1796060085",
+          "type": "link",
+          "start": 3010.2999999970198,
+          "duration": 399,
+          "bytes": 9307
+        },
+        {
+          "url": "/storefront/hero-layout.css?v=1796019880",
+          "type": "link",
+          "start": 3011,
+          "duration": 235.5,
+          "bytes": 1810
+        },
+        {
+          "url": "/storefront/footer-variants.css?v=1796058462",
+          "type": "link",
+          "start": 3011.1999999955297,
+          "duration": 647.8000000044703,
+          "bytes": 24647
+        },
+        {
+          "url": "/storefront/side-ornaments.css?v=1796053469",
+          "type": "link",
+          "start": 3011.39999999851,
+          "duration": 328.29999999701977,
+          "bytes": 5119
+        },
+        {
+          "url": "/storefront/nav-concepts.css?v=1796057291",
+          "type": "link",
+          "start": 3011.5,
+          "duration": 390.69999999552965,
+          "bytes": 7884
+        },
+        {
+          "url": "/storefront/icon-concepts.css?v=1796053829",
+          "type": "link",
+          "start": 3011.7999999970198,
+          "duration": 502.8999999985099,
+          "bytes": 6653
+        },
+        {
+          "url": "/storefront/fonts/nav/fonts.css",
+          "type": "css",
+          "start": 3404.1999999955297,
+          "duration": 238.60000000149012,
+          "bytes": 3498
+        },
+        {
+          "url": "/design/gulzoda/style.css",
+          "type": "css",
+          "start": 3410.5,
+          "duration": 803,
+          "bytes": 32422
+        },
+        {
+          "url": "/design/gulzoda/approved.css",
+          "type": "css",
+          "start": 3410.6999999955297,
+          "duration": 802.1000000014901,
+          "bytes": 30654
+        },
+        {
+          "url": "/design/gulzoda/selected.css",
+          "type": "css",
+          "start": 3411,
+          "duration": 375,
+          "bytes": 4946
+        },
+        {
+          "url": "/storefront/language-switcher.css",
+          "type": "css",
+          "start": 3411.10000000149,
+          "duration": 494.8999999985099,
+          "bytes": 2972
+        },
+        {
+          "url": "/storefront/product-options.css",
+          "type": "css",
+          "start": 3411.2999999970198,
+          "duration": 548.6000000014901,
+          "bytes": 6157
+        },
+        {
+          "url": "/storefront/forms-layout.css",
+          "type": "css",
+          "start": 3411.5,
+          "duration": 754.6000000014901,
+          "bytes": 11029
+        },
+        {
+          "url": "/storefront/faq.css",
+          "type": "css",
+          "start": 3411.89999999851,
+          "duration": 692.6000000014901,
+          "bytes": 2759
+        },
+        {
+          "url": "/storefront/delivery.css",
+          "type": "css",
+          "start": 3412.39999999851,
+          "duration": 814.2999999970198,
+          "bytes": 8075
+        },
+        {
+          "url": "/design/gulzoda/approved-artwork.css",
+          "type": "css",
+          "start": 3788.39999999851,
+          "duration": 393.5,
+          "bytes": 1973
+        },
+        {
+          "url": "/storefront/gulzoda.js?v=1796059575",
+          "type": "script",
+          "start": 3911.2999999970198,
+          "duration": 757.3999999985099,
+          "bytes": 59361
+        },
+        {
+          "url": "/storefront/side-ornaments-preview.js?v=1796053183",
+          "type": "script",
+          "start": 3911.5,
+          "duration": 489.79999999701977,
+          "bytes": 3117
+        },
+        {
+          "url": "/storefront/nav-concepts-preview.js?v=1796057291",
+          "type": "script",
+          "start": 3911.89999999851,
+          "duration": 535.7000000029802,
+          "bytes": 6108
+        },
+        {
+          "url": "/storefront/icon-concepts-preview.js?v=1796053870",
+          "type": "script",
+          "start": 3912.2999999970198,
+          "duration": 536,
+          "bytes": 4270
+        },
+        {
+          "url": "/storefront/icon-concepts-art.js",
+          "type": "script",
+          "start": 4457,
+          "duration": 223.39999999850988,
+          "bytes": 5315
+        },
+        {
+          "url": "/storefront/i18n.js",
+          "type": "script",
+          "start": 4677.39999999851,
+          "duration": 498.20000000298023,
+          "bytes": 27088
+        },
+        {
+          "url": "/storefront/forms.js",
+          "type": "script",
+          "start": 4677.60000000149,
+          "duration": 339.8999999985099,
+          "bytes": 6630
+        },
+        {
+          "url": "/storefront/delivery.js",
+          "type": "script",
+          "start": 4678,
+          "duration": 355.8999999985099,
+          "bytes": 6305
+        },
+        {
+          "url": "/storefront/footer-variants.js?v=meros-details-20261130",
+          "type": "script",
+          "start": 4678.10000000149,
+          "duration": 356.79999999701977,
+          "bytes": 6784
+        },
+        {
+          "url": "/storefront/photo-credits.js",
+          "type": "script",
+          "start": 4678.29999999702,
+          "duration": 403.3999999985099,
+          "bytes": 10917
+        },
+        {
+          "url": "/storefront/safe-urls.js",
+          "type": "script",
+          "start": 4678.5,
+          "duration": 214.10000000149012,
+          "bytes": 921
+        },
+        {
+          "url": "/storefront/footer-variants-copy.js",
+          "type": "script",
+          "start": 5043.19999999553,
+          "duration": 212,
+          "bytes": 3197
+        },
+        {
+          "url": "/storefront/footer-icons.js",
+          "type": "script",
+          "start": 5043.5,
+          "duration": 211,
+          "bytes": 2872
+        },
+        {
+          "url": "/brand/gulzoda-logo.png",
+          "type": "img",
+          "start": 5662.69999999553,
+          "duration": 27611.10000000149,
+          "bytes": 997894
+        },
+        {
+          "url": "/design/gulzoda/assets/approved-atelier-reference.png",
+          "type": "img",
+          "start": 5663.19999999553,
+          "duration": 42034.90000000596,
+          "bytes": 2189642
+        },
+        {
+          "url": "/design/gulzoda/assets/buxoro-zardozi-chopon.jpg",
+          "type": "img",
+          "start": 6845.39999999851,
+          "duration": 27884.39999999851,
+          "bytes": 934195
+        },
+        {
+          "url": "/design/gulzoda/assets/rangli-suzana-gul-naqshlari.jpg",
+          "type": "img",
+          "start": 6845.69999999553,
+          "duration": 14202.80000000447,
+          "bytes": 469985
+        },
+        {
+          "url": "/design/gulzoda/assets/turkcha-kashtali-yostiq.jpg",
+          "type": "img",
+          "start": 6846,
+          "duration": 11584.69999999553,
+          "bytes": 379487
+        },
+        {
+          "url": "/design/gulzoda/assets/buxoro-kashtali-sumkalar.jpg",
+          "type": "img",
+          "start": 6846.19999999553,
+          "duration": 12915.70000000298,
+          "bytes": 425635
+        },
+        {
+          "url": "/design/gulzoda/assets/qoraqalpoq-kashtali-doppilar.jpg",
+          "type": "img",
+          "start": 6846.5,
+          "duration": 17950.79999999702,
+          "bytes": 209646
+        },
+        {
+          "url": "/design/gulzoda/assets/ochiq-havoda-gul-kashtalash-qollar.jpg",
+          "type": "img",
+          "start": 6846.69999999553,
+          "duration": 17271.60000000149,
+          "bytes": 140023
+        },
+        {
+          "url": "/design/gulzoda/assets/rangli-gullar-kashtalangan-mato-detali.jpg",
+          "type": "img",
+          "start": 6846.89999999851,
+          "duration": 32514.20000000298,
+          "bytes": 640542
+        },
+        {
+          "url": "/design/gulzoda/assets/sham-yonida-qizil-gul-kashtalash.jpg",
+          "type": "img",
+          "start": 6847.10000000149,
+          "duration": 33827.59999999404,
+          "bytes": 601871
+        },
+        {
+          "url": "/design/gulzoda/assets/qizil-yengdagi-gul-kashta-detali.jpg",
+          "type": "img",
+          "start": 6847.29999999702,
+          "duration": 26461.20000000298,
+          "bytes": 275194
+        },
+        {
+          "url": "/design/gulzoda/assets/qora-matoda-qizil-gul-kashta.jpg",
+          "type": "img",
+          "start": 6847.5,
+          "duration": 37554.19999999553,
+          "bytes": 542783
+        },
+        {
+          "url": "/design/gulzoda/assets/pushti-orxideya-kashtasi-asboblar.jpg",
+          "type": "img",
+          "start": 6847.69999999553,
+          "duration": 37586.10000000149,
+          "bytes": 540065
+        }
+      ],
+      "overflow": false,
+      "fullPage": {
+        "resourceCount": 42,
+        "encodedResourceBytes": 8649752,
+        "imageBytes": 8346962,
+        "brokenImages": []
+      },
+      "errors": [],
+      "longTaskBlockingTime": 410
+    },
+    {
+      "navigation": {
+        "ttfb": 1110,
+        "domContentLoaded": 4538.5,
+        "load": 46103.10000000149,
+        "htmlBytes": 75629
+      },
+      "paint": [
+        {
+          "name": "first-paint",
+          "time": 2484
+        },
+        {
+          "name": "first-contentful-paint",
+          "time": 4568
+        }
+      ],
+      "lcp": {
+        "startTime": 46148,
+        "size": 100982,
+        "url": "http://127.0.0.1:8016/design/gulzoda/assets/approved-atelier-reference.png",
+        "tag": "IMG",
+        "className": ""
+      },
+      "cls": 0.0005331105632087192,
+      "longTasks": [
+        {
+          "startTime": 3506.1999999955297,
+          "duration": 114
+        },
+        {
+          "startTime": 47401.69999999553,
+          "duration": 51
+        }
+      ],
+      "resourceCount": 42,
+      "encodedResourceBytes": 8649758,
+      "imageRequests": 13,
+      "imageBytes": 8346962,
+      "resources": [
+        {
+          "url": "/storefront/gulzoda.css?v=1796062805",
+          "type": "link",
+          "start": 1150.5,
+          "duration": 406.3999999985099,
+          "bytes": 9313
+        },
+        {
+          "url": "/storefront/hero-layout.css?v=1796019880",
+          "type": "link",
+          "start": 1153.5,
+          "duration": 231.60000000149012,
+          "bytes": 1810
+        },
+        {
+          "url": "/storefront/footer-variants.css?v=1796058462",
+          "type": "link",
+          "start": 1153.8999999985099,
+          "duration": 655.3999999985099,
+          "bytes": 24647
+        },
+        {
+          "url": "/storefront/side-ornaments.css?v=1796053469",
+          "type": "link",
+          "start": 1154.1999999955297,
+          "duration": 323.70000000298023,
+          "bytes": 5119
+        },
+        {
+          "url": "/storefront/nav-concepts.css?v=1796057291",
+          "type": "link",
+          "start": 1154.2999999970198,
+          "duration": 386.6000000014901,
+          "bytes": 7884
+        },
+        {
+          "url": "/storefront/icon-concepts.css?v=1796053829",
+          "type": "link",
+          "start": 1154.5,
+          "duration": 498.69999999552965,
+          "bytes": 6653
+        },
+        {
+          "url": "/storefront/fonts/nav/fonts.css",
+          "type": "css",
+          "start": 1544.1999999955297,
+          "duration": 217.40000000596046,
+          "bytes": 3498
+        },
+        {
+          "url": "/design/gulzoda/style.css",
+          "type": "css",
+          "start": 1558.1999999955297,
+          "duration": 824.9000000059605,
+          "bytes": 32422
+        },
+        {
+          "url": "/design/gulzoda/approved.css",
+          "type": "css",
+          "start": 1558.3999999985099,
+          "duration": 798.3999999985099,
+          "bytes": 30654
+        },
+        {
+          "url": "/design/gulzoda/selected.css",
+          "type": "css",
+          "start": 1558.6000000014901,
+          "duration": 362.3999999985099,
+          "bytes": 4946
+        },
+        {
+          "url": "/storefront/language-switcher.css",
+          "type": "css",
+          "start": 1558.7999999970198,
+          "duration": 459.20000000298023,
+          "bytes": 2972
+        },
+        {
+          "url": "/storefront/product-options.css",
+          "type": "css",
+          "start": 1558.8999999985099,
+          "duration": 572.2999999970198,
+          "bytes": 6157
+        },
+        {
+          "url": "/storefront/forms-layout.css",
+          "type": "css",
+          "start": 1559,
+          "duration": 729.6999999955297,
+          "bytes": 11029
+        },
+        {
+          "url": "/storefront/faq.css",
+          "type": "css",
+          "start": 1559.1000000014901,
+          "duration": 666.7999999970198,
+          "bytes": 2759
+        },
+        {
+          "url": "/storefront/delivery.css",
+          "type": "css",
+          "start": 1559.3999999985099,
+          "duration": 852.3999999985099,
+          "bytes": 8075
+        },
+        {
+          "url": "/design/gulzoda/approved-artwork.css",
+          "type": "css",
+          "start": 1925.2999999970198,
+          "duration": 427.30000000447035,
+          "bytes": 1973
+        },
+        {
+          "url": "/storefront/gulzoda.js?v=1796059575",
+          "type": "script",
+          "start": 2147.60000000149,
+          "duration": 676.6999999955297,
+          "bytes": 59361
+        },
+        {
+          "url": "/storefront/side-ornaments-preview.js?v=1796053183",
+          "type": "script",
+          "start": 2149.6999999955297,
+          "duration": 324.70000000298023,
+          "bytes": 3117
+        },
+        {
+          "url": "/storefront/nav-concepts-preview.js?v=1796057291",
+          "type": "script",
+          "start": 2149.89999999851,
+          "duration": 453.29999999701977,
+          "bytes": 6108
+        },
+        {
+          "url": "/storefront/icon-concepts-preview.js?v=1796053870",
+          "type": "script",
+          "start": 2150.1999999955297,
+          "duration": 420.5,
+          "bytes": 4270
+        },
+        {
+          "url": "/storefront/icon-concepts-art.js",
+          "type": "script",
+          "start": 2573.1999999955297,
+          "duration": 218.60000000149012,
+          "bytes": 5315
+        },
+        {
+          "url": "/storefront/i18n.js",
+          "type": "script",
+          "start": 2942.5,
+          "duration": 483.19999999552965,
+          "bytes": 27088
+        },
+        {
+          "url": "/storefront/forms.js",
+          "type": "script",
+          "start": 2942.89999999851,
+          "duration": 340.5,
+          "bytes": 6630
+        },
+        {
+          "url": "/storefront/delivery.js",
+          "type": "script",
+          "start": 2943.2999999970198,
+          "duration": 325.3999999985099,
+          "bytes": 6305
+        },
+        {
+          "url": "/storefront/footer-variants.js?v=meros-details-20261130",
+          "type": "script",
+          "start": 2943.5,
+          "duration": 340.69999999552965,
+          "bytes": 6784
+        },
+        {
+          "url": "/storefront/photo-credits.js",
+          "type": "script",
+          "start": 2944,
+          "duration": 402.1000000014901,
+          "bytes": 10917
+        },
+        {
+          "url": "/storefront/safe-urls.js",
+          "type": "script",
+          "start": 2944.2999999970198,
+          "duration": 196.39999999850988,
+          "bytes": 921
+        },
+        {
+          "url": "/storefront/footer-variants-copy.js",
+          "type": "script",
+          "start": 3288.39999999851,
+          "duration": 215,
+          "bytes": 3197
+        },
+        {
+          "url": "/storefront/footer-icons.js",
+          "type": "script",
+          "start": 3288.60000000149,
+          "duration": 214.19999999552965,
+          "bytes": 2872
+        },
+        {
+          "url": "/brand/gulzoda-logo.png",
+          "type": "img",
+          "start": 3617.1999999955297,
+          "duration": 28822,
+          "bytes": 997894
+        },
+        {
+          "url": "/design/gulzoda/assets/approved-atelier-reference.png",
+          "type": "img",
+          "start": 3618,
+          "duration": 42434.5,
+          "bytes": 2189642
+        },
+        {
+          "url": "/design/gulzoda/assets/buxoro-zardozi-chopon.jpg",
+          "type": "img",
+          "start": 4525.29999999702,
+          "duration": 28055.10000000149,
+          "bytes": 934195
+        },
+        {
+          "url": "/design/gulzoda/assets/rangli-suzana-gul-naqshlari.jpg",
+          "type": "img",
+          "start": 4525.69999999553,
+          "duration": 14324.20000000298,
+          "bytes": 469985
+        },
+        {
+          "url": "/design/gulzoda/assets/turkcha-kashtali-yostiq.jpg",
+          "type": "img",
+          "start": 4526,
+          "duration": 11691.89999999851,
+          "bytes": 379487
+        },
+        {
+          "url": "/design/gulzoda/assets/buxoro-kashtali-sumkalar.jpg",
+          "type": "img",
+          "start": 4526.29999999702,
+          "duration": 13009.89999999851,
+          "bytes": 425635
+        },
+        {
+          "url": "/design/gulzoda/assets/qoraqalpoq-kashtali-doppilar.jpg",
+          "type": "img",
+          "start": 4526.5,
+          "duration": 18039.69999999553,
+          "bytes": 209646
+        },
+        {
+          "url": "/design/gulzoda/assets/ochiq-havoda-gul-kashtalash-qollar.jpg",
+          "type": "img",
+          "start": 4526.60000000149,
+          "duration": 17346.19999999553,
+          "bytes": 140023
+        },
+        {
+          "url": "/design/gulzoda/assets/rangli-gullar-kashtalangan-mato-detali.jpg",
+          "type": "img",
+          "start": 4526.79999999702,
+          "duration": 32734.20000000298,
+          "bytes": 640542
+        },
+        {
+          "url": "/design/gulzoda/assets/sham-yonida-qizil-gul-kashtalash.jpg",
+          "type": "img",
+          "start": 4526.89999999851,
+          "duration": 33943,
+          "bytes": 601871
+        },
+        {
+          "url": "/design/gulzoda/assets/qizil-yengdagi-gul-kashta-detali.jpg",
+          "type": "img",
+          "start": 4527.10000000149,
+          "duration": 26470.69999999553,
+          "bytes": 275194
+        },
+        {
+          "url": "/design/gulzoda/assets/qora-matoda-qizil-gul-kashta.jpg",
+          "type": "img",
+          "start": 4527.19999999553,
+          "duration": 37648,
+          "bytes": 542783
+        },
+        {
+          "url": "/design/gulzoda/assets/pushti-orxideya-kashtasi-asboblar.jpg",
+          "type": "img",
+          "start": 4527.60000000149,
+          "duration": 38141.19999999553,
+          "bytes": 540065
+        }
+      ],
+      "overflow": false,
+      "fullPage": {
+        "resourceCount": 43,
+        "encodedResourceBytes": 8870597,
+        "imageBytes": 8567801,
+        "brokenImages": []
+      },
+      "errors": [],
+      "longTaskBlockingTime": 65
+    },
+    {
+      "navigation": {
+        "ttfb": 3906.10000000149,
+        "domContentLoaded": 7232.89999999851,
+        "load": 48325.89999999851,
+        "htmlBytes": 75629
+      },
+      "paint": [
+        {
+          "name": "first-paint",
+          "time": 5236
+        },
+        {
+          "name": "first-contentful-paint",
+          "time": 7252
+        }
+      ],
+      "lcp": {
+        "startTime": 48364,
+        "size": 100982,
+        "url": "http://127.0.0.1:8016/design/gulzoda/assets/approved-atelier-reference.png",
+        "tag": "IMG",
+        "className": ""
+      },
+      "cls": 0.0005331105632087192,
+      "longTasks": [
+        {
+          "startTime": 6188.70000000298,
+          "duration": 93
+        }
+      ],
+      "resourceCount": 42,
+      "encodedResourceBytes": 8650156,
+      "imageRequests": 13,
+      "imageBytes": 8346962,
+      "resources": [
+        {
+          "url": "/storefront/gulzoda.css?v=1796062805",
+          "type": "link",
+          "start": 4023,
+          "duration": 400.1000000014901,
+          "bytes": 9313
+        },
+        {
+          "url": "/storefront/hero-layout.css?v=1796019880",
+          "type": "link",
+          "start": 4023.60000000149,
+          "duration": 236.5,
+          "bytes": 1810
+        },
+        {
+          "url": "/storefront/footer-variants.css?v=1796058462",
+          "type": "link",
+          "start": 4023.7999999970198,
+          "duration": 630.2000000029802,
+          "bytes": 24647
+        },
+        {
+          "url": "/storefront/side-ornaments.css?v=1796053469",
+          "type": "link",
+          "start": 4024,
+          "duration": 330.1000000014901,
+          "bytes": 5119
+        },
+        {
+          "url": "/storefront/nav-concepts.css?v=1796057291",
+          "type": "link",
+          "start": 4024.2000000029802,
+          "duration": 394,
+          "bytes": 7884
+        },
+        {
+          "url": "/storefront/icon-concepts.css?v=1796053829",
+          "type": "link",
+          "start": 4024.2999999970198,
+          "duration": 518.8000000044703,
+          "bytes": 6653
+        },
+        {
+          "url": "/storefront/fonts/nav/fonts.css",
+          "type": "css",
+          "start": 4420.5,
+          "duration": 238.5,
+          "bytes": 3498
+        },
+        {
+          "url": "/design/gulzoda/style.css",
+          "type": "css",
+          "start": 4424.89999999851,
+          "duration": 763.1000000014901,
+          "bytes": 32422
+        },
+        {
+          "url": "/design/gulzoda/approved.css",
+          "type": "css",
+          "start": 4425.20000000298,
+          "duration": 739.5,
+          "bytes": 30654
+        },
+        {
+          "url": "/design/gulzoda/selected.css",
+          "type": "css",
+          "start": 4425.39999999851,
+          "duration": 370.70000000298023,
+          "bytes": 4946
+        },
+        {
+          "url": "/storefront/language-switcher.css",
+          "type": "css",
+          "start": 4425.5,
+          "duration": 392.5,
+          "bytes": 2972
+        },
+        {
+          "url": "/storefront/product-options.css",
+          "type": "css",
+          "start": 4425.79999999702,
+          "duration": 529.4000000059605,
+          "bytes": 6157
+        },
+        {
+          "url": "/storefront/forms-layout.css",
+          "type": "css",
+          "start": 4426.20000000298,
+          "duration": 637.1999999955297,
+          "bytes": 11029
+        },
+        {
+          "url": "/storefront/faq.css",
+          "type": "css",
+          "start": 4426.5,
+          "duration": 576.2000000029802,
+          "bytes": 2759
+        },
+        {
+          "url": "/storefront/delivery.css",
+          "type": "css",
+          "start": 4426.70000000298,
+          "duration": 731.5999999940395,
+          "bytes": 8075
+        },
+        {
+          "url": "/storefront/gulzoda.js?v=1796062864",
+          "type": "script",
+          "start": 4600.20000000298,
+          "duration": 968.1999999955297,
+          "bytes": 59759
+        },
+        {
+          "url": "/storefront/side-ornaments-preview.js?v=1796053183",
+          "type": "script",
+          "start": 4602.79999999702,
+          "duration": 652.4000000059605,
+          "bytes": 3117
+        },
+        {
+          "url": "/storefront/nav-concepts-preview.js?v=1796057291",
+          "type": "script",
+          "start": 4603.29999999702,
+          "duration": 804.9000000059605,
+          "bytes": 6108
+        },
+        {
+          "url": "/storefront/icon-concepts-preview.js?v=1796053870",
+          "type": "script",
+          "start": 4603.70000000298,
+          "duration": 776.1999999955297,
+          "bytes": 4270
+        },
+        {
+          "url": "/design/gulzoda/approved-artwork.css",
+          "type": "css",
+          "start": 4798.20000000298,
+          "duration": 361.8999999985099,
+          "bytes": 1973
+        },
+        {
+          "url": "/storefront/icon-concepts-art.js",
+          "type": "script",
+          "start": 5405.39999999851,
+          "duration": 188.70000000298023,
+          "bytes": 5315
+        },
+        {
+          "url": "/storefront/i18n.js",
+          "type": "script",
+          "start": 5574.89999999851,
+          "duration": 494.5,
+          "bytes": 27088
+        },
+        {
+          "url": "/storefront/forms.js",
+          "type": "script",
+          "start": 5575.10000000149,
+          "duration": 325.79999999701977,
+          "bytes": 6630
+        },
+        {
+          "url": "/storefront/delivery.js",
+          "type": "script",
+          "start": 5575.29999999702,
+          "duration": 339.70000000298023,
+          "bytes": 6305
+        },
+        {
+          "url": "/storefront/footer-variants.js?v=meros-details-20261130",
+          "type": "script",
+          "start": 5575.5,
+          "duration": 355.6000000014901,
+          "bytes": 6784
+        },
+        {
+          "url": "/storefront/photo-credits.js",
+          "type": "script",
+          "start": 5575.60000000149,
+          "duration": 400.3999999985099,
+          "bytes": 10917
+        },
+        {
+          "url": "/storefront/safe-urls.js",
+          "type": "script",
+          "start": 5575.70000000298,
+          "duration": 213,
+          "bytes": 921
+        },
+        {
+          "url": "/storefront/footer-variants-copy.js",
+          "type": "script",
+          "start": 5933.89999999851,
+          "duration": 248.89999999850988,
+          "bytes": 3197
+        },
+        {
+          "url": "/storefront/footer-icons.js",
+          "type": "script",
+          "start": 5934.20000000298,
+          "duration": 247.79999999701977,
+          "bytes": 2872
+        },
+        {
+          "url": "/brand/gulzoda-logo.png",
+          "type": "img",
+          "start": 6279.29999999702,
+          "duration": 27979.80000000447,
+          "bytes": 997894
+        },
+        {
+          "url": "/design/gulzoda/assets/approved-atelier-reference.png",
+          "type": "img",
+          "start": 6279.5,
+          "duration": 42034.70000000298,
+          "bytes": 2189642
+        },
+        {
+          "url": "/design/gulzoda/assets/buxoro-zardozi-chopon.jpg",
+          "type": "img",
+          "start": 7220,
+          "duration": 28005.10000000149,
+          "bytes": 934195
+        },
+        {
+          "url": "/design/gulzoda/assets/rangli-suzana-gul-naqshlari.jpg",
+          "type": "img",
+          "start": 7220.29999999702,
+          "duration": 14269.40000000596,
+          "bytes": 469985
+        },
+        {
+          "url": "/design/gulzoda/assets/turkcha-kashtali-yostiq.jpg",
+          "type": "img",
+          "start": 7220.5,
+          "duration": 11644,
+          "bytes": 379487
+        },
+        {
+          "url": "/design/gulzoda/assets/buxoro-kashtali-sumkalar.jpg",
+          "type": "img",
+          "start": 7220.70000000298,
+          "duration": 12989.39999999851,
+          "bytes": 425635
+        },
+        {
+          "url": "/design/gulzoda/assets/qoraqalpoq-kashtali-doppilar.jpg",
+          "type": "img",
+          "start": 7220.79999999702,
+          "duration": 18022.5,
+          "bytes": 209646
+        },
+        {
+          "url": "/design/gulzoda/assets/ochiq-havoda-gul-kashtalash-qollar.jpg",
+          "type": "img",
+          "start": 7221.10000000149,
+          "duration": 17340.39999999851,
+          "bytes": 140023
+        },
+        {
+          "url": "/design/gulzoda/assets/rangli-gullar-kashtalangan-mato-detali.jpg",
+          "type": "img",
+          "start": 7221.39999999851,
+          "duration": 32633.60000000149,
+          "bytes": 640542
+        },
+        {
+          "url": "/design/gulzoda/assets/sham-yonida-qizil-gul-kashtalash.jpg",
+          "type": "img",
+          "start": 7221.60000000149,
+          "duration": 34064.19999999553,
+          "bytes": 601871
+        },
+        {
+          "url": "/design/gulzoda/assets/qizil-yengdagi-gul-kashta-detali.jpg",
+          "type": "img",
+          "start": 7221.89999999851,
+          "duration": 26438.30000000447,
+          "bytes": 275194
+        },
+        {
+          "url": "/design/gulzoda/assets/qora-matoda-qizil-gul-kashta.jpg",
+          "type": "img",
+          "start": 7222,
+          "duration": 37632.70000000298,
+          "bytes": 542783
+        },
+        {
+          "url": "/design/gulzoda/assets/pushti-orxideya-kashtasi-asboblar.jpg",
+          "type": "img",
+          "start": 7222.20000000298,
+          "duration": 37849.69999999553,
+          "bytes": 540065
+        }
+      ],
+      "overflow": false,
+      "fullPage": {
+        "resourceCount": 42,
+        "encodedResourceBytes": 8650156,
+        "imageBytes": 8346962,
+        "brokenImages": []
+      },
+      "errors": [],
+      "longTaskBlockingTime": 43
+    }
+  ],
+  "medians": {
+    "resourceCount": 42,
+    "encodedResourceBytes": 8649758,
+    "imageBytes": 8346962,
+    "cls": 0.0005331105632087192,
+    "lcp": 47732,
+    "longTaskBlockingTime": 65
+  }
+}

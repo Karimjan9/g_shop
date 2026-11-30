@@ -1,0 +1,16 @@
+{
+  "stage": "local",
+  "captured": [
+    "uz/meros/390",
+    "uz/meros/320",
+    "ru/meros/390",
+    "en/meros/390",
+    "uz/nafis/390",
+    "uz/imzo/390"
+  ],
+  "note": "Tall footer proofs use document coordinates so the viewport sticky header is excluded; no matrix repeated.",
+  "errors": [],
+  "httpErrors": [],
+  "failedRequests": [],
+  "mutations": []
+}

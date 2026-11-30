@@ -1,0 +1,25 @@
+{
+  "decoded_variants_verified": 138,
+  "logo_visible_pixels_and_alpha_lossless": true,
+  "samples": [
+    {
+      "source": "/design/gulzoda/assets/approved-atelier-reference.png",
+      "width": 921,
+      "psnr_db": 35.59,
+      "visual_review": "The logo, complete hero and two detailed embroidery samples were inspected with view_image. Subject, composition and colour appearance retained."
+    },
+    {
+      "source": "/design/gulzoda/assets/buxoro-suzana-yirik-gullar.jpg",
+      "width": 320,
+      "psnr_db": 33.15,
+      "visual_review": "The logo, complete hero and two detailed embroidery samples were inspected with view_image. Subject, composition and colour appearance retained."
+    },
+    {
+      "source": "/design/gulzoda/assets/rangli-gullar-kashtalangan-mato-detali.jpg",
+      "width": 320,
+      "psnr_db": 25.73,
+      "visual_review": "The logo, complete hero and two detailed embroidery samples were inspected with view_image. Subject, composition and colour appearance retained."
+    }
+  ],
+  "private_uploads_transformed": false
+}

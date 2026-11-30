@@ -16,16 +16,38 @@ use Illuminate\Validation\ValidationException;
 
 class GulzodaStorefront
 {
+    /** @var array<string, string|null> Rebuilt for each data() call. */
+    private array $imageUrls = [];
+
+    /** @var array<string, true> */
+    private array $externalReferences = [];
+
+    /** @var array<string, array|null> */
+    private array $variantGroups = [];
+
     public function data(?string $locale = null): array
     {
+        // Keep this work local to a single render. A reused service must see
+        // newly uploaded/deleted files, admin edits, prices and stock changes.
+        $this->imageUrls = [];
+        $this->variantGroups = [];
+        $this->externalReferences = array_fill_keys(array_map(
+            static fn (string $file): string => config('gulzoda.asset_path').$file,
+            [
+                ...array_column(config('gulzoda-collection.products', []), 'image'),
+                ...array_column(config('gulzoda-collection.portfolio', []), 'image'),
+                'aksessuar-gul-kashtali-xaltacha.jpg',
+            ],
+        ), true);
         $locale = Locales::isSupported($locale) ? $locale : Locales::current();
         $config = config('gulzoda', []);
         $config = array_replace_recursive($config, Arr::get($config, 'translations.'.$locale, []));
-        $settings = SiteSetting::query()->where('is_public', true)->where('key', 'like', 'gulzoda.%')->get()->keyBy('key');
+        $settings = SiteSetting::query()->where('is_public', true)->where('key', 'like', 'gulzoda.%')->get(['key', 'value', 'type'])->keyBy('key');
         $blocks = ContentBlock::query()->orderBy('sort_order')->get();
         $activeBlocks = $blocks->where('is_active', true);
-        $products = $this->products($locale, $config);
-        $categories = $this->categories($locale, $config, $products);
+        $databaseCategories = Category::query()->whereIn('slug', array_keys($config['categories']))->get()->keyBy('slug');
+        $products = $this->products($locale, $databaseCategories);
+        $categories = $this->categories($locale, $config, $products, $databaseCategories);
         $content = $this->content($locale, $config, $activeBlocks);
         $reviews = $this->reviews($locale, $config);
         $contact = $this->contact($locale, $config, $activeBlocks, $settings);
@@ -49,12 +71,14 @@ class GulzodaStorefront
         ];
     }
 
-    private function products(string $locale, array $config): array
+    private function products(string $locale, Collection $categories): array
     {
-        return Product::query()->with('category')->where('is_active', true)
-            ->whereHas('category', fn ($query) => $query->where('is_active', true)->whereIn('slug', array_keys($config['categories'])))
+        $activeCategories = $categories->where('is_active', true)->keyBy('id');
+
+        return Product::query()->where('is_active', true)->whereIn('category_id', $activeCategories->keys())
             ->orderByDesc('is_featured')->orderByDesc('updated_at')->orderBy('id')->get()
-            ->map(function (Product $product) use ($locale): ?array {
+            ->map(function (Product $product) use ($locale, $activeCategories): ?array {
+                $category = $activeCategories->get($product->category_id);
                 $images = collect([$product->main_image, ...(is_array($product->gallery) ? $product->gallery : [])])
                     ->map(fn ($path) => $this->image($path))->filter()->unique()->values()->all();
                 if ($images === []) {
@@ -63,17 +87,24 @@ class GulzodaStorefront
 
                 $madeToOrder = $product->is_made_to_order || $product->availability_mode === Product::AVAILABILITY_MADE_TO_ORDER;
 
-                try {
-                    $variantOptions = ProductOptions::groups($product, $locale);
-                } catch (ValidationException) {
+                $optionsKey = serialize($product->variant_options);
+                if (! array_key_exists($optionsKey, $this->variantGroups)) {
+                    try {
+                        $this->variantGroups[$optionsKey] = ProductOptions::groups($product, $locale);
+                    } catch (ValidationException) {
+                        $this->variantGroups[$optionsKey] = null;
+                    }
+                }
+                $variantOptions = $this->variantGroups[$optionsKey];
+                if ($variantOptions === null) {
                     return null;
                 }
 
                 return [
                     'id' => (string) $product->getKey(), 'sku' => $product->sku,
                     'name' => $product->translated('name', $locale),
-                    'category' => $product->category->slug,
-                    'category_name' => $product->category->translated('name', $locale),
+                    'category' => $category->slug,
+                    'category_name' => $category->translated('name', $locale),
                     'price' => (int) $product->price,
                     'old_price' => $product->old_price === null ? null : (int) $product->old_price,
                     'images' => $images,
@@ -100,13 +131,13 @@ class GulzodaStorefront
             })->filter()->values()->all();
     }
 
-    private function categories(string $locale, array $config, array $products): array
+    private function categories(string $locale, array $config, array $products, Collection $databaseCategories): array
     {
-        $databaseCategories = Category::query()->whereIn('slug', array_keys($config['categories']))->get()->keyBy('slug');
+        $productsByCategory = collect($products)->groupBy('category');
 
-        return collect($config['categories'])->map(function (array $category, string $slug) use ($locale, $config, $products, $databaseCategories): array {
+        return collect($config['categories'])->map(function (array $category, string $slug) use ($locale, $config, $productsByCategory, $databaseCategories): array {
             $record = $databaseCategories->get($slug);
-            $items = collect($products)->where('category', $slug);
+            $items = $productsByCategory->get($slug, collect());
 
             return [
                 'id' => $slug,
@@ -370,10 +401,19 @@ class GulzodaStorefront
         if (preg_match('/^@[a-zA-Z0-9_.]+$/', $value)) {
             return $prefix.ltrim($value, '@');
         }
-        $host = parse_url($value, PHP_URL_HOST);
+        // Browsers treat a backslash as a slash in an HTTPS URL, whereas
+        // parse_url can interpret it as userinfo before an allowed host.
+        if (preg_match('/[\x00-\x20\x7f\\\\]/', $value) || filter_var($value, FILTER_VALIDATE_URL) === false) {
+            return null;
+        }
+        $parts = parse_url($value);
+        $host = strtolower($parts['host'] ?? '');
         $allowedHosts = $prefix === 'https://t.me/' ? ['t.me', 'telegram.me'] : ['instagram.com', 'www.instagram.com'];
 
-        return parse_url($value, PHP_URL_SCHEME) === 'https' && in_array($host, $allowedHosts, true) ? $value : null;
+        return strtolower($parts['scheme'] ?? '') === 'https'
+            && ! isset($parts['user']) && ! isset($parts['pass'])
+            && (! isset($parts['port']) || $parts['port'] === 443)
+            && in_array($host, $allowedHosts, true) ? $value : null;
     }
 
     private function isSampleProduct(Product $product): bool
@@ -383,13 +423,7 @@ class GulzodaStorefront
 
     private function isExternalReference(string $image): bool
     {
-        $references = [
-            ...array_column(config('gulzoda-collection.products', []), 'image'),
-            ...array_column(config('gulzoda-collection.portfolio', []), 'image'),
-            'aksessuar-gul-kashtali-xaltacha.jpg',
-        ];
-
-        return in_array($image, array_map(static fn (string $file): string => config('gulzoda.asset_path').$file, $references), true);
+        return isset($this->externalReferences[$image]);
     }
 
     private function image(mixed $path): ?string
@@ -401,10 +435,13 @@ class GulzodaStorefront
         if (! $url || ! str_starts_with($url, '/') || str_starts_with($url, '//') || str_contains(rawurldecode($url), '..') || str_contains($url, '?') || str_contains($url, '#') || str_contains(rawurldecode($url), "\0") || str_contains($url, '\\')) {
             return null;
         }
+        if (array_key_exists($url, $this->imageUrls)) {
+            return $this->imageUrls[$url];
+        }
         if (str_starts_with($url, '/storage/')) {
-            return Storage::disk('public')->exists(substr($url, 9)) ? $url : null;
+            return $this->imageUrls[$url] = Storage::disk('public')->exists(substr($url, 9)) ? $url : null;
         }
 
-        return is_file(public_path(ltrim($url, '/'))) ? $url : null;
+        return $this->imageUrls[$url] = is_file(public_path(ltrim($url, '/'))) ? $url : null;
     }
 }

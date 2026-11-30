@@ -1,0 +1,16 @@
+{
+  "deployed_at": "2026-11-30T18:49:54.364022+00:00",
+  "base": "https://new.art-mokhitobon.uz",
+  "release": "20261130T183507Z",
+  "archive_sha256": "cad9a707cfb1734e4f24bb48c8cda40af97cd60e348bbc893ef36a4e5548b26e",
+  "database_and_environment_backups_confirmed": true,
+  "prior_release_retained": true,
+  "business_counts_preserved": true,
+  "production_storefront_checks": 76,
+  "production_security_admin_checks": 68,
+  "server_checks": 38,
+  "static_delivery_checks": 31,
+  "other_project_configs_and_statuses_unchanged": true,
+  "other_configuration_files_checked": 9,
+  "other_site_hostnames_checked": 5
+}

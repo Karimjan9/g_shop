@@ -1,0 +1,56 @@
+{
+  "scope": ["public orders", "feedback moderation", "customer profile persistence", "storefront HTML rendering", "local and external URL boundaries"],
+  "fixedFindings": [
+    {
+      "id": "unverified-customer-profile-overwrite",
+      "severity": "medium",
+      "before": "An unauthenticated form could overwrite an existing customer's name, Telegram and Instagram by supplying that customer's phone number.",
+      "after": "Public forms can create an initial customer record but preserve an established profile. Each order or custom inquiry retains its submitted contact snapshot for administrator review.",
+      "files": ["app/Support/CustomerContact.php", "tests/Feature/PublicSubmissionSecurityTest.php"]
+    },
+    {
+      "id": "social-url-parser-confusion",
+      "severity": "medium",
+      "before": "PHP parse_url accepted an apparent allowed social host in a URL containing backslash userinfo, while the browser navigated to a different host.",
+      "after": "HTTPS social links reject control characters, whitespace, backslashes, userinfo, unsupported ports and hosts outside the social service allowlist.",
+      "files": ["app/Support/GulzodaStorefront.php", "tests/Feature/PublicSubmissionSecurityTest.php"]
+    },
+    {
+      "id": "long-text-mobile-overflow",
+      "severity": "low",
+      "before": "Long unbroken database or review text could force mobile content beyond the viewport.",
+      "after": "Text containers can shrink and wrap arbitrary words while the intended image crop and horizontally scrolling category strip remain unchanged.",
+      "files": ["public/storefront/gulzoda.css"]
+    }
+  ],
+  "additionalHardening": [
+    "Shared local URL validation rejects protocol-relative and backslash-escaped origins for photos, language navigation and form endpoints.",
+    "Form requests reject redirects and validate the local endpoint before attaching the CSRF token.",
+    "External links reject executable schemes, credentials and parser-confusing characters; telephone actions accept only bounded numeric telephone URLs."
+  ],
+  "verifiedExistingControls": [
+    "Product prices, labels, option snapshots and total amounts are calculated from the database rather than client-supplied prices.",
+    "Inactive products, inactive categories, invalid variants, duplicate lines and excessive aggregate quantities are rejected atomically.",
+    "Idempotent retries return the existing receipt; a changed payload with the same request UUID is rejected without exposing receipt contents.",
+    "Public feedback cannot set approval, featured status or publication time; private phone and administrator notes are absent from public review data.",
+    "Blade Js::from prevents script-bootstrap termination, and storefront text rendering escapes hostile markup."
+  ],
+  "validation": {
+    "focusedPhpSuite": {"tests": 47, "assertions": 530, "result": "passed"},
+    "newPhpSecurityTestsAfterFormatting": {"tests": 4, "assertions": 51, "result": "passed"},
+    "nodeUrlTests": {"tests": 3, "assertions": 37, "result": "passed", "command": "node --test tests/JavaScript/safe-urls.test.mjs"},
+    "browser": {"checks": 10, "result": "passed", "report": "public-storefront-browser.json", "businessPosts": 0, "javascriptErrors": 0, "hostileHostRequests": 0},
+    "scopedPint": "passed",
+    "javascriptSyntax": "passed"
+  },
+  "limits": [
+    "Public forms collect an unverified phone claim; they do not establish identity or phone ownership. Administrator review remains required.",
+    "Catalog orders are unconfirmed requests, so validation checks current stock without reserving or decrementing it. The storefront already explains final availability confirmation.",
+    "These checks address the audited surfaces and cannot establish that all possible vulnerabilities or bugs are absent."
+  ],
+  "references": [
+    "https://laravel.com/docs/12.x/eloquent#retrieving-or-creating-models",
+    "https://laravel.com/docs/12.x/validation#validating-arrays",
+    "https://developer.mozilla.org/en-US/docs/Web/API/URL/URL"
+  ]
+}

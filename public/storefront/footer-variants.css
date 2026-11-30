@@ -1,4 +1,4 @@
-/* Footer concepts are active only on the explicitly selected preview footer. */
+/* Meros is the approved footer; the other concepts remain available as previews. */
 #sayt-footer.footer-concept {
  --fc-bg:#fbf7f1;
  --fc-text:#492c2d;
@@ -58,9 +58,15 @@
 #sayt-footer.footer-concept--meros .fc-opening-action {flex-shrink:0;max-width:260px}
 #sayt-footer.footer-concept--meros .fc-opening-action .button {padding:14px 22px;border-color:#e5ca98;background:#f9eed9;color:#650b26}
 #sayt-footer.footer-concept--meros .fc-opening-action .button:hover {border-color:#fff9ee;background:#fff9ee;color:#650b26}
-#sayt-footer.footer-concept--meros .fc-main {display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.82fr) minmax(0,.86fr) minmax(0,1.2fr);gap:39px;padding-top:38px}
-#sayt-footer.footer-concept--meros .fc-brand-block h3 {font-size:25px}
-#sayt-footer.footer-concept--meros .fc-brand-block p {font-size:16px;line-height:1.85}
+#sayt-footer.footer-concept--meros .fc-main {display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr);align-items:start;gap:32px;padding-top:34px}
+#sayt-footer.footer-concept--meros .fc-identity {display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center;gap:16px}
+#sayt-footer.footer-concept--meros .fc-brand {margin:0}
+#sayt-footer.footer-concept--meros .fc-brand .brand {padding:6px}
+#sayt-footer.footer-concept--meros .fc-brand .brand-logo {width:90px;height:90px}
+#sayt-footer.footer-concept--meros .fc-brand-block h3 {margin-bottom:10px;font-size:23px;line-height:1.25}
+#sayt-footer.footer-concept--meros .fc-brand-block p {font-size:16px;line-height:1.65}
+#sayt-footer.footer-concept--meros .fc-contact-block {margin-top:22px;padding-top:18px;border-top:1px dashed rgba(225,191,127,.4)}
+#sayt-footer.footer-concept--meros .fc-contact-title {margin-bottom:12px;font-size:20px}
 #sayt-footer.footer-concept--meros .fc-social {gap:8px}
 #sayt-footer.footer-concept--meros .fc-social .button {padding:10px 12px;font-size:14px}
 #sayt-footer.footer-concept--meros .fc-bottom {margin-top:32px;padding-bottom:21px}
@@ -119,7 +125,7 @@
 .footer-preview-tools a:focus-visible {outline:2px solid #ae8b51;outline-offset:4px}
 
 @media(max-width:1100px) {
- #sayt-footer.footer-concept--meros .fc-main {grid-template-columns:minmax(0,1.1fr) minmax(0,.8fr) minmax(0,.8fr) minmax(0,1.1fr);gap:25px}
+ #sayt-footer.footer-concept--meros .fc-main {grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr);gap:22px}
  #sayt-footer .fc-nafis-grid {gap:35px}
  #sayt-footer :is(.fc-imzo-top,.fc-imzo-navigation) {grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:44px}
  #sayt-footer .fc-category-ribbon :is(a,button) {padding-inline:21px}
@@ -127,12 +133,6 @@
 @media(max-width:900px) {
  #sayt-footer.footer-concept--meros .fc-opening {align-items:flex-start;gap:30px}
  #sayt-footer.footer-concept--meros .fc-opening-action {max-width:210px}
- #sayt-footer.footer-concept--meros .fc-main {grid-template-columns:repeat(2,minmax(0,1fr));gap:33px 45px}
- #sayt-footer.footer-concept--meros .fc-brand-block {grid-column:1/-1;display:grid;grid-template-columns:130px minmax(0,1fr);align-items:center;gap:28px}
- #sayt-footer.footer-concept--meros .fc-brand {margin:0}
- #sayt-footer.footer-concept--meros .fc-brand-block p {max-width:65ch}
- #sayt-footer.footer-concept--meros .fc-contact-block {grid-column:1/-1}
- #sayt-footer.footer-concept--meros .fc-contact-block>.fc-links {flex-direction:row;flex-wrap:wrap;gap:2px 25px}
  #sayt-footer .fc-nafis-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 38px}
  #sayt-footer .fc-nafis-story {grid-column:1/-1;padding-right:0}
  #sayt-footer .fc-nafis-story p {max-width:72ch}
@@ -161,13 +161,6 @@
  #sayt-footer.footer-concept--meros .fc-heading {font-size:37px}
  #sayt-footer.footer-concept--meros .fc-opening-action {width:100%;max-width:none}
  #sayt-footer.footer-concept--meros .fc-opening-action .button {min-height:48px}
- #sayt-footer.footer-concept--meros .fc-main {gap:28px 22px;padding-top:29px}
- #sayt-footer.footer-concept--meros .fc-brand-block {display:block}
- #sayt-footer.footer-concept--meros .fc-brand {margin:0 0 20px}
- #sayt-footer.footer-concept--meros .fc-brand-block h3 {font-size:27px}
- #sayt-footer.footer-concept--meros .fc-brand-block p {max-width:40ch;font-size:16px}
- #sayt-footer.footer-concept--meros .fc-contact-block {padding-top:3px}
- #sayt-footer.footer-concept--meros .fc-contact-block>.fc-links {display:flex;flex-direction:column;gap:1px}
  #sayt-footer.footer-concept--meros .fc-bottom {margin-top:27px}
  #sayt-footer.footer-concept--nafis {padding-top:34px}
  #sayt-footer .fc-centered-brand {margin-bottom:22px}
@@ -210,6 +203,61 @@
  #sayt-footer .fc-project-card {padding-inline:20px}
  #sayt-footer .fc-project-card h3 {font-size:30px}
  #sayt-footer .fc-social .button {padding-inline:11px}
+}
+/* Meros details: gold thread, small embroidered symbols, and clear action labels. */
+#sayt-footer .fc-icon {display:block;flex:none;width:22px;height:22px}
+#sayt-footer.footer-concept--meros .fc-links {align-items:stretch;gap:5px}
+#sayt-footer.footer-concept--meros .fc-links :is(a,button) {position:relative;gap:10px;width:100%;min-height:46px;padding:6px 10px 6px 6px;border:1px solid rgba(225,191,127,.12);border-radius:8px;background:rgba(255,247,232,.025);font-size:15px;text-decoration:none;transition:background-color .18s,border-color .18s,color .18s}
+#sayt-footer.footer-concept--meros .fc-link-symbol {display:flex;align-items:center;justify-content:center;flex:0 0 30px;width:30px;height:30px;border:1px solid rgba(225,191,127,.24);border-radius:8px;background:rgba(225,191,127,.055);color:var(--fc-accent);transition:background-color .18s,border-color .18s,transform .18s}
+#sayt-footer.footer-concept--meros .fc-link-symbol .fc-icon {width:20px;height:20px}
+#sayt-footer.footer-concept--meros .fc-link-label {min-width:0;line-height:1.45}
+#sayt-footer.footer-concept--meros .fc-links :is(a,button):hover {border-color:rgba(225,191,127,.45);background:rgba(225,191,127,.09);color:#fff7e8;text-decoration:none}
+#sayt-footer.footer-concept--meros .fc-links :is(a,button):hover .fc-link-symbol {border-color:var(--fc-accent);background:rgba(225,191,127,.13);transform:rotate(-5deg)}
+#sayt-footer.footer-concept--meros .fc-link-column h3 {position:relative;padding-bottom:13px;margin-bottom:13px}
+#sayt-footer.footer-concept--meros .fc-link-column h3::after {content:'';position:absolute;left:0;bottom:0;width:40px;border-bottom:1px dashed rgba(225,191,127,.6)}
+#sayt-footer.footer-concept--meros .fc-social {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:8px;margin-bottom:18px}
+#sayt-footer.footer-concept--meros .fc-social>.button {justify-content:flex-start;gap:8px;min-height:52px;padding:8px 10px;border:1px solid rgba(225,191,127,.4);border-radius:9px;background:linear-gradient(135deg,rgba(225,191,127,.09),rgba(255,247,232,.025));color:#fff1e6;font-size:14px;line-height:1.35;text-align:left;transition:background-color .18s,border-color .18s,box-shadow .18s}
+#sayt-footer.footer-concept--meros .fc-social>.button:first-child {grid-column:1/-1;border-color:rgba(225,191,127,.62);background:rgba(225,191,127,.105)}
+#sayt-footer.footer-concept--meros .fc-social-symbol {display:flex;align-items:center;justify-content:center;flex:0 0 30px;width:30px;height:30px;border:1px solid rgba(225,191,127,.45);border-radius:50%;background:rgba(225,191,127,.075);color:var(--fc-accent)}
+#sayt-footer.footer-concept--meros .fc-social-symbol .fc-icon {width:18px;height:18px}
+#sayt-footer.footer-concept--meros .fc-social-label {min-width:0;overflow-wrap:normal}
+#sayt-footer.footer-concept--meros .fc-social>.button:hover {border-color:#e1bf7f;background:#7a1632;color:#fff7e8;box-shadow:0 4px 14px rgba(25,0,8,.15)}
+#sayt-footer.footer-concept--meros .fc-cta {position:relative;gap:12px;min-height:64px;padding:12px 17px;border:1px solid #e1bf7f;border-radius:10px;background:linear-gradient(120deg,#fff6e4,#f1dfbc);color:#650b26;box-shadow:0 4px 18px rgba(30,0,10,.13)}
+#sayt-footer.footer-concept--meros .fc-cta::before {content:'';position:absolute;inset:4px;border:1px dashed rgba(125,77,31,.45);border-radius:6px;pointer-events:none}
+#sayt-footer.footer-concept--meros .fc-opening-action .fc-cta {gap:10px;min-height:64px;padding:13px 17px;border-radius:10px;background:linear-gradient(120deg,#fff6e4,#f1dfbc)}
+#sayt-footer.footer-concept--meros .fc-action-symbol {display:flex;align-items:center;justify-content:center;flex:0 0 30px;width:30px;height:30px;border:1px solid rgba(128,8,39,.23);border-radius:50%;color:#800827}
+#sayt-footer.footer-concept--meros .fc-action-symbol .fc-icon {width:20px;height:20px}
+#sayt-footer.footer-concept--meros .fc-action-label {position:relative;min-width:0;font-size:15px;line-height:1.4}
+#sayt-footer.footer-concept--meros .fc-action-flower {display:flex;flex:none;color:#a67e43}
+#sayt-footer.footer-concept--meros .fc-action-flower .fc-icon {width:18px;height:18px}
+#sayt-footer.footer-concept--meros .fc-opening-action .fc-cta:hover {border-color:#fff6e4;background:#fff6e4;box-shadow:0 5px 20px rgba(25,0,8,.2);color:#650b26}
+#sayt-footer.footer-concept--meros .fc-utility {gap:8px 18px}
+#sayt-footer.footer-concept--meros .fc-utility :is(a,button) {gap:8px}
+#sayt-footer.footer-concept--meros .fc-utility .fc-icon {width:18px;height:18px;color:var(--fc-accent)}
+/* Contacts balance the brand column instead of extending the help navigation. */
+#sayt-footer.footer-concept--meros .fc-brand-block .fc-social {margin-bottom:0}
+@media(max-width:1000px) {
+ #sayt-footer.footer-concept--meros .fc-main {grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 24px}
+ #sayt-footer.footer-concept--meros .fc-brand-block {grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:30px;padding-bottom:28px;border-bottom:1px solid var(--fc-border)}
+ #sayt-footer.footer-concept--meros .fc-contact-block {min-width:0;margin:0;padding:0;border:0}
+}
+@media(max-width:700px) {
+ #sayt-footer.footer-concept--meros .fc-main {grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 22px;padding-top:29px}
+ #sayt-footer.footer-concept--meros .fc-brand-block {display:block}
+ #sayt-footer.footer-concept--meros .fc-identity {grid-template-columns:90px minmax(0,1fr);gap:18px}
+ #sayt-footer.footer-concept--meros .fc-brand .brand-logo {width:76px;height:76px}
+ #sayt-footer.footer-concept--meros .fc-brand-block h3 {font-size:25px}
+ #sayt-footer.footer-concept--meros .fc-contact-block {margin-top:22px;padding-top:18px;border-top:1px dashed rgba(225,191,127,.4)}
+ #sayt-footer.footer-concept--meros .fc-contact-title {font-size:20px}
+ #sayt-footer.footer-concept--meros .fc-help-column {grid-column:1/-1;padding-top:23px;border-top:1px solid var(--fc-border)}
+ #sayt-footer.footer-concept--meros .fc-help-column>.fc-links {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+}
+@media(max-width:600px) {
+ #sayt-footer.footer-concept--meros .fc-links :is(a,button) {gap:7px;min-height:46px;padding:6px;font-size:14px}
+ #sayt-footer.footer-concept--meros .fc-link-symbol {flex-basis:25px;width:25px;height:28px;border-radius:6px}
+ #sayt-footer.footer-concept--meros .fc-link-symbol .fc-icon {width:18px;height:18px}
+ #sayt-footer.footer-concept--meros .fc-cta {width:100%}
+ #sayt-footer.footer-concept--meros .fc-social>.button {padding:9px 11px}
 }
 @media(prefers-reduced-motion:reduce) {
  #sayt-footer.footer-concept *, .footer-preview-tools * {scroll-behavior:auto;transition:none;animation:none}

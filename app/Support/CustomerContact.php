@@ -38,6 +38,9 @@ class CustomerContact
             }
         }
 
-        return Customer::query()->updateOrCreate(['phone' => $data['phone']], $values);
+        // A public form does not prove ownership of the supplied phone number.
+        // Keep established customer details intact; the submitted order keeps
+        // its own contact snapshot for the administrator to verify.
+        return Customer::query()->firstOrCreate(['phone' => $data['phone']], $values);
     }
 }

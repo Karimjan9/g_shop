@@ -1,0 +1,49 @@
+{
+  "changed_at": "2026-11-30T18:58:53.492802+00:00",
+  "purpose": "Meros footer: balanced contact/help columns and embroidery icons",
+  "url": "https://new.art-mokhitobon.uz/",
+  "files": {
+    "public/storefront/footer-icons.js": {
+      "before_sha256": "cc9a17fd0b3a99519b10307fa38e6d98c045fd30923f9917a8f495cd56061d87",
+      "after_sha256": "f473faa28b12b13fa0c6e9df77e5f2e1849404c667c88a023f323d42602d4f28"
+    },
+    "public/storefront/footer-variants.js": {
+      "before_sha256": "c771de22996e601f770e8c537a1c9c101da7d4d6033023973808773bc11855cf",
+      "after_sha256": "2d2fdbede7458cc102227e24b64a32e222e0484ccb12dd7d9bacbfbe27c820bf"
+    },
+    "public/storefront/footer-variants-copy.js": {
+      "before_sha256": "8c6d37374360867b17405c112776488b9099685a58f3657aa27c3ad0b5a58dc7",
+      "after_sha256": "d89283f6abc7c57146b3985f9b1c4db7c25e74bb8b93c6f517d5542d95695d6d"
+    },
+    "public/storefront/footer-variants.css": {
+      "before_sha256": "d19a237d13d0f980fdb62b940e7201ff3ed3c2a1b28c56417f24c0fd17a26b2f",
+      "after_sha256": "c0d01a128195b6a31e37979963696924fa3fef183966630944e8f3c3f8009c5e"
+    },
+    "public/build/assets/storefront-CXD_EWgI.js": {
+      "before_sha256": null,
+      "after_sha256": "148d5ef968c664ef1ecb417100bd79b17aadc8e2047382bb867fbd931919e15b"
+    },
+    "public/build/assets/storefront-DM2kPABY.css": {
+      "before_sha256": null,
+      "after_sha256": "f253655ed0a45a55d751a0a912de2d7c666de661034d08b20b219fac636d961b"
+    },
+    "public/build/assets/storefront-CXD_EWgI.js.gz": {
+      "before_sha256": null,
+      "after_sha256": "70d35ecd3c4e3396635257760b05db0b64baafae39ce80d379db84ee1e791c2e"
+    },
+    "public/build/assets/storefront-DM2kPABY.css.gz": {
+      "before_sha256": null,
+      "after_sha256": "f972a1b56756c17339ca1073f09b2f26a1844816b9bde5c2c39bdbe1bc64030f"
+    },
+    "public/build/manifest.json": {
+      "before_sha256": "137df4e9f35bc36969b784e4a70dbc5c0603218146d260fbe2a25d9910f0fae2",
+      "after_sha256": "af05f334aa1921a77f669b126099f7299f4994684546baa81c568150b447cf94"
+    }
+  },
+  "old_hashed_assets_preserved": true,
+  "database_and_server_config_changed": false,
+  "release": "/var/www/gulzoda_shop/releases/20261130T183507Z",
+  "backup": "/root/gulzoda-performance-20261130T183507Z/footer-balance-before-20261130T185853Z",
+  "all_remote_hashes_match_local": true,
+  "manifest_activated_last": true
+}

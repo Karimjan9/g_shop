@@ -1,4 +1,5 @@
 import { footerCopy } from './footer-variants-copy.js';
+import { footerIcon } from './footer-icons.js';
 
 const variants = ['meros','nafis','imzo'];
 const previewUrl = variant => {
@@ -16,21 +17,26 @@ export function footerPreviewTools({variant,locale}) {
 
 export function footerConcept({variant,locale,t,esc,icon,brand,categories,content,contact,contactLink,visible,flags}) {
  const c = footerCopy(locale);
- const categoryLinks = visible('catalog') ? categories.map(category=>`<a href="#katalog" data-filter-category="${esc(category.id)}">${esc(category.name)}</a>`).join('') : '';
- const links = rows => rows.filter(([key])=>visible(key)).map(([,hash,label])=>`<a href="#${hash}">${t(label)}</a>`).join('');
- const atelierLinks = links([['about','atelye','about'],['portfolio','ishlarimiz','works'],['craft_process','kashta-jarayoni','craft'],['custom','maxsus-kashta','custom'],['reviews','mijoz-fikrlari','reviews']]);
- const helpLinks = `<button type="button" data-open-cart>${t('cart')}</button>` + links([['order','buyurtma','checkout'],['order_steps','jarayon','steps'],['delivery','yetkazish','delivery'],['faq','savollar','faq'],['contact','aloqa','contact']]);
- const socials = `<div class="fc-social">${contact.telegram ? contactLink('telegram','Telegram','chat') : ''}${contact.instagram ? contactLink('instagram','Instagram','camera') : ''}${contact.phone ? contactLink('phone',t('call'),'phone') : ''}</div>`;
- const action = (label,extra='') => visible('order') ? `<button class="button fc-cta ${extra}" type="button" data-consult>${esc(label)}</button>` : visible('contact') ? `<a class="button fc-cta ${extra}" href="#aloqa">${esc(label)}</a>` : '';
+ const detailed = variant === 'meros';
+ const categoryIcons = {kiyimlar:'garment',suzanalar:'suzani',yostiqlar:'cushion',sumkalar:'bag',aksessuarlar:'accessory'};
+ const linkContent = (label,symbol) => detailed ? `<span class="fc-link-symbol">${footerIcon(symbol)}</span><span class="fc-link-label">${esc(label)}</span>` : esc(label);
+ const categoryLinks = visible('catalog') ? categories.map(category=>`<a href="#katalog" data-filter-category="${esc(category.id)}">${linkContent(category.name,categoryIcons[category.id] || 'accessory')}</a>`).join('') : '';
+ const links = rows => rows.filter(([key])=>visible(key)).map(([,hash,label,symbol])=>`<a href="#${hash}">${linkContent(t(label),symbol)}</a>`).join('');
+ const atelierLinks = links([['about','atelye','about','atelier'],['portfolio','ishlarimiz','works','gallery'],['craft_process','kashta-jarayoni','craft','needle'],['custom','maxsus-kashta','custom','custom'],['reviews','mijoz-fikrlari','reviews','heart']]);
+ const helpLinks = `<button type="button" data-open-cart>${linkContent(t('cart'),'bag')}</button>` + links([['order','buyurtma','checkout','order'],['order_steps','jarayon','steps','steps'],['delivery','yetkazish','delivery','delivery'],['faq','savollar','faq','help'],['contact','aloqa','contact','chat']]);
+ const socialLink = (kind,label,symbol) => contactLink(kind,label,symbol,detailed ? actualLabel => `<span class="fc-social-symbol">${footerIcon(kind)}</span><span class="fc-social-label">${esc(actualLabel)}</span>` : undefined);
+ const socials = `<div class="fc-social">${contact.telegram ? socialLink('telegram','Telegram','chat') : ''}${contact.instagram ? socialLink('instagram','Instagram','camera') : ''}${contact.phone ? socialLink('phone',t('call'),'phone') : ''}</div>`;
+ const actionContent = label => detailed ? `<span class="fc-action-symbol">${footerIcon('needle')}</span><span class="fc-action-label">${esc(label)}</span><span class="fc-action-flower">${footerIcon('accessory')}</span>` : esc(label);
+ const action = (label,extra='') => visible('order') ? `<button class="button fc-cta ${extra}" type="button" data-consult>${actionContent(label)}</button>` : visible('contact') ? `<a class="button fc-cta ${extra}" href="#aloqa">${actionContent(label)}</a>` : '';
  const emblem = `<div class="fc-brand">${brand()}</div>`;
  const managedCopy = `<div class="fc-brand-copy"><h3>${esc(content.footer.title)}</h3><p>${esc(content.footer.text)}</p></div>`;
- const column = (title,items) => items ? `<nav class="fc-link-column" aria-label="${esc(title)}"><h3>${esc(title)}</h3><div class="fc-links">${items}</div></nav>` : '';
- const bottom = `<div class="fc-bottom"><div><p class="fc-copyright">© ${new Date().getFullYear()} Gulzoda · ${t('subtitle')}</p>${Object.values(flags).some(Boolean) ? `<p class="fc-sample-note">${t('sampleFooter')}</p>` : ''}</div><div class="fc-utility"><button type="button" data-open-sources>${t('sources')}</button><a href="#bosh-sahifa">${t('toTop')}</a></div></div>`;
+ const column = (title,items,extra='') => items ? `<nav class="fc-link-column ${extra}" aria-label="${esc(title)}"><h3>${esc(title)}</h3><div class="fc-links">${items}</div></nav>` : '';
+ const bottom = `<div class="fc-bottom"><div><p class="fc-copyright">© ${new Date().getFullYear()} Gulzoda · ${t('subtitle')}</p>${Object.values(flags).some(Boolean) ? `<p class="fc-sample-note">${t('sampleFooter')}</p>` : ''}</div><div class="fc-utility"><button type="button" data-open-sources>${detailed ? footerIcon('sources') : ''}<span>${t('sources')}</span></button><a href="#bosh-sahifa">${detailed ? footerIcon('top') : ''}<span>${detailed ? t('toTop').replace(/\s*↑\s*$/,'') : t('toTop')}</span></a></div></div>`;
  let body;
  if(variant === 'meros') {
   body = `<div class="fc-ornament" aria-hidden="true">${embroideryBorder()}</div><div class="wrap fc-inner">
    <div class="fc-opening"><div class="fc-opening-copy"><p class="fc-tag">${c.merosTag}</p><h2 class="fc-heading">${c.merosTitle}</h2><p class="fc-intro">${c.merosText}</p></div><div class="fc-opening-action">${action(c.discuss)}</div></div>
-   <div class="fc-main"><div class="fc-brand-block">${emblem}${managedCopy}</div>${column(t('catalogue'),categoryLinks)}${column(t('atelier'),atelierLinks)}<div class="fc-contact-block"><h3 class="fc-contact-title">${c.findUs}</h3>${socials}<div class="fc-links">${helpLinks}</div></div></div>${bottom}</div>`;
+   <div class="fc-main"><div class="fc-brand-block"><div class="fc-identity">${emblem}${managedCopy}</div>${contact.telegram || contact.instagram || contact.phone ? `<section class="fc-contact-block" aria-labelledby="footer-contact-heading"><h3 class="fc-contact-title" id="footer-contact-heading">${c.findUs}</h3>${socials}</section>` : ''}</div>${column(t('catalogue'),categoryLinks)}${column(t('atelier'),atelierLinks)}${column(c.buyerHelp,helpLinks,'fc-help-column')}</div>${bottom}</div>`;
  } else if(variant === 'nafis') {
   body = `<div class="wrap fc-inner"><div class="fc-centered-brand">${emblem}</div><div class="fc-center-copy"><p class="fc-tag">${c.nafisTag}</p><h2 class="fc-heading">${c.nafisTitle}</h2><p class="fc-intro">${c.nafisText}</p></div>
    ${categoryLinks ? `<nav class="fc-category-ribbon" aria-label="${t('catalogue')}">${categoryLinks}</nav>` : ''}

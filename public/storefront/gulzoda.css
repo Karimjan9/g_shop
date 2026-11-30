@@ -1,6 +1,6 @@
-@import url('/design/gulzoda/style.css');
-@import url('/design/gulzoda/approved.css');
-@import url('/design/gulzoda/selected.css');
+@import url('../design/gulzoda/style.css');
+@import url('../design/gulzoda/approved.css');
+@import url('../design/gulzoda/selected.css');
 @import url('./language-switcher.css');
 @import url('./product-options.css');
 @import url('./forms-layout.css');
@@ -14,6 +14,7 @@ body[data-selected="true"] .footer .brand-logo{width:112px;height:112px;margin-b
 @media(max-width:800px){body[data-selected="true"] .site-header .brand-logo{width:72px;height:72px}body[data-selected="true"] .contact-strip .brand-logo{width:76px;height:76px}body[data-selected="true"] .footer .brand-logo{width:100px;height:100px}}
 
 .skip-link{position:fixed;left:16px;top:-70px;z-index:500;background:var(--wine);color:#fff;padding:12px 20px}.skip-link:focus{top:12px}
+body[data-selected="true"] :is(.intro-copy,.intro-points>div,.testimonial-card,.testimonial-person>div,.product-info,.detail-copy,.cart-row>div){min-width:0;overflow-wrap:anywhere}
 button:disabled{cursor:not-allowed;opacity:.45}.header-actions{flex-shrink:0}.brand-wordmark{display:none}.hero-main-image{width:100%;height:100%;object-fit:cover}.hero-copy h1{overflow-wrap:normal}
 .category-tile .icon{width:14px;height:14px;margin-left:8px}.category-tile span{display:flex;align-items:center}.filter-panel select{width:100%;border:1px solid var(--border);border-radius:4px;padding:11px 9px;background:#fff;color:var(--ink);font:inherit}.filter-panel label{display:grid;gap:7px}.demo-badge{position:absolute;right:9px;bottom:9px;background:rgba(252,248,242,.94);color:var(--wine);font-size:10px;padding:4px 7px;border-radius:3px;pointer-events:none}.price del{font-size:12px;color:#92857a;margin-left:8px;font-weight:400}.product-label{max-width:calc(100% - 92px)}
 .custom-fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}.custom-fields[hidden]{display:none}.field small{font-size:11px;font-weight:400;color:var(--muted);line-height:1.5}.field input[type=file]{font-size:12px;padding:12px 8px}.form-errors{background:#fff0ef;border:1px solid #d9a8ad;border-radius:5px;padding:15px;color:#7b142a;font:13px/1.6 Arial,sans-serif}.form-errors ul{margin:7px 0 0;padding-left:18px}.form-errors[hidden],.form-success[hidden]{display:none}.form-success{overflow-wrap:anywhere}.receipt-actions{display:flex;gap:8px;flex-wrap:wrap}.receipt-actions .button{font-size:12px;padding:10px 12px;min-height:40px}.cart-product-name{font-family:Georgia,serif;font-weight:600;text-align:left;color:var(--wine);padding:0;border:0;background:none}.cart-row-end{display:flex;align-items:flex-end;flex-direction:column;gap:10px}.cart-row-end strong{font-size:13px;white-space:nowrap}.cart-row .remove-item{position:static}.cart-row small{display:block;margin:7px 0}.order-form[aria-busy=true]{opacity:.8}.order-form textarea{min-height:112px}.order-form .form-footer{grid-column:1/-1}

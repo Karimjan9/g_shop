@@ -1,0 +1,189 @@
+{
+  "checks": [
+    {
+      "name": "Static bytes preserved /build/assets/admin-D7cI2wMp.js",
+      "passed": true
+    },
+    {
+      "name": "One year cache /build/assets/admin-D7cI2wMp.js",
+      "passed": true
+    },
+    {
+      "name": "Security headers retained /build/assets/admin-D7cI2wMp.js",
+      "passed": true
+    },
+    {
+      "name": "Static gzip delivered /build/assets/admin-D7cI2wMp.js",
+      "passed": true
+    },
+    {
+      "name": "Static bytes preserved /build/assets/admin-BeFSYUnQ.css",
+      "passed": true
+    },
+    {
+      "name": "One year cache /build/assets/admin-BeFSYUnQ.css",
+      "passed": true
+    },
+    {
+      "name": "Security headers retained /build/assets/admin-BeFSYUnQ.css",
+      "passed": true
+    },
+    {
+      "name": "Static gzip delivered /build/assets/admin-BeFSYUnQ.css",
+      "passed": true
+    },
+    {
+      "name": "Static bytes preserved /build/assets/login-Dvw_wqP0.js",
+      "passed": true
+    },
+    {
+      "name": "One year cache /build/assets/login-Dvw_wqP0.js",
+      "passed": true
+    },
+    {
+      "name": "Security headers retained /build/assets/login-Dvw_wqP0.js",
+      "passed": true
+    },
+    {
+      "name": "Static bytes preserved /build/assets/login-DFPe-fen.css",
+      "passed": true
+    },
+    {
+      "name": "One year cache /build/assets/login-DFPe-fen.css",
+      "passed": true
+    },
+    {
+      "name": "Security headers retained /build/assets/login-DFPe-fen.css",
+      "passed": true
+    },
+    {
+      "name": "Static gzip delivered /build/assets/login-DFPe-fen.css",
+      "passed": true
+    },
+    {
+      "name": "Static bytes preserved /build/assets/storefront-CXD_EWgI.js",
+      "passed": true
+    },
+    {
+      "name": "One year cache /build/assets/storefront-CXD_EWgI.js",
+      "passed": true
+    },
+    {
+      "name": "Security headers retained /build/assets/storefront-CXD_EWgI.js",
+      "passed": true
+    },
+    {
+      "name": "Static gzip delivered /build/assets/storefront-CXD_EWgI.js",
+      "passed": true
+    },
+    {
+      "name": "Static bytes preserved /build/assets/storefront-DM2kPABY.css",
+      "passed": true
+    },
+    {
+      "name": "One year cache /build/assets/storefront-DM2kPABY.css",
+      "passed": true
+    },
+    {
+      "name": "Security headers retained /build/assets/storefront-DM2kPABY.css",
+      "passed": true
+    },
+    {
+      "name": "Static gzip delivered /build/assets/storefront-DM2kPABY.css",
+      "passed": true
+    },
+    {
+      "name": "Static bytes preserved /storefront/optimized/gulzoda-logo-692c21d2adf5-256.webp",
+      "passed": true
+    },
+    {
+      "name": "One year cache /storefront/optimized/gulzoda-logo-692c21d2adf5-256.webp",
+      "passed": true
+    },
+    {
+      "name": "Security headers retained /storefront/optimized/gulzoda-logo-692c21d2adf5-256.webp",
+      "passed": true
+    },
+    {
+      "name": "Static conditional request returns 304",
+      "passed": true
+    },
+    {
+      "name": "Personalized HTML uncompressed /",
+      "passed": true
+    },
+    {
+      "name": "HTML does not inherit asset cache /",
+      "passed": true
+    },
+    {
+      "name": "Personalized HTML uncompressed /login",
+      "passed": true
+    },
+    {
+      "name": "HTML does not inherit asset cache /login",
+      "passed": true
+    },
+    {
+      "name": "Previous cached tabs retain asset /build/assets/storefront-D15Jflju.js",
+      "passed": true
+    },
+    {
+      "name": "Previous cached tabs retain asset /build/assets/storefront-DbYRCO0W.css",
+      "passed": true
+    }
+  ],
+  "assets": [
+    {
+      "path": "/build/assets/admin-D7cI2wMp.js",
+      "uncompressed_bytes": 315727,
+      "response_body_bytes": 105623,
+      "encoding": "gzip",
+      "cache_control": "max-age=31536000"
+    },
+    {
+      "path": "/build/assets/admin-BeFSYUnQ.css",
+      "uncompressed_bytes": 178982,
+      "response_body_bytes": 27733,
+      "encoding": "gzip",
+      "cache_control": "max-age=31536000"
+    },
+    {
+      "path": "/build/assets/login-Dvw_wqP0.js",
+      "uncompressed_bytes": 920,
+      "response_body_bytes": 920,
+      "encoding": null,
+      "cache_control": "max-age=31536000"
+    },
+    {
+      "path": "/build/assets/login-DFPe-fen.css",
+      "uncompressed_bytes": 8873,
+      "response_body_bytes": 1988,
+      "encoding": "gzip",
+      "cache_control": "max-age=31536000"
+    },
+    {
+      "path": "/build/assets/storefront-CXD_EWgI.js",
+      "uncompressed_bytes": 142955,
+      "response_body_bytes": 43113,
+      "encoding": "gzip",
+      "cache_control": "max-age=31536000"
+    },
+    {
+      "path": "/build/assets/storefront-DM2kPABY.css",
+      "uncompressed_bytes": 156663,
+      "response_body_bytes": 28128,
+      "encoding": "gzip",
+      "cache_control": "max-age=31536000"
+    },
+    {
+      "path": "/storefront/optimized/gulzoda-logo-692c21d2adf5-256.webp",
+      "uncompressed_bytes": 47444,
+      "response_body_bytes": 47444,
+      "encoding": null,
+      "cache_control": "max-age=31536000"
+    }
+  ],
+  "passed": 33,
+  "failed": 0
+}

@@ -1,32 +1,5 @@
-/* Shared Gulzoda workspace: warm paper, burgundy ink, quiet gold details. */
-html[data-theme="atelier"] {
-    --admin-bg: #f8f5f0;
-    --admin-bg-soft: #f1ebe3;
-    --admin-surface: #fffdfa;
-    --admin-border: #e6ded4;
-    --admin-cream: #302522;
-    --admin-cream-muted: #786b65;
-    --admin-ink: #302522;
-    --admin-accent: #b18a47;
-    --admin-accent-strong: #800827;
-    --workspace-tint: #f7ebee;
-    --workspace-on-accent: #fff9f3;
-    --workspace-shadow: 0 2px 8px rgba(68, 38, 24, .025);
-}
-html[data-theme="nocturne"] {
-    --admin-bg: #1c1518;
-    --admin-bg-soft: #34272c;
-    --admin-surface: #271e22;
-    --admin-border: #48383e;
-    --admin-cream: #f5eae2;
-    --admin-cream-muted: #c1afa9;
-    --admin-ink: #f5eae2;
-    --admin-accent: #d8b87d;
-    --admin-accent-strong: #e4b18a;
-    --workspace-tint: #422b34;
-    --workspace-on-accent: #261820;
-    --workspace-shadow: 0 3px 18px rgba(0, 0, 0, .08);
-}
+@use 'workspace-theme';
+
 html[data-theme] body.admin-workspace {
     margin: 0;
     background: var(--admin-bg) !important;

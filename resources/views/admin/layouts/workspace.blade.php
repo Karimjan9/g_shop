@@ -6,13 +6,13 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <meta name="theme-color" content="#800827">
     <title>{{ ($pageTitle ?? 'Boshqaruv') . ' | Gulzoda atelyesi' }}</title>
-    <link rel="icon" href="{{ asset('brand/gulzoda-logo.png') }}" type="image/png">
-    <link rel="apple-touch-icon" href="{{ asset('brand/gulzoda-logo.png') }}">
-    <script>
+    <link rel="icon" href="{{ asset(config('optimized-images.favicon', 'brand/gulzoda-logo.png')) }}" type="image/png">
+    <link rel="apple-touch-icon" href="{{ asset(config('optimized-images.apple_touch_icon', 'brand/gulzoda-logo.png')) }}">
+    <script nonce="{{ request()->attributes->get('csp_nonce') }}">
         (() => {let theme = 'atelier';try {if (localStorage.getItem('gulzoda-admin-theme') === 'nocturne') theme = 'nocturne';} catch {}document.documentElement.dataset.theme = theme;document.documentElement.style.colorScheme = theme === 'nocturne' ? 'dark' : 'light';})();
     </script>
     @vite(['resources/js/admin.js'])
-    @livewireStyles
+    @livewireStyles(['nonce' => request()->attributes->get('csp_nonce')])
 </head>
 <body class="admin-app admin-workspace">
     @php
@@ -32,7 +32,7 @@
         <div class="admin-mobile-backdrop" x-show="sidebarOpen" x-cloak @click="sidebarOpen = false" aria-hidden="true"></div>
         <aside id="admin-navigation" class="admin-sidebar" :class="{ 'is-open': sidebarOpen }" aria-label="Boshqaruv menyusi">
             <a class="admin-workspace-brand" href="{{ route('admin.dashboard', [], false) }}">
-                <img class="admin-workspace-logo" src="{{ asset('brand/gulzoda-logo.png') }}" alt="Gulzoda — kashtachilik atelyesi" width="1254" height="1254">
+                <img class="admin-workspace-logo" src="{{ asset(config('optimized-images.logo', 'brand/gulzoda-logo.png')) }}" srcset="{{ config('optimized-images.logo_srcset') }}" sizes="84px" alt="Gulzoda — kashtachilik atelyesi" width="256" height="256" decoding="async">
                 <span class="admin-brand-caption"><strong>Gulzoda</strong><span>Atelye boshqaruvi</span></span>
             </a>
             <button type="button" class="admin-mobile-close" @click="sidebarOpen = false" aria-label="Menyuni yopish">×</button>
@@ -109,6 +109,6 @@
             <footer class="admin-workspace-footer"><span>Gulzoda atelyesi</span><span>{{ now()->format('d.m.Y') }}</span></footer>
         </div>
     </div>
-    @livewireScriptConfig
+    @livewireScriptConfig(['nonce' => request()->attributes->get('csp_nonce')])
 </body>
 </html>

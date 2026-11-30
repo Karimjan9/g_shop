@@ -1,0 +1,322 @@
+{
+  "checkedAt": "2026-11-30T18:13:04.190Z",
+  "environment": "production",
+  "base": "https://new.art-mokhitobon.uz",
+  "checks": [
+    {
+      "name": "Public homepage loads",
+      "pass": true
+    },
+    {
+      "name": "Storefront: enforced CSP with nonce and blocked inline handlers",
+      "pass": true
+    },
+    {
+      "name": "Storefront: active inline script nonces match the response policy",
+      "pass": true
+    },
+    {
+      "name": "Storefront: response prevents MIME sniffing and framing",
+      "pass": true
+    },
+    {
+      "name": "Real database catalog and five categories render",
+      "pass": true,
+      "detail": {
+        "products": 23,
+        "categories": 5
+      }
+    },
+    {
+      "name": "Catalog text search works",
+      "pass": true
+    },
+    {
+      "name": "Category filter uses the selected embroidery category",
+      "pass": true
+    },
+    {
+      "name": "Saved-product counter works",
+      "pass": true
+    },
+    {
+      "name": "Configured product enters the local cart",
+      "pass": true
+    },
+    {
+      "name": "Cart drawer displays the configured selection",
+      "pass": true
+    },
+    {
+      "name": "Cart removal removes exactly that selection",
+      "pass": true
+    },
+    {
+      "name": "Language ru renders the selected menu",
+      "pass": true
+    },
+    {
+      "name": "ru: storefront fits 320px",
+      "pass": true
+    },
+    {
+      "name": "ru: storefront fits 390px",
+      "pass": true
+    },
+    {
+      "name": "ru: storefront fits 768px",
+      "pass": true
+    },
+    {
+      "name": "ru: storefront fits 1440px",
+      "pass": true
+    },
+    {
+      "name": "Language en renders the selected menu",
+      "pass": true
+    },
+    {
+      "name": "en: storefront fits 320px",
+      "pass": true
+    },
+    {
+      "name": "en: storefront fits 390px",
+      "pass": true
+    },
+    {
+      "name": "en: storefront fits 768px",
+      "pass": true
+    },
+    {
+      "name": "en: storefront fits 1440px",
+      "pass": true
+    },
+    {
+      "name": "Language uz renders the selected menu",
+      "pass": true
+    },
+    {
+      "name": "uz: storefront fits 320px",
+      "pass": true
+    },
+    {
+      "name": "uz: storefront fits 390px",
+      "pass": true
+    },
+    {
+      "name": "uz: storefront fits 768px",
+      "pass": true
+    },
+    {
+      "name": "uz: storefront fits 1440px",
+      "pass": true
+    },
+    {
+      "name": "Loaded application photographs are intact",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Untrusted inline script is blocked by the browser CSP",
+      "pass": true
+    },
+    {
+      "name": "Invalid CSRF token is rejected before any business processing",
+      "pass": true,
+      "detail": {
+        "status": 419
+      }
+    },
+    {
+      "name": "Guest admin access redirects to login",
+      "pass": true
+    },
+    {
+      "name": "Login: enforced CSP with nonce and blocked inline handlers",
+      "pass": true
+    },
+    {
+      "name": "Login: active inline script nonces match the response policy",
+      "pass": true
+    },
+    {
+      "name": "Login: response prevents MIME sniffing and framing",
+      "pass": true
+    },
+    {
+      "name": "Login: private pages are not cached",
+      "pass": true
+    },
+    {
+      "name": "Password toggle works with enforced CSP",
+      "pass": true
+    },
+    {
+      "name": "Admin login succeeds under enforced CSP",
+      "pass": true
+    },
+    {
+      "name": "Admin dashboard: enforced CSP with nonce and blocked inline handlers",
+      "pass": true
+    },
+    {
+      "name": "Admin dashboard: active inline script nonces match the response policy",
+      "pass": true
+    },
+    {
+      "name": "Admin dashboard: response prevents MIME sniffing and framing",
+      "pass": true
+    },
+    {
+      "name": "Admin dashboard: private pages are not cached",
+      "pass": true
+    },
+    {
+      "name": "Dedicated session cookie is HTTP-only and SameSite",
+      "pass": true
+    },
+    {
+      "name": "Production session cookie is secure",
+      "pass": true
+    },
+    {
+      "name": "Admin account menu opens under CSP",
+      "pass": true
+    },
+    {
+      "name": "Account menu Escape returns focus",
+      "pass": true
+    },
+    {
+      "name": "Sidebar search finds a collapsed-group editor",
+      "pass": true
+    },
+    {
+      "name": "Read-only Livewire dashboard refresh succeeds",
+      "pass": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "Delete confirmation uses CSP-compatible native listener",
+      "pass": true
+    },
+    {
+      "name": "Canceling delete confirmation sends no mutation",
+      "pass": true
+    },
+    {
+      "name": "Admin banner: enforced CSP with nonce and blocked inline handlers",
+      "pass": true
+    },
+    {
+      "name": "Admin banner: active inline script nonces match the response policy",
+      "pass": true
+    },
+    {
+      "name": "Admin banner: response prevents MIME sniffing and framing",
+      "pass": true
+    },
+    {
+      "name": "Admin banner: private pages are not cached",
+      "pass": true
+    },
+    {
+      "name": "Simple banner editor keeps technical metadata hidden",
+      "pass": true
+    },
+    {
+      "name": "Banner preview listener works under CSP",
+      "pass": true
+    },
+    {
+      "name": "Banner source remains unchanged after discarding draft",
+      "pass": true
+    },
+    {
+      "name": "Banner optional settings toggle works",
+      "pass": true
+    },
+    {
+      "name": "Admin banner fits 390px",
+      "pass": true
+    },
+    {
+      "name": "Mobile sidebar opens at 390px",
+      "pass": true
+    },
+    {
+      "name": "Mobile sidebar closes at 390px",
+      "pass": true
+    },
+    {
+      "name": "Admin banner fits 320px",
+      "pass": true
+    },
+    {
+      "name": "Mobile sidebar opens at 320px",
+      "pass": true
+    },
+    {
+      "name": "Mobile sidebar closes at 320px",
+      "pass": true
+    },
+    {
+      "name": "Logout invalidates the authenticated session",
+      "pass": true
+    },
+    {
+      "name": "Logged-out session cannot reopen admin",
+      "pass": true
+    },
+    {
+      "name": "No unexpected CSP violations",
+      "pass": true
+    },
+    {
+      "name": "No application JavaScript errors",
+      "pass": true
+    },
+    {
+      "name": "No unexpected failed application responses",
+      "pass": true
+    },
+    {
+      "name": "No attempted business mutations",
+      "pass": true
+    }
+  ],
+  "pageErrors": [],
+  "policyViolations": [
+    {
+      "document": "https://new.art-mokhitobon.uz/",
+      "directive": "script-src-elem",
+      "blocked": "inline",
+      "expected": true
+    }
+  ],
+  "failedApplicationResponses": [],
+  "blockedMutations": [],
+  "permittedPosts": [
+    {
+      "path": "/orders",
+      "purpose": "invalid-CSRF"
+    },
+    {
+      "path": "/login",
+      "purpose": "authentication"
+    },
+    {
+      "path": "/livewire-e498e9ae/update",
+      "purpose": "read-only-refresh"
+    },
+    {
+      "path": "/admin/logout",
+      "purpose": "authentication"
+    }
+  ],
+  "scope": "Read-only actual-app browser interaction. Login/logout, read-only Livewire refresh and deliberately invalid-CSRF requests only. Delete confirmation is dismissed; no business saves, uploads or orders.",
+  "passed": 68,
+  "failed": 0
+}
