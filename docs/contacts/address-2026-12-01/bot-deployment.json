@@ -1,0 +1,34 @@
+{
+  "deployed": true,
+  "service_active": true,
+  "database_backup": true,
+  "code_env_backup": true,
+  "credentials_preserved": true,
+  "admin_assignment_changed": false,
+  "preflight": [
+    "OK: Welcome surati sozlangan.",
+    "NOTE: ADMIN_CHAT_ID bo'sh. Murojaatlar bazada saqlanadi; admin xabarnomalari hozircha o'chirilgan.",
+    "NOTE: WORK_TIME hozircha bo'sh; tasdiqlanmagan aloqa ko'rsatilmaydi.",
+    "OK: MySQL ulanishi va SELECT tekshiruvi o'tdi; ma'lumot o'zgartirilmadi.",
+    "OK: Tekshiruvlar o'tdi. Telegramga ulanish va haqiqiy xabar yuborish bajarilmadi."
+  ],
+  "runtime_verification": "OK: UZ/RU/EN live contact configuration and buttons; no Telegram messages sent.",
+  "source_hashes": {
+    "bot.py": "f2ca077a8913d7d23b2ec4a3f58710edc72226a3779e74e44db5fba9124a5935",
+    "config.py": "a23f0c3f093c002fa3fa1d1aae1049f3a85aef15dae86a602fbbc652f5e7cfae",
+    "content.py": "ec2eaf2d36f04f22582cd716ee93dc1de1dbec722dfaf670e0884ce1c0269691",
+    ".env.example": "0156972e43fa208596f1666c3c83aa4e54c5f2fd9c71439e9af61496c8c6570e"
+  },
+  "contacts": {
+    "PHONE_NUMBER": "+998 93 137 38 24",
+    "TELEGRAM_URL": "https://t.me/+998931373824",
+    "INSTAGRAM_URL": "https://www.instagram.com/gulzodahasanva/",
+    "ADDRESS": "Buxoro viloyati, Shofirkon tumani, Savrak MFY, Savrak qishlog‘i, 21-uy",
+    "MAP_URL": "https://www.google.com/maps/search/?api=1&query=Savrak%20MFY%2C%20Shofirkon%2C%20Buxoro%2C%20Uzbekistan",
+    "LOCATION_LATITUDE": "",
+    "LOCATION_LONGITUDE": ""
+  },
+  "native_venue_sent": false,
+  "telegram_messages_sent": false,
+  "checkedAt": "2026-12-01T06:59:39.573533+00:00"
+}

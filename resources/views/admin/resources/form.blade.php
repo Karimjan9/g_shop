@@ -42,7 +42,7 @@
     }
     if ($resource['key'] === 'contact-settings') {
         $contactFields = ['type', 'key', 'sort_order', 'phone_value', 'telegram_value', 'telegram_url', 'instagram_value', 'instagram_url', 'address_value', 'hours_value', 'is_active', 'is_demo'];
-        $mapFields = ['map_latitude', 'map_longitude', 'map_zoom'];
+        $mapFields = ['map_query', 'map_latitude', 'map_longitude', 'map_zoom'];
         $formSections = collect([
             ['title' => 'Aloqa ma’lumotlari', 'description' => 'Telefon, ijtimoiy tarmoqlar, manzil va ish vaqtini shu yerda yangilang.', 'names' => $contactFields],
             ['title' => 'Xaritadagi joylashuv', 'description' => 'Atelye nuqtasi va xaritaning yaqinlashtirish darajasi.', 'collapsed' => true, 'names' => $mapFields],

@@ -132,18 +132,21 @@ class AdminResourceManagementTest extends TestCase
             'title' => 'Gulzoda bilan bog‘laning', 'subtitle' => 'Aloqa', 'is_active' => 1,
             'phone_value' => '+998901234567', 'telegram_value' => '@gulzoda', 'telegram_url' => 'https://t.me/gulzoda',
             'map_latitude' => 41.31, 'map_longitude' => 69.24, 'map_zoom' => 13,
+            'map_query' => 'Savrak MFY, Shofirkon, Buxoro, Uzbekistan',
         ];
         $this->post('/admin/contact-settings', $payload)->assertSessionHasNoErrors()->assertRedirect();
         $contact = ContentBlock::query()->where('key', 'gulzoda-contact')->sole();
         $this->assertFalse($contact->meta['is_demo']);
         $this->assertTrue($contact->meta['gulzoda']);
         $this->assertSame('+998901234567', $contact->meta['phone_value']);
+        $this->assertSame($payload['map_query'], $contact->meta['map_query']);
         $payload['telegram_url'] = '';
         $this->put('/admin/contact-settings/'.$contact->id, $payload)->assertSessionHasNoErrors()->assertRedirect();
         $this->assertNull($contact->fresh()->meta['telegram_url']);
         $payload['map_latitude'] = 100;
         $payload['telegram_url'] = 'javascript:alert(1)';
-        $this->put('/admin/contact-settings/'.$contact->id, $payload)->assertSessionHasErrors(['map_latitude', 'telegram_url']);
+        $payload['map_query'] = str_repeat('x', 501);
+        $this->put('/admin/contact-settings/'.$contact->id, $payload)->assertSessionHasErrors(['map_latitude', 'telegram_url', 'map_query']);
     }
 
     public function test_user_editor_validates_roles_and_prevents_self_lockout(): void

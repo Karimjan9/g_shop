@@ -194,6 +194,33 @@ class GulzodaStorefrontTest extends TestCase
         $this->assertNull($data['contact']['map']);
     }
 
+    public function test_confirmed_address_can_use_a_map_search_without_inventing_house_coordinates(): void
+    {
+        $this->seed(GulzodaCatalogSeeder::class);
+        $block = ContentBlock::where('key', 'gulzoda-contact')->sole();
+        $query = 'Savrak MFY, Shofirkon, Buxoro, Uzbekistan';
+        $address = 'Shofirkon tumani, Savrak MFY, Savrak qishlog‘i, 21-uy';
+        $block->update(['meta' => array_replace($block->meta, [
+            'is_demo' => false, 'address_value' => $address, 'map_query' => $query,
+            'map_latitude' => null, 'map_longitude' => null,
+        ]), 'translations' => []]);
+
+        foreach (['uz', 'ru', 'en'] as $locale) {
+            $contact = app(GulzodaStorefront::class)->data($locale)['contact'];
+            $this->assertSame($address, $contact['address']);
+            $this->assertSame('search', $contact['map']['mode']);
+            $this->assertNull($contact['map']['lat']);
+            $this->assertNull($contact['map']['lng']);
+            $this->assertSame($query, $contact['map']['query']);
+            $this->assertSame('https://www.google.com/maps/search/?api=1&query='.rawurlencode($query), $contact['map']['url']);
+        }
+
+        $block->update(['meta' => array_replace($block->meta, ['map_latitude' => 40.1, 'map_longitude' => 64.2])]);
+        $this->assertSame(40.1, app(GulzodaStorefront::class)->data()['contact']['map']['lat']);
+        $block->update(['meta' => array_replace($block->meta, ['map_latitude' => null, 'map_longitude' => null, 'address_value' => ''])]);
+        $this->assertNull(app(GulzodaStorefront::class)->data()['contact']['map']);
+    }
+
     public function test_translated_catalog_and_managed_page_content_follow_the_requested_locale(): void
     {
         $this->seed(GulzodaCatalogSeeder::class);

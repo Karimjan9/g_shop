@@ -24,6 +24,7 @@ const copy = {
 };
 
 Object.assign(copy, {
+ mapAddressSearch:['Xarita manzil hududini qidiradi. Kelishdan oldin aniq nuqtani telefon orqali aniqlashtiring.','На карте показан поиск района адреса. Перед приездом уточните точную точку по телефону.','The map searches the address area. Please confirm the exact location by phone before visiting.'],
   deliveryEyebrow:['BUYUMNI QABUL QILISH','ПОЛУЧЕНИЕ ИЗДЕЛИЯ','RECEIVING YOUR PIECE'],
   deliveryIntro:['Kashtali buyumingizni atelyedan olib keting yoki manzilingizga yetkazishni kelishing. Olish usuli, xarajat va muddat buyurtma tasdiqlanishidan oldin aniqlashtiriladi.','Заберите вышитое изделие в ателье или согласуйте доставку по вашему адресу. Способ получения, стоимость и сроки уточняются до подтверждения заказа.','Collect your embroidered piece from the atelier or arrange delivery to your address. The method, cost and timing are agreed before the order is confirmed.'],
   deliveryShippingLabel:['MANZILINGIZGA','ПО ВАШЕМУ АДРЕСУ','TO YOUR ADDRESS'],

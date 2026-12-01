@@ -1,0 +1,312 @@
+{
+  "base": "http://127.0.0.1:8016",
+  "engine": "webkit",
+  "checkedAt": "2026-12-01T06:58:11.460Z",
+  "checks": [
+    {
+      "name": "uz/320: approved contacts and full address",
+      "passed": true
+    },
+    {
+      "name": "uz/320/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "uz/320/#aloqa: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "uz/320/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "uz/320/#sayt-footer: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "uz/320: search map without house coordinates",
+      "passed": true
+    },
+    {
+      "name": "uz/320: full address and map note visible",
+      "passed": true
+    },
+    {
+      "name": "uz/320: map and address fit screen",
+      "passed": true
+    },
+    {
+      "name": "uz/390: approved contacts and full address",
+      "passed": true
+    },
+    {
+      "name": "uz/390/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "uz/390/#aloqa: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "uz/390/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "uz/390/#sayt-footer: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "uz/390: search map without house coordinates",
+      "passed": true
+    },
+    {
+      "name": "uz/390: full address and map note visible",
+      "passed": true
+    },
+    {
+      "name": "uz/390: map and address fit screen",
+      "passed": true
+    },
+    {
+      "name": "uz/1440: approved contacts and full address",
+      "passed": true
+    },
+    {
+      "name": "uz/1440/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "uz/1440/#aloqa: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "uz/1440/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "uz/1440/#sayt-footer: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "uz/1440: search map without house coordinates",
+      "passed": true
+    },
+    {
+      "name": "uz/1440: full address and map note visible",
+      "passed": true
+    },
+    {
+      "name": "uz/1440: map and address fit screen",
+      "passed": true
+    },
+    {
+      "name": "ru/320: approved contacts and full address",
+      "passed": true
+    },
+    {
+      "name": "ru/320/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "ru/320/#aloqa: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "ru/320/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "ru/320/#sayt-footer: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "ru/320: search map without house coordinates",
+      "passed": true
+    },
+    {
+      "name": "ru/320: full address and map note visible",
+      "passed": true
+    },
+    {
+      "name": "ru/320: map and address fit screen",
+      "passed": true
+    },
+    {
+      "name": "ru/390: approved contacts and full address",
+      "passed": true
+    },
+    {
+      "name": "ru/390/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "ru/390/#aloqa: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "ru/390/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "ru/390/#sayt-footer: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "ru/390: search map without house coordinates",
+      "passed": true
+    },
+    {
+      "name": "ru/390: full address and map note visible",
+      "passed": true
+    },
+    {
+      "name": "ru/390: map and address fit screen",
+      "passed": true
+    },
+    {
+      "name": "ru/1440: approved contacts and full address",
+      "passed": true
+    },
+    {
+      "name": "ru/1440/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "ru/1440/#aloqa: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "ru/1440/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "ru/1440/#sayt-footer: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "ru/1440: search map without house coordinates",
+      "passed": true
+    },
+    {
+      "name": "ru/1440: full address and map note visible",
+      "passed": true
+    },
+    {
+      "name": "ru/1440: map and address fit screen",
+      "passed": true
+    },
+    {
+      "name": "en/320: approved contacts and full address",
+      "passed": true
+    },
+    {
+      "name": "en/320/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "en/320/#aloqa: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "en/320/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "en/320/#sayt-footer: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "en/320: search map without house coordinates",
+      "passed": true
+    },
+    {
+      "name": "en/320: full address and map note visible",
+      "passed": true
+    },
+    {
+      "name": "en/320: map and address fit screen",
+      "passed": true
+    },
+    {
+      "name": "en/390: approved contacts and full address",
+      "passed": true
+    },
+    {
+      "name": "en/390/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "en/390/#aloqa: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "en/390/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "en/390/#sayt-footer: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "en/390: search map without house coordinates",
+      "passed": true
+    },
+    {
+      "name": "en/390: full address and map note visible",
+      "passed": true
+    },
+    {
+      "name": "en/390: map and address fit screen",
+      "passed": true
+    },
+    {
+      "name": "en/1440: approved contacts and full address",
+      "passed": true
+    },
+    {
+      "name": "en/1440/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "en/1440/#aloqa: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "en/1440/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "en/1440/#sayt-footer: no demo buttons",
+      "passed": true
+    },
+    {
+      "name": "en/1440: search map without house coordinates",
+      "passed": true
+    },
+    {
+      "name": "en/1440: full address and map note visible",
+      "passed": true
+    },
+    {
+      "name": "en/1440: map and address fit screen",
+      "passed": true
+    },
+    {
+      "name": "No app JS errors",
+      "passed": true
+    },
+    {
+      "name": "No app HTTP errors",
+      "passed": true
+    },
+    {
+      "name": "No business POST",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "blocked": [],
+  "externalContactsOpened": false,
+  "googleIframeBlockedForDeterministicLayoutCheck": true
+}

@@ -471,6 +471,7 @@ class AdminResourceRegistry
                         'fields' => [
                             ['name' => 'map_label', 'label' => 'Xarita ustidagi kichik yozuv', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
                             ['name' => 'map_title', 'label' => 'Xarita sarlavhasi', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:255']],
+                            ['name' => 'map_query', 'label' => 'Xaritada qidiriladigan manzil', 'type' => 'text', 'rules' => ['nullable', 'string', 'max:500'], 'column_span' => 2, 'help' => 'Aniq koordinata bo‘lmasa, Google Maps shu manzilni qidiradi. Bu aniq uy nuqtasi tasdiqlanganini anglatmaydi.'],
                             ['name' => 'map_latitude', 'label' => 'Xaritadagi kenglik', 'type' => 'number', 'rules' => ['nullable', 'numeric', 'between:-90,90'], 'step' => '0.000001', 'help' => 'Xarita manzilidagi birinchi raqam. Masalan: 41.311081.'],
                             ['name' => 'map_longitude', 'label' => 'Xaritadagi uzunlik', 'type' => 'number', 'rules' => ['nullable', 'numeric', 'between:-180,180'], 'step' => '0.000001', 'help' => 'Xarita manzilidagi ikkinchi raqam. Masalan: 69.240562.'],
                             ['name' => 'map_zoom', 'label' => 'Xaritani yaqinlashtirish', 'type' => 'number', 'rules' => ['nullable', 'integer', 'min:8', 'max:18'], 'help' => '8 dan 18 gacha. Raqam oshsa, xarita yaqinroq ko‘rinadi.'],
@@ -1060,6 +1061,7 @@ class AdminResourceRegistry
             'hours_value' => 'Dushanba–Shanba, 09:00–18:00 (test)',
             'map_label' => 'Xarita',
             'map_title' => 'Toshkent markazi — test nuqta',
+            'map_query' => '',
             'map_latitude' => 41.311081,
             'map_longitude' => 69.240562,
             'map_zoom' => 15,

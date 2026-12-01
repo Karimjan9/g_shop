@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-01T06:59:26.772541+00:00",
+  "files": {
+    "app/Support/GulzodaStorefront.php": "7ac82b263dc3b62648f3168882f2026d73117176fc1950f4abfd8aeb92bd447e",
+    "app/Admin/Support/AdminResourceRegistry.php": "6923e645d644bd4408e660cd388e3cf9cef5ab52a6d3eb1654afd9cd01489737",
+    "resources/views/admin/resources/form.blade.php": "6a92c88a66a75fc3a1b9fc2bc97de6faacfd54c2d35cf98046ce901c3fe4cc7e",
+    "public/storefront/gulzoda.js": "77e2fe7b51af93eedb4c20fa88bb07505332f865cab6fb468be0e8cee2f6b731",
+    "public/storefront/i18n.js": "635e31860d4d767f3d51477e8dc8d477287871265f41c7269b1b22de9e264401",
+    "public/build/assets/storefront-CQhen5dR.js": "194c853ff14637a43e77bd3f755b2082bd79afc8fe9d60777bbd1efd693c416f",
+    "public/build/assets/storefront-CQhen5dR.js.gz": "9fc695bd396560dcf792baaa3560b5e3d673e40d739a5e63881c1d0363561fec",
+    "public/build/manifest.json": "c4fba4bb44154ac3c0227de62aaa001b00ec1d87a4683302490e6cd369b3937d"
+  },
+  "manifest_last": true,
+  "private_code_backup": true,
+  "private_contact_backup": true,
+  "exact_coordinates_claimed": false,
+  "contact": {
+    "phone": "+998 93 137 38 24",
+    "telegram": "+998 93 137 38 24",
+    "instagram": "@gulzodahasanva",
+    "address": "Buxoro viloyati, Shofirkon tumani, Savrak MFY, Savrak qishlog‘i, 21-uy",
+    "hours": "",
+    "map": {
+      "mode": "search",
+      "query": "Savrak MFY, Shofirkon, Buxoro, Uzbekistan",
+      "lat": null,
+      "lng": null,
+      "zoom": 13,
+      "embed_url": "https://www.google.com/maps?q=Savrak%20MFY%2C%20Shofirkon%2C%20Buxoro%2C%20Uzbekistan&z=13&output=embed",
+      "url": "https://www.google.com/maps/search/?api=1&query=Savrak%20MFY%2C%20Shofirkon%2C%20Buxoro%2C%20Uzbekistan"
+    },
+    "demo": false,
+    "telegram_url": "https://t.me/+998931373824",
+    "instagram_url": "https://www.instagram.com/gulzodahasanva/",
+    "phone_url": "tel:+998931373824",
+    "telegram_is_bot": false
+  },
+  "server_config_changed": false
+}

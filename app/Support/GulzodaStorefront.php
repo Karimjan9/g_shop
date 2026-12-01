@@ -305,6 +305,7 @@ class GulzodaStorefront
             foreach (['lat' => 'map_latitude', 'lng' => 'map_longitude', 'zoom' => 'map_zoom'] as $field => $metaKey) {
                 $contact['map'][$field] = Arr::get($block->meta ?? [], $metaKey, $contact['map'][$field]);
             }
+            $contact['map']['query'] = Arr::get($block->meta ?? [], 'map_query', '');
             foreach (['telegram', 'instagram'] as $social) {
                 $contact[$social.'_url'] = Arr::get($block->meta ?? [], $social.'_url');
             }
@@ -346,22 +347,30 @@ class GulzodaStorefront
             $contact['telegram_is_bot'] = true;
         }
         $contact['map'] = is_array($contact['map']) ? array_replace($config['contact']['map'], $contact['map']) : $config['contact']['map'];
-        $validCoordinates = is_numeric($contact['map']['lat']) && is_numeric($contact['map']['lng']);
-        if (! $validCoordinates) {
-            $contact['map'] = null;
-
-            return $contact;
-        }
-        $lat = (float) $contact['map']['lat'];
-        $lng = (float) $contact['map']['lng'];
         $zoom = is_numeric($contact['map']['zoom']) ? max(1, min(19, (int) $contact['map']['zoom'])) : 13;
-        $query = $lat.','.$lng;
-        $sampleMap = abs($lat - $config['contact']['map']['lat']) < 0.000001 && abs($lng - $config['contact']['map']['lng']) < 0.000001;
-        $contact['map'] = abs($lat) > 90 || abs($lng) > 180 || (! $contact['demo'] && $sampleMap) ? null : [
-            'lat' => $lat, 'lng' => $lng, 'zoom' => $zoom,
-            'embed_url' => 'https://www.google.com/maps?q='.rawurlencode($query).'&z='.$zoom.'&output=embed',
-            'url' => 'https://www.google.com/maps/search/?api=1&query='.rawurlencode($query),
-        ];
+        $lat = is_numeric($contact['map']['lat']) ? (float) $contact['map']['lat'] : null;
+        $lng = is_numeric($contact['map']['lng']) ? (float) $contact['map']['lng'] : null;
+        $sampleMap = $lat !== null && $lng !== null && abs($lat - $config['contact']['map']['lat']) < 0.000001 && abs($lng - $config['contact']['map']['lng']) < 0.000001;
+        $validCoordinates = $lat !== null && $lng !== null && abs($lat) <= 90 && abs($lng) <= 180 && ($contact['demo'] || ! $sampleMap);
+        $addressQuery = $contact['map']['query'] ?? '';
+        $addressQuery = is_string($addressQuery) ? trim($addressQuery) : '';
+        if ($validCoordinates) {
+            $query = $lat.','.$lng;
+            $contact['map'] = [
+                'lat' => $lat, 'lng' => $lng, 'zoom' => $zoom,
+                'embed_url' => 'https://www.google.com/maps?q='.rawurlencode($query).'&z='.$zoom.'&output=embed',
+                'url' => 'https://www.google.com/maps/search/?api=1&query='.rawurlencode($query),
+            ];
+        } elseif (! $contact['demo'] && $contact['address'] !== '' && $addressQuery !== '' && mb_strlen($addressQuery) <= 500) {
+            // An address search never claims that a house's exact coordinates are known.
+            $contact['map'] = [
+                'mode' => 'search', 'query' => $addressQuery, 'lat' => null, 'lng' => null, 'zoom' => $zoom,
+                'embed_url' => 'https://www.google.com/maps?q='.rawurlencode($addressQuery).'&z='.$zoom.'&output=embed',
+                'url' => 'https://www.google.com/maps/search/?api=1&query='.rawurlencode($addressQuery),
+            ];
+        } else {
+            $contact['map'] = null;
+        }
 
         return $contact;
     }
