@@ -1,0 +1,43 @@
+{
+  "status": "waiting_dns",
+  "reason": "Public A records are not ready or unexpected IPv6 exists",
+  "old_domain": "new.art-mokhitobon.uz",
+  "new_domain": "suzani-gulzoda.uz",
+  "target_ip": "169.58.252.161",
+  "checked_at_utc": "2026-12-01T09:22:58Z",
+  "created_at_utc": "2026-12-01T09:22:47Z",
+  "deadline_epoch": 1796376167.054845,
+  "script_sha256": "9253c4e6b3844b16e48d6d7bb1fdd52e7d76afd8b7e2f11bc29e10c3e3c10705",
+  "dns_checks": {
+    "1.1.1.1": {
+      "suzani-gulzoda.uz": {
+        "A": [],
+        "AAAA": []
+      },
+      "www.suzani-gulzoda.uz": {
+        "A": [],
+        "AAAA": []
+      }
+    },
+    "8.8.8.8": {
+      "suzani-gulzoda.uz": {
+        "A": [],
+        "AAAA": []
+      },
+      "www.suzani-gulzoda.uz": {
+        "A": [],
+        "AAAA": []
+      }
+    }
+  },
+  "acme_routing_checked": true,
+  "old_site_verified_200": true,
+  "runtime_environment_changed": false,
+  "gulzoda-domain-migration.timer": "active",
+  "gulzoda-domain-migration.service": "activating",
+  "nginx": "active",
+  "gulzoda-bot": "active",
+  "timer_enabled": "enabled",
+  "installed_script_sha256": "9253c4e6b3844b16e48d6d7bb1fdd52e7d76afd8b7e2f11bc29e10c3e3c10705",
+  "other_configurations_still_unchanged": true
+}

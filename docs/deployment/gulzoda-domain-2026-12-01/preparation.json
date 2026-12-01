@@ -1,0 +1,12 @@
+{
+  "prepared": true,
+  "timer_enabled": true,
+  "acme_routing_checked": true,
+  "old_site_verified_200": true,
+  "other_configurations_unchanged": true,
+  "private_backup": true,
+  "dns_check_interval_seconds": 120,
+  "deadline_hours": 72,
+  "new_url": "https://suzani-gulzoda.uz",
+  "script_sha256": "9253c4e6b3844b16e48d6d7bb1fdd52e7d76afd8b7e2f11bc29e10c3e3c10705"
+}
