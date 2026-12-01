@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-12-01T05:42:29.353260+00:00",
+  "files": {
+    "public/storefront/i18n.js": "aaa631ca559e0734dac2b1b0f9793de3a95926d936b91bc25d229b2a99cc04a0",
+    "public/build/assets/storefront-CV2Fp52D.js": "5fa6047e2a1e2da683565973e74b5c89a2c8404b4dce4c4529cd3ca1787a2350",
+    "public/build/assets/storefront-CV2Fp52D.js.gz": "c745bce2efb5afe27f830032cefe165965686c949db2a3eaa607e08e91c0b0d2",
+    "public/build/manifest.json": "b970ddd21d81f1d62d8f20d9805881cbfdd4b7254ff83fa647503ee0a64314ce"
+  },
+  "manifest_last": true,
+  "private_backup": true,
+  "database_contact_row_updated_separately": true,
+  "server_config_changed": false
+}

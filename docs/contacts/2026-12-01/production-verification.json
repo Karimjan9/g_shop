@@ -1,0 +1,317 @@
+{
+  "base": "https://new.art-mokhitobon.uz",
+  "checkedAt": "2026-12-01T05:43:21.562Z",
+  "checks": [
+    {
+      "name": "uz/320: approved contact data",
+      "passed": true
+    },
+    {
+      "name": "uz/320/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "uz/320/#aloqa: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "uz/320/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "uz/320/#sayt-footer: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "uz/320: unknown location and hours remain hidden",
+      "passed": true
+    },
+    {
+      "name": "uz/320: telephone displayed",
+      "passed": true
+    },
+    {
+      "name": "uz/320: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "uz/390: approved contact data",
+      "passed": true
+    },
+    {
+      "name": "uz/390/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "uz/390/#aloqa: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "uz/390/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "uz/390/#sayt-footer: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "uz/390: unknown location and hours remain hidden",
+      "passed": true
+    },
+    {
+      "name": "uz/390: telephone displayed",
+      "passed": true
+    },
+    {
+      "name": "uz/390: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "uz/1440: approved contact data",
+      "passed": true
+    },
+    {
+      "name": "uz/1440/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "uz/1440/#aloqa: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "uz/1440/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "uz/1440/#sayt-footer: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "uz/1440: unknown location and hours remain hidden",
+      "passed": true
+    },
+    {
+      "name": "uz/1440: telephone displayed",
+      "passed": true
+    },
+    {
+      "name": "uz/1440: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "uz: footer does not label real contacts as samples",
+      "passed": true
+    },
+    {
+      "name": "ru/320: approved contact data",
+      "passed": true
+    },
+    {
+      "name": "ru/320/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "ru/320/#aloqa: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "ru/320/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "ru/320/#sayt-footer: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "ru/320: unknown location and hours remain hidden",
+      "passed": true
+    },
+    {
+      "name": "ru/320: telephone displayed",
+      "passed": true
+    },
+    {
+      "name": "ru/320: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "ru/390: approved contact data",
+      "passed": true
+    },
+    {
+      "name": "ru/390/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "ru/390/#aloqa: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "ru/390/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "ru/390/#sayt-footer: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "ru/390: unknown location and hours remain hidden",
+      "passed": true
+    },
+    {
+      "name": "ru/390: telephone displayed",
+      "passed": true
+    },
+    {
+      "name": "ru/390: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "ru/1440: approved contact data",
+      "passed": true
+    },
+    {
+      "name": "ru/1440/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "ru/1440/#aloqa: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "ru/1440/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "ru/1440/#sayt-footer: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "ru/1440: unknown location and hours remain hidden",
+      "passed": true
+    },
+    {
+      "name": "ru/1440: telephone displayed",
+      "passed": true
+    },
+    {
+      "name": "ru/1440: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "ru: footer does not label real contacts as samples",
+      "passed": true
+    },
+    {
+      "name": "en/320: approved contact data",
+      "passed": true
+    },
+    {
+      "name": "en/320/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "en/320/#aloqa: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "en/320/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "en/320/#sayt-footer: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "en/320: unknown location and hours remain hidden",
+      "passed": true
+    },
+    {
+      "name": "en/320: telephone displayed",
+      "passed": true
+    },
+    {
+      "name": "en/320: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "en/390: approved contact data",
+      "passed": true
+    },
+    {
+      "name": "en/390/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "en/390/#aloqa: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "en/390/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "en/390/#sayt-footer: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "en/390: unknown location and hours remain hidden",
+      "passed": true
+    },
+    {
+      "name": "en/390: telephone displayed",
+      "passed": true
+    },
+    {
+      "name": "en/390: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "en/1440: approved contact data",
+      "passed": true
+    },
+    {
+      "name": "en/1440/#aloqa: live links",
+      "passed": true
+    },
+    {
+      "name": "en/1440/#aloqa: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "en/1440/#sayt-footer: live links",
+      "passed": true
+    },
+    {
+      "name": "en/1440/#sayt-footer: no demo-contact buttons",
+      "passed": true
+    },
+    {
+      "name": "en/1440: unknown location and hours remain hidden",
+      "passed": true
+    },
+    {
+      "name": "en/1440: telephone displayed",
+      "passed": true
+    },
+    {
+      "name": "en/1440: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "en: footer does not label real contacts as samples",
+      "passed": true
+    },
+    {
+      "name": "No JS errors",
+      "passed": true
+    },
+    {
+      "name": "No business POST or outbound contact message",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "blocked": [],
+  "externalContactDestinationsOpened": false
+}
