@@ -1,0 +1,73 @@
+{
+  "base": "https://new.art-mokhitobon.uz",
+  "checkedAt": "2026-12-01T05:33:13.880Z",
+  "checks": [
+    {
+      "name": "chromium: all loaded photos healthy",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "chromium: all page photos loaded after full scroll",
+      "passed": true,
+      "detail": {
+        "loading": 0
+      }
+    },
+    {
+      "name": "chromium/320: primary touch targets at least 44px",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "chromium/390: primary touch targets at least 44px",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "chromium/844: primary touch targets at least 44px",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "webkit: all loaded photos healthy",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "webkit: all page photos loaded after full scroll",
+      "passed": true,
+      "detail": {
+        "loading": 0
+      }
+    },
+    {
+      "name": "webkit/320: primary touch targets at least 44px",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "webkit/390: primary touch targets at least 44px",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "webkit/844: primary touch targets at least 44px",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "No JavaScript errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "No business requests",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "blocked": [],
+  "method": "Chrome and WebKit browser emulation, full-page image scroll and DOM touch geometry."
+}

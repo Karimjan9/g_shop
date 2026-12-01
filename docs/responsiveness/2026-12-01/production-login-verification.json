@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "name": "production login/320: no overflow and readable inputs",
+      "passed": true
+    },
+    {
+      "name": "production login/320: submit reachable",
+      "passed": true
+    },
+    {
+      "name": "production login/390: no overflow and readable inputs",
+      "passed": true
+    },
+    {
+      "name": "production login/390: submit reachable",
+      "passed": true
+    },
+    {
+      "name": "production login/768: no overflow and readable inputs",
+      "passed": true
+    },
+    {
+      "name": "production login/768: submit reachable",
+      "passed": true
+    },
+    {
+      "name": "production login/844: no overflow and readable inputs",
+      "passed": true
+    },
+    {
+      "name": "production login/844: submit reachable",
+      "passed": true
+    },
+    {
+      "name": "No final screenshot/login JS errors",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "businessRequests": 0,
+  "authenticatedProductionAdmin": false
+}

@@ -1,0 +1,2827 @@
+{
+  "checkedAt": "2026-12-01T05:27:02.391Z",
+  "base": "http://127.0.0.1:8016",
+  "checks": [
+    {
+      "name": "/login/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/login/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/login/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/login/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/login/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/login/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/login/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/login/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/create/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/create/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/create/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/create/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/create/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/create/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/create/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/create/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/products/create/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-pages/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-pages/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-pages/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-pages/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-pages/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-pages/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-pages/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-pages/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-pages/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/contact-settings/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/contact-settings/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/contact-settings/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/contact-settings/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/contact-settings/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/contact-settings/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/contact-settings/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/contact-settings/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/contact-settings/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/orders/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/orders/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/orders/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/orders/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/orders/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/orders/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/orders/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/orders/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/orders/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-orders/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-orders/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-orders/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-orders/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-orders/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-orders/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-orders/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-orders/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-orders/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/customers/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/customers/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/customers/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/customers/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/customers/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/customers/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/customers/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/customers/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/customers/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/feedback/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/feedback/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/feedback/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/feedback/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/feedback/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/feedback/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/feedback/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/feedback/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/feedback/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/categories/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/categories/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/categories/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/categories/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/categories/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/categories/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/categories/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/categories/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/categories/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/portfolio-items/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/portfolio-items/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/portfolio-items/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/portfolio-items/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/portfolio-items/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/portfolio-items/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/portfolio-items/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/portfolio-items/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/portfolio-items/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/banners/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/banners/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/banners/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/banners/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/banners/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/banners/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/banners/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/banners/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/banners/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/atelier-settings/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/atelier-settings/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/atelier-settings/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/atelier-settings/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/atelier-settings/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/atelier-settings/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/atelier-settings/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/atelier-settings/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/atelier-settings/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/gallery-settings/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/gallery-settings/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/gallery-settings/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/gallery-settings/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/gallery-settings/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/gallery-settings/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/gallery-settings/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/gallery-settings/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/gallery-settings/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-process/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-process/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-process/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-process/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-process/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-process/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-process/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-process/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-process/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-gallery/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-gallery/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-gallery/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-gallery/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-gallery/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-gallery/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-gallery/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-gallery/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/craft-gallery/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/order-steps/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/order-steps/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/order-steps/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/order-steps/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/order-steps/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/order-steps/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/order-steps/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/order-steps/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/order-steps/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-settings/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-settings/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-settings/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-settings/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-settings/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-settings/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-settings/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-settings/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/custom-settings/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/faq-settings/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/faq-settings/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/faq-settings/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/faq-settings/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/faq-settings/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/faq-settings/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/faq-settings/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/faq-settings/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/faq-settings/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/footer-settings/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/footer-settings/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/footer-settings/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/footer-settings/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/footer-settings/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/footer-settings/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/footer-settings/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/footer-settings/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/footer-settings/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/delivery-settings/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/delivery-settings/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/delivery-settings/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/delivery-settings/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/delivery-settings/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/delivery-settings/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/delivery-settings/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/delivery-settings/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/delivery-settings/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/users/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/users/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/users/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/users/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/users/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/users/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/users/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/users/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/users/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-settings/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-settings/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-settings/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-settings/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-settings/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-settings/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-settings/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-settings/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/site-settings/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/content-blocks/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/content-blocks/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/content-blocks/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/content-blocks/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/content-blocks/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/content-blocks/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/content-blocks/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/content-blocks/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/content-blocks/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/notification-logs/320: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/notification-logs/320: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/notification-logs/390: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/notification-logs/390: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/notification-logs/768: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/notification-logs/768: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/notification-logs/844: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "/admin/notification-logs/844: readable fields",
+      "passed": true
+    },
+    {
+      "name": "/admin/notification-logs/1024: no page overflow",
+      "passed": true
+    },
+    {
+      "name": "320x568: mobile menu fits",
+      "passed": true
+    },
+    {
+      "name": "320: close touch target",
+      "passed": true
+    },
+    {
+      "name": "320: mobile menu search",
+      "passed": true
+    },
+    {
+      "name": "320: Escape closes navigation",
+      "passed": true
+    },
+    {
+      "name": "390x300: mobile menu fits",
+      "passed": true
+    },
+    {
+      "name": "390: close touch target",
+      "passed": true
+    },
+    {
+      "name": "390: mobile menu search",
+      "passed": true
+    },
+    {
+      "name": "390: Escape closes navigation",
+      "passed": true
+    },
+    {
+      "name": "844x390: mobile menu fits",
+      "passed": true
+    },
+    {
+      "name": "844: close touch target",
+      "passed": true
+    },
+    {
+      "name": "844: mobile menu search",
+      "passed": true
+    },
+    {
+      "name": "844: Escape closes navigation",
+      "passed": true
+    },
+    {
+      "name": "No admin JavaScript errors",
+      "passed": true
+    }
+  ],
+  "results": [
+    {
+      "route": "/login",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/login",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/login",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/login",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/products",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/products",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/products",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [
+        {
+          "tag": "TABLE",
+          "cls": "admin-table admin-list-table",
+          "right": 899.125
+        },
+        {
+          "tag": "THEAD",
+          "cls": "",
+          "right": 899.125
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "right": 899.125
+        },
+        {
+          "tag": "TH",
+          "cls": "text-right",
+          "right": 899.125
+        },
+        {
+          "tag": "TBODY",
+          "cls": "",
+          "right": 899.125
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "right": 899.125
+        },
+        {
+          "tag": "TD",
+          "cls": "admin-actions-cell",
+          "right": 899.125
+        },
+        {
+          "tag": "DIV",
+          "cls": "admin-row-actions",
+          "right": 885.125
+        },
+        {
+          "tag": "A",
+          "cls": "admin-row-edit",
+          "right": 810.28125
+        },
+        {
+          "tag": "FORM",
+          "cls": "",
+          "right": 885.125
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "admin-row-delete",
+          "right": 885.125
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "right": 899.125
+        }
+      ],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/products",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [
+        {
+          "tag": "TABLE",
+          "cls": "admin-table admin-list-table",
+          "right": 899.125
+        },
+        {
+          "tag": "THEAD",
+          "cls": "",
+          "right": 899.125
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "right": 899.125
+        },
+        {
+          "tag": "TH",
+          "cls": "text-right",
+          "right": 899.125
+        },
+        {
+          "tag": "TBODY",
+          "cls": "",
+          "right": 899.125
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "right": 899.125
+        },
+        {
+          "tag": "TD",
+          "cls": "admin-actions-cell",
+          "right": 899.125
+        },
+        {
+          "tag": "DIV",
+          "cls": "admin-row-actions",
+          "right": 885.125
+        },
+        {
+          "tag": "FORM",
+          "cls": "",
+          "right": 885.125
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "admin-row-delete",
+          "right": 885.125
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "right": 899.125
+        },
+        {
+          "tag": "TD",
+          "cls": "admin-actions-cell",
+          "right": 899.125
+        }
+      ],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/products",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [
+        {
+          "tag": "TABLE",
+          "cls": "admin-table admin-list-table",
+          "right": 1155.125
+        },
+        {
+          "tag": "THEAD",
+          "cls": "",
+          "right": 1155.125
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "right": 1155.125
+        },
+        {
+          "tag": "TH",
+          "cls": "text-right",
+          "right": 1155.125
+        },
+        {
+          "tag": "TBODY",
+          "cls": "",
+          "right": 1155.125
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "right": 1155.125
+        },
+        {
+          "tag": "TD",
+          "cls": "admin-actions-cell",
+          "right": 1155.125
+        },
+        {
+          "tag": "DIV",
+          "cls": "admin-row-actions",
+          "right": 1141.125
+        },
+        {
+          "tag": "A",
+          "cls": "admin-row-edit",
+          "right": 1066.28125
+        },
+        {
+          "tag": "FORM",
+          "cls": "",
+          "right": 1141.125
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "admin-row-delete",
+          "right": 1141.125
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "right": 1155.125
+        }
+      ],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "search",
+          "font": "14px"
+        },
+        {
+          "name": "category_id",
+          "font": "14px"
+        },
+        {
+          "name": "stock_status",
+          "font": "14px"
+        },
+        {
+          "name": "is_active",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/products/create",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/products/create",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/products/create",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/products/create",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/products/create",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "category_id",
+          "font": "14px"
+        },
+        {
+          "name": "name",
+          "font": "14px"
+        },
+        {
+          "name": "short_description",
+          "font": "14px"
+        },
+        {
+          "name": "main_image",
+          "font": "14px"
+        },
+        {
+          "name": "gallery[]",
+          "font": "14px"
+        },
+        {
+          "name": "price",
+          "font": "14px"
+        },
+        {
+          "name": "availability_mode",
+          "font": "14px"
+        },
+        {
+          "name": "stock_quantity",
+          "font": "14px"
+        },
+        {
+          "name": "stock_status",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/site-pages",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/site-pages",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/site-pages",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/site-pages",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/site-pages",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/contact-settings",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/contact-settings",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/contact-settings",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/contact-settings",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/contact-settings",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "phone_value",
+          "font": "14px"
+        },
+        {
+          "name": "telegram_value",
+          "font": "14px"
+        },
+        {
+          "name": "telegram_url",
+          "font": "14px"
+        },
+        {
+          "name": "instagram_value",
+          "font": "14px"
+        },
+        {
+          "name": "instagram_url",
+          "font": "14px"
+        },
+        {
+          "name": "address_value",
+          "font": "14px"
+        },
+        {
+          "name": "hours_value",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/orders",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/orders",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/orders",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/orders",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/orders",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "search",
+          "font": "14px"
+        },
+        {
+          "name": "status",
+          "font": "14px"
+        },
+        {
+          "name": "shipping_status",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/custom-orders",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/custom-orders",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/custom-orders",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/custom-orders",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/custom-orders",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "search",
+          "font": "14px"
+        },
+        {
+          "name": "status",
+          "font": "14px"
+        },
+        {
+          "name": "inquiry_type",
+          "font": "14px"
+        },
+        {
+          "name": "category_slug",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/customers",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/customers",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/customers",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/customers",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/customers",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "search",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/feedback",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/feedback",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/feedback",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/feedback",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/feedback",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "search",
+          "font": "14px"
+        },
+        {
+          "name": "is_approved",
+          "font": "14px"
+        },
+        {
+          "name": "is_featured",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/categories",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/categories",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/categories",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/categories",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/categories",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "search",
+          "font": "14px"
+        },
+        {
+          "name": "is_active",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/portfolio-items",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/portfolio-items",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/portfolio-items",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/portfolio-items",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/portfolio-items",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "search",
+          "font": "14px"
+        },
+        {
+          "name": "is_active",
+          "font": "14px"
+        },
+        {
+          "name": "is_featured",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/banners",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [
+        {
+          "tag": "DIV",
+          "cls": "admin-banner-reference-crop",
+          "right": 324.15625
+        },
+        {
+          "tag": "IMG",
+          "cls": "",
+          "right": 324.15625
+        }
+      ],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/banners",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/banners",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/banners",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/banners",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "title",
+          "font": "14px"
+        },
+        {
+          "name": "content",
+          "font": "14px"
+        },
+        {
+          "name": "image",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/atelier-settings",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/atelier-settings",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/atelier-settings",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/atelier-settings",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/atelier-settings",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "title",
+          "font": "14px"
+        },
+        {
+          "name": "subtitle",
+          "font": "14px"
+        },
+        {
+          "name": "content",
+          "font": "14px"
+        },
+        {
+          "name": "image",
+          "font": "14px"
+        },
+        {
+          "name": "detail_image",
+          "font": "14px"
+        },
+        {
+          "name": "image_note",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/gallery-settings",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/gallery-settings",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/gallery-settings",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/gallery-settings",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/gallery-settings",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "title",
+          "font": "14px"
+        },
+        {
+          "name": "items[0][title]",
+          "font": "14px"
+        },
+        {
+          "name": "items[0][image]",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/craft-process",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/craft-process",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/craft-process",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/craft-process",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/craft-process",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "title",
+          "font": "14px"
+        },
+        {
+          "name": "items[0][title]",
+          "font": "14px"
+        },
+        {
+          "name": "items[0][text]",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/craft-gallery",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/craft-gallery",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/craft-gallery",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/craft-gallery",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/craft-gallery",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "title",
+          "font": "14px"
+        },
+        {
+          "name": "items[0][title]",
+          "font": "14px"
+        },
+        {
+          "name": "items[0][image]",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/order-steps",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/order-steps",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/order-steps",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/order-steps",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/order-steps",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "title",
+          "font": "14px"
+        },
+        {
+          "name": "items[0][title]",
+          "font": "14px"
+        },
+        {
+          "name": "items[0][text]",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/custom-settings",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/custom-settings",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/custom-settings",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/custom-settings",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/custom-settings",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "title",
+          "font": "14px"
+        },
+        {
+          "name": "subtitle",
+          "font": "14px"
+        },
+        {
+          "name": "content",
+          "font": "14px"
+        },
+        {
+          "name": "image",
+          "font": "14px"
+        },
+        {
+          "name": "button",
+          "font": "14px"
+        },
+        {
+          "name": "image_alt",
+          "font": "14px"
+        },
+        {
+          "name": "consultation_image",
+          "font": "14px"
+        },
+        {
+          "name": "consultation_image_alt",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/faq-settings",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/faq-settings",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/faq-settings",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/faq-settings",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/faq-settings",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "title",
+          "font": "14px"
+        },
+        {
+          "name": "items[0][question]",
+          "font": "14px"
+        },
+        {
+          "name": "items[0][answer]",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/footer-settings",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/footer-settings",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/footer-settings",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/footer-settings",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/footer-settings",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "title",
+          "font": "14px"
+        },
+        {
+          "name": "content",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/delivery-settings",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/delivery-settings",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/delivery-settings",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/delivery-settings",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/delivery-settings",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "title",
+          "font": "14px"
+        },
+        {
+          "name": "subtitle",
+          "font": "14px"
+        },
+        {
+          "name": "delivery_title_0",
+          "font": "14px"
+        },
+        {
+          "name": "delivery_text_0",
+          "font": "14px"
+        },
+        {
+          "name": "delivery_title_1",
+          "font": "14px"
+        },
+        {
+          "name": "delivery_text_1",
+          "font": "14px"
+        },
+        {
+          "name": "delivery_title_2",
+          "font": "14px"
+        },
+        {
+          "name": "delivery_text_2",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/users",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/users",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/users",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/users",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/users",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "search",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/site-settings",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/site-settings",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/site-settings",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/site-settings",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/site-settings",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "search",
+          "font": "14px"
+        },
+        {
+          "name": "group",
+          "font": "14px"
+        },
+        {
+          "name": "type",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/content-blocks",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/content-blocks",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/content-blocks",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/content-blocks",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/content-blocks",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "search",
+          "font": "14px"
+        },
+        {
+          "name": "type",
+          "font": "14px"
+        },
+        {
+          "name": "is_active",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    },
+    {
+      "route": "/admin/notification-logs",
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/notification-logs",
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/notification-logs",
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/notification-logs",
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "overflow": [],
+      "smallInputs": [],
+      "clipped": []
+    },
+    {
+      "route": "/admin/notification-logs",
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "overflow": [],
+      "smallInputs": [
+        {
+          "name": "",
+          "font": "14px"
+        },
+        {
+          "name": "search",
+          "font": "14px"
+        },
+        {
+          "name": "channel",
+          "font": "14px"
+        },
+        {
+          "name": "status",
+          "font": "14px"
+        }
+      ],
+      "clipped": []
+    }
+  ],
+  "errors": [],
+  "businessWrites": 0,
+  "method": "Read-only routes and UI controls; only authentication POST allowed."
+}

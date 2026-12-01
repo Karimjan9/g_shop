@@ -71,6 +71,7 @@ html[data-theme] body.admin-workspace {
     .admin-shell-main { display: flex; flex-direction: column; margin-left: 256px; min-width: 0; min-height: 100vh; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; }
     .admin-shell-header { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; margin: 0; padding: 12px 24px; border: 0; border-bottom: 1px solid var(--admin-border); border-radius: 0; background: var(--admin-surface) !important; border-color: var(--admin-border) !important; box-shadow: none; backdrop-filter: none; }
     .admin-header-title { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .admin-header-title > div { min-width: 0; }
     .admin-header-title h1 { font: 24px/1.2 Georgia, serif; margin: 3px 0 0; color: var(--admin-ink); overflow-wrap: anywhere; }
     .admin-breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--admin-cream-muted); }
     .admin-header-actions { display: flex; align-items: center; gap: 10px; flex: none; }
@@ -105,7 +106,7 @@ html[data-theme] body.admin-workspace {
     .admin-account-links form { margin: 0; padding-top: 4px; border-top: 1px solid var(--admin-border); }
     .admin-account-logout, .admin-account-logout svg { color: var(--admin-accent-strong); }
     .admin-account-logout:hover { background: var(--workspace-tint); }
-    .admin-main { flex: 1; width: 100%; max-width: 1298px; margin: 0 auto; padding: 22px 24px 32px; }
+    .admin-main { flex: 1; width: 100%; min-width: 0; max-width: 1298px; margin: 0 auto; padding: 22px 24px 32px; }
     .admin-page-description { color: var(--admin-cream-muted); margin-bottom: 16px; max-width: 900px; font-size: 14px; }
     .admin-workspace-footer { display: flex; justify-content: space-between; gap: 16px; padding: 12px 24px; border-top: 1px solid var(--admin-border); color: var(--admin-cream-muted); font-size: 12px; }
     .admin-skip { position: fixed; z-index: 100; top: -80px; left: 16px; background: var(--admin-accent-strong); color: var(--workspace-on-accent); padding: 12px 20px; border-radius: 8px; }
@@ -135,7 +136,7 @@ html[data-theme] body.admin-workspace {
     .admin-badge[data-status="new"], .admin-workspace-status[data-status="new"] { color: #805710; background: #fff4da; border-color: #ead9b2; }
     .admin-badge[data-status="cancelled"], .admin-workspace-status[data-status="cancelled"] { opacity: .7; }
 
-    .admin-list { display: grid; gap: 14px; }
+    .admin-list { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; gap: 14px; }
     .admin-list-heading { display: flex; align-items: center; justify-content: space-between; gap: 15px; }
     .admin-list-heading h2 { font: 22px Georgia, serif; }
     .admin-list-heading p { color: var(--admin-cream-muted); font-size: 13px; margin-top: 3px; }
@@ -421,11 +422,12 @@ html[data-theme] body.admin-workspace {
         .admin-sidebar.is-open { transform: translateX(0); }
         .workspace-menu-toggle, .workspace-menu-link { min-height: 44px; }
         .admin-mobile-backdrop { display: block; position: fixed; inset: 0; background: rgba(25, 14, 20, .4); z-index: 55; }
-        .admin-mobile-close { display: grid; place-items: center; position: absolute; top: 16px; right: 12px; width: 32px; height: 32px; font-size: 25px; color: var(--admin-cream-muted); }
+        .admin-mobile-close { display: grid; place-items: center; position: absolute; top: 10px; right: 6px; width: 44px; height: 44px; font-size: 25px; color: var(--admin-cream-muted); }
         .admin-workspace-brand { padding-right: 30px; }
         .admin-menu-toggle { display: grid; place-items: center; width: 40px; height: 40px; margin-left: -9px; flex: none; border: 1px solid var(--admin-border); border-radius: 8px; }
         .admin-menu-toggle svg { width: 20px; height: 20px; }
         .admin-shell-main { margin-left: 0; }
+        .admin-navigation-search input, .admin-input, .admin-select, .admin-textarea, .admin-file-input { font-size: 16px; }
     }
 }
 @media (max-width: 639px) {

@@ -1,0 +1,1870 @@
+{
+  "engine": "chromium",
+  "base": "http://127.0.0.1:8016",
+  "checkedAt": "2026-12-01T05:25:53.360Z",
+  "checks": [
+    {
+      "name": "uz/320x568: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/320x568: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/320x568: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/320x568: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "uz/320x568: menu fits screen height",
+      "passed": true
+    },
+    {
+      "name": "uz/320x568: last menu link reachable",
+      "passed": true
+    },
+    {
+      "name": "uz/320x568: Escape closes menu and restores focus",
+      "passed": true
+    },
+    {
+      "name": "uz/320x568: menu link closes menu",
+      "passed": true
+    },
+    {
+      "name": "uz/320x568: product dialog fits and close is reachable",
+      "passed": true,
+      "detail": {
+        "client": 298,
+        "scroll": 298,
+        "height": 532,
+        "scrollHeight": 1914,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 26.046875,
+          "bottom": 70.046875
+        },
+        "bounds": {
+          "top": 17.046875,
+          "bottom": 550.953125
+        }
+      }
+    },
+    {
+      "name": "uz/320x568: whole product photo fits image area",
+      "passed": true
+    },
+    {
+      "name": "uz/320x568: close remains reachable after dialog scroll",
+      "passed": true,
+      "detail": {
+        "client": 298,
+        "scroll": 298,
+        "height": 532,
+        "scrollHeight": 1914,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 26.046875,
+          "bottom": 70.046875
+        },
+        "bounds": {
+          "top": 17.046875,
+          "bottom": 550.953125
+        }
+      }
+    },
+    {
+      "name": "uz/360x640: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/360x640: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/360x640: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/360x640: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "uz/375x667: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/375x667: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/375x667: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/375x667: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "uz/390x844: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/390x844: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/390x844: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/390x844: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "uz/390x844: menu fits screen height",
+      "passed": true
+    },
+    {
+      "name": "uz/390x844: last menu link reachable",
+      "passed": true
+    },
+    {
+      "name": "uz/390x844: Escape closes menu and restores focus",
+      "passed": true
+    },
+    {
+      "name": "uz/390x844: menu link closes menu",
+      "passed": true
+    },
+    {
+      "name": "uz/390x844: product dialog fits and close is reachable",
+      "passed": true,
+      "detail": {
+        "client": 368,
+        "scroll": 368,
+        "height": 791,
+        "scrollHeight": 1798,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 34.3125,
+          "bottom": 78.3125
+        },
+        "bounds": {
+          "top": 25.3125,
+          "bottom": 818.671875
+        }
+      }
+    },
+    {
+      "name": "uz/390x844: whole product photo fits image area",
+      "passed": true
+    },
+    {
+      "name": "uz/390x844: close remains reachable after dialog scroll",
+      "passed": true,
+      "detail": {
+        "client": 368,
+        "scroll": 368,
+        "height": 791,
+        "scrollHeight": 1798,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 34.3125,
+          "bottom": 78.3125
+        },
+        "bounds": {
+          "top": 25.3125,
+          "bottom": 818.671875
+        }
+      }
+    },
+    {
+      "name": "uz/414x896: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/414x896: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/414x896: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/414x896: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "uz/600x800: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/600x800: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/600x800: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/600x800: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "uz/768x1024: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/768x1024: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/768x1024: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/800x600: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/800x600: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/800x600: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/810x1080: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/810x1080: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/810x1080: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/844x390: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/844x390: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/844x390: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/844x390: menu fits screen height",
+      "passed": true
+    },
+    {
+      "name": "uz/844x390: last menu link reachable",
+      "passed": true
+    },
+    {
+      "name": "uz/844x390: Escape closes menu and restores focus",
+      "passed": true
+    },
+    {
+      "name": "uz/844x390: menu link closes menu",
+      "passed": true
+    },
+    {
+      "name": "uz/844x390: product dialog fits and close is reachable",
+      "passed": true,
+      "detail": {
+        "client": 802,
+        "scroll": 802,
+        "height": 349,
+        "scrollHeight": 1520,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 28.5,
+          "bottom": 72.5
+        },
+        "bounds": {
+          "top": 19.5,
+          "bottom": 370.5
+        }
+      }
+    },
+    {
+      "name": "uz/844x390: whole product photo fits image area",
+      "passed": true
+    },
+    {
+      "name": "uz/844x390: close remains reachable after dialog scroll",
+      "passed": true,
+      "detail": {
+        "client": 802,
+        "scroll": 802,
+        "height": 349,
+        "scrollHeight": 1520,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 28.5,
+          "bottom": 72.5
+        },
+        "bounds": {
+          "top": 19.5,
+          "bottom": 370.5
+        }
+      }
+    },
+    {
+      "name": "uz/900x600: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/900x600: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/900x600: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/1023x768: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/1023x768: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/1023x768: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/1024x768: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/1024x768: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/1280x900: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/1280x900: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/1440x900: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/1440x900: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz: rotating to desktop closes mobile navigation",
+      "passed": true
+    },
+    {
+      "name": "uz: language picker closes navigation",
+      "passed": true
+    },
+    {
+      "name": "uz: expanded mobile filters fit",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz: minimum-price filter works",
+      "passed": true
+    },
+    {
+      "name": "uz: custom-order fields fit",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz: consultation fields remain usable",
+      "passed": true
+    },
+    {
+      "name": "uz: catalogue search",
+      "passed": true
+    },
+    {
+      "name": "uz: favourites filter",
+      "passed": true
+    },
+    {
+      "name": "uz: variant added to local cart",
+      "passed": true
+    },
+    {
+      "name": "uz/320: full cart: checkout summary fits",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/320: full cart: drawer fits",
+      "passed": true,
+      "detail": {
+        "client": 280,
+        "scroll": 280,
+        "height": 566,
+        "scrollHeight": 2978,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 568
+        }
+      }
+    },
+    {
+      "name": "uz/320: full cart: scrolled close reachable",
+      "passed": true,
+      "detail": {
+        "client": 280,
+        "scroll": 280,
+        "height": 566,
+        "scrollHeight": 2978,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 568
+        }
+      }
+    },
+    {
+      "name": "uz/390: full cart: checkout summary fits",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/390: full cart: drawer fits",
+      "passed": true,
+      "detail": {
+        "client": 350,
+        "scroll": 350,
+        "height": 842,
+        "scrollHeight": 2894,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 844
+        }
+      }
+    },
+    {
+      "name": "uz/390: full cart: scrolled close reachable",
+      "passed": true,
+      "detail": {
+        "client": 350,
+        "scroll": 350,
+        "height": 842,
+        "scrollHeight": 2894,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 844
+        }
+      }
+    },
+    {
+      "name": "uz/844: full cart: checkout summary fits",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "uz/844: full cart: drawer fits",
+      "passed": true,
+      "detail": {
+        "client": 498,
+        "scroll": 498,
+        "height": 388,
+        "scrollHeight": 2322,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 390
+        }
+      }
+    },
+    {
+      "name": "uz/844: full cart: scrolled close reachable",
+      "passed": true,
+      "detail": {
+        "client": 498,
+        "scroll": 498,
+        "height": 388,
+        "scrollHeight": 2322,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 390
+        }
+      }
+    },
+    {
+      "name": "uz: submit reachable in reduced keyboard-height viewport",
+      "passed": true
+    },
+    {
+      "name": "uz: gallery photo opens",
+      "passed": true
+    },
+    {
+      "name": "uz: photo credits close remains reachable",
+      "passed": true,
+      "detail": {
+        "client": 364,
+        "scroll": 364,
+        "height": 774,
+        "scrollHeight": 2457,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 42.765625,
+          "bottom": 86.765625
+        },
+        "bounds": {
+          "top": 33.765625,
+          "bottom": 810.234375
+        }
+      }
+    },
+    {
+      "name": "ru/320x568: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/320x568: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/320x568: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/320x568: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "ru/320x568: menu fits screen height",
+      "passed": true
+    },
+    {
+      "name": "ru/320x568: last menu link reachable",
+      "passed": true
+    },
+    {
+      "name": "ru/320x568: Escape closes menu and restores focus",
+      "passed": true
+    },
+    {
+      "name": "ru/320x568: menu link closes menu",
+      "passed": true
+    },
+    {
+      "name": "ru/320x568: product dialog fits and close is reachable",
+      "passed": true,
+      "detail": {
+        "client": 298,
+        "scroll": 298,
+        "height": 532,
+        "scrollHeight": 1937,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 26.046875,
+          "bottom": 70.046875
+        },
+        "bounds": {
+          "top": 17.046875,
+          "bottom": 550.953125
+        }
+      }
+    },
+    {
+      "name": "ru/320x568: whole product photo fits image area",
+      "passed": true
+    },
+    {
+      "name": "ru/320x568: close remains reachable after dialog scroll",
+      "passed": true,
+      "detail": {
+        "client": 298,
+        "scroll": 298,
+        "height": 532,
+        "scrollHeight": 1937,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 26.046875,
+          "bottom": 70.046875
+        },
+        "bounds": {
+          "top": 17.046875,
+          "bottom": 550.953125
+        }
+      }
+    },
+    {
+      "name": "ru/360x640: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/360x640: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/360x640: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/360x640: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "ru/375x667: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/375x667: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/375x667: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/375x667: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "ru/390x844: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/390x844: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/390x844: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/390x844: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "ru/390x844: menu fits screen height",
+      "passed": true
+    },
+    {
+      "name": "ru/390x844: last menu link reachable",
+      "passed": true
+    },
+    {
+      "name": "ru/390x844: Escape closes menu and restores focus",
+      "passed": true
+    },
+    {
+      "name": "ru/390x844: menu link closes menu",
+      "passed": true
+    },
+    {
+      "name": "ru/390x844: product dialog fits and close is reachable",
+      "passed": true,
+      "detail": {
+        "client": 368,
+        "scroll": 368,
+        "height": 791,
+        "scrollHeight": 1950,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 34.3125,
+          "bottom": 78.3125
+        },
+        "bounds": {
+          "top": 25.3125,
+          "bottom": 818.671875
+        }
+      }
+    },
+    {
+      "name": "ru/390x844: whole product photo fits image area",
+      "passed": true
+    },
+    {
+      "name": "ru/390x844: close remains reachable after dialog scroll",
+      "passed": true,
+      "detail": {
+        "client": 368,
+        "scroll": 368,
+        "height": 791,
+        "scrollHeight": 1950,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 34.3125,
+          "bottom": 78.3125
+        },
+        "bounds": {
+          "top": 25.3125,
+          "bottom": 818.671875
+        }
+      }
+    },
+    {
+      "name": "ru/414x896: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/414x896: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/414x896: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/414x896: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "ru/600x800: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/600x800: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/600x800: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/600x800: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "ru/768x1024: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/768x1024: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/768x1024: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/800x600: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/800x600: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/800x600: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/810x1080: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/810x1080: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/810x1080: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/844x390: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/844x390: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/844x390: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/844x390: menu fits screen height",
+      "passed": true
+    },
+    {
+      "name": "ru/844x390: last menu link reachable",
+      "passed": true
+    },
+    {
+      "name": "ru/844x390: Escape closes menu and restores focus",
+      "passed": true
+    },
+    {
+      "name": "ru/844x390: menu link closes menu",
+      "passed": true
+    },
+    {
+      "name": "ru/844x390: product dialog fits and close is reachable",
+      "passed": true,
+      "detail": {
+        "client": 802,
+        "scroll": 802,
+        "height": 349,
+        "scrollHeight": 1541,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 28.5,
+          "bottom": 72.5
+        },
+        "bounds": {
+          "top": 19.5,
+          "bottom": 370.5
+        }
+      }
+    },
+    {
+      "name": "ru/844x390: whole product photo fits image area",
+      "passed": true
+    },
+    {
+      "name": "ru/844x390: close remains reachable after dialog scroll",
+      "passed": true,
+      "detail": {
+        "client": 802,
+        "scroll": 802,
+        "height": 349,
+        "scrollHeight": 1541,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 28.5,
+          "bottom": 72.5
+        },
+        "bounds": {
+          "top": 19.5,
+          "bottom": 370.5
+        }
+      }
+    },
+    {
+      "name": "ru/900x600: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/900x600: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/900x600: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/1023x768: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/1023x768: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/1023x768: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/1024x768: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/1024x768: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/1280x900: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/1280x900: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/1440x900: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/1440x900: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru: rotating to desktop closes mobile navigation",
+      "passed": true
+    },
+    {
+      "name": "ru: language picker closes navigation",
+      "passed": true
+    },
+    {
+      "name": "ru: expanded mobile filters fit",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru: minimum-price filter works",
+      "passed": true
+    },
+    {
+      "name": "ru: custom-order fields fit",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru: consultation fields remain usable",
+      "passed": true
+    },
+    {
+      "name": "ru: catalogue search",
+      "passed": true
+    },
+    {
+      "name": "ru: favourites filter",
+      "passed": true
+    },
+    {
+      "name": "ru: variant added to local cart",
+      "passed": true
+    },
+    {
+      "name": "ru/320: full cart: checkout summary fits",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/320: full cart: drawer fits",
+      "passed": true,
+      "detail": {
+        "client": 280,
+        "scroll": 280,
+        "height": 566,
+        "scrollHeight": 3021,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 568
+        }
+      }
+    },
+    {
+      "name": "ru/320: full cart: scrolled close reachable",
+      "passed": true,
+      "detail": {
+        "client": 280,
+        "scroll": 280,
+        "height": 566,
+        "scrollHeight": 3021,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 568
+        }
+      }
+    },
+    {
+      "name": "ru/390: full cart: checkout summary fits",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/390: full cart: drawer fits",
+      "passed": true,
+      "detail": {
+        "client": 350,
+        "scroll": 350,
+        "height": 842,
+        "scrollHeight": 2926,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 844
+        }
+      }
+    },
+    {
+      "name": "ru/390: full cart: scrolled close reachable",
+      "passed": true,
+      "detail": {
+        "client": 350,
+        "scroll": 350,
+        "height": 842,
+        "scrollHeight": 2926,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 844
+        }
+      }
+    },
+    {
+      "name": "ru/844: full cart: checkout summary fits",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ru/844: full cart: drawer fits",
+      "passed": true,
+      "detail": {
+        "client": 498,
+        "scroll": 498,
+        "height": 388,
+        "scrollHeight": 2396,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 390
+        }
+      }
+    },
+    {
+      "name": "ru/844: full cart: scrolled close reachable",
+      "passed": true,
+      "detail": {
+        "client": 498,
+        "scroll": 498,
+        "height": 388,
+        "scrollHeight": 2396,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 390
+        }
+      }
+    },
+    {
+      "name": "ru: submit reachable in reduced keyboard-height viewport",
+      "passed": true
+    },
+    {
+      "name": "ru: gallery photo opens",
+      "passed": true
+    },
+    {
+      "name": "ru: photo credits close remains reachable",
+      "passed": true,
+      "detail": {
+        "client": 364,
+        "scroll": 364,
+        "height": 774,
+        "scrollHeight": 2481,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 42.765625,
+          "bottom": 86.765625
+        },
+        "bounds": {
+          "top": 33.765625,
+          "bottom": 810.234375
+        }
+      }
+    },
+    {
+      "name": "en/320x568: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/320x568: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/320x568: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/320x568: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "en/320x568: menu fits screen height",
+      "passed": true
+    },
+    {
+      "name": "en/320x568: last menu link reachable",
+      "passed": true
+    },
+    {
+      "name": "en/320x568: Escape closes menu and restores focus",
+      "passed": true
+    },
+    {
+      "name": "en/320x568: menu link closes menu",
+      "passed": true
+    },
+    {
+      "name": "en/320x568: product dialog fits and close is reachable",
+      "passed": true,
+      "detail": {
+        "client": 298,
+        "scroll": 298,
+        "height": 532,
+        "scrollHeight": 1918,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 26.046875,
+          "bottom": 70.046875
+        },
+        "bounds": {
+          "top": 17.046875,
+          "bottom": 550.953125
+        }
+      }
+    },
+    {
+      "name": "en/320x568: whole product photo fits image area",
+      "passed": true
+    },
+    {
+      "name": "en/320x568: close remains reachable after dialog scroll",
+      "passed": true,
+      "detail": {
+        "client": 298,
+        "scroll": 298,
+        "height": 532,
+        "scrollHeight": 1918,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 26.046875,
+          "bottom": 70.046875
+        },
+        "bounds": {
+          "top": 17.046875,
+          "bottom": 550.953125
+        }
+      }
+    },
+    {
+      "name": "en/360x640: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/360x640: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/360x640: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/360x640: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "en/375x667: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/375x667: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/375x667: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/375x667: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "en/390x844: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/390x844: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/390x844: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/390x844: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "en/390x844: menu fits screen height",
+      "passed": true
+    },
+    {
+      "name": "en/390x844: last menu link reachable",
+      "passed": true
+    },
+    {
+      "name": "en/390x844: Escape closes menu and restores focus",
+      "passed": true
+    },
+    {
+      "name": "en/390x844: menu link closes menu",
+      "passed": true
+    },
+    {
+      "name": "en/390x844: product dialog fits and close is reachable",
+      "passed": true,
+      "detail": {
+        "client": 368,
+        "scroll": 368,
+        "height": 791,
+        "scrollHeight": 1854,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 34.3125,
+          "bottom": 78.3125
+        },
+        "bounds": {
+          "top": 25.3125,
+          "bottom": 818.671875
+        }
+      }
+    },
+    {
+      "name": "en/390x844: whole product photo fits image area",
+      "passed": true
+    },
+    {
+      "name": "en/390x844: close remains reachable after dialog scroll",
+      "passed": true,
+      "detail": {
+        "client": 368,
+        "scroll": 368,
+        "height": 791,
+        "scrollHeight": 1854,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 34.3125,
+          "bottom": 78.3125
+        },
+        "bounds": {
+          "top": 25.3125,
+          "bottom": 818.671875
+        }
+      }
+    },
+    {
+      "name": "en/414x896: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/414x896: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/414x896: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/414x896: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "en/600x800: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/600x800: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/600x800: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/600x800: every category and review on screen",
+      "passed": true
+    },
+    {
+      "name": "en/768x1024: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/768x1024: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/768x1024: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/800x600: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/800x600: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/800x600: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/810x1080: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/810x1080: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/810x1080: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/844x390: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/844x390: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/844x390: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/844x390: menu fits screen height",
+      "passed": true
+    },
+    {
+      "name": "en/844x390: last menu link reachable",
+      "passed": true
+    },
+    {
+      "name": "en/844x390: Escape closes menu and restores focus",
+      "passed": true
+    },
+    {
+      "name": "en/844x390: menu link closes menu",
+      "passed": true
+    },
+    {
+      "name": "en/844x390: product dialog fits and close is reachable",
+      "passed": true,
+      "detail": {
+        "client": 802,
+        "scroll": 802,
+        "height": 349,
+        "scrollHeight": 1541,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 28.5,
+          "bottom": 72.5
+        },
+        "bounds": {
+          "top": 19.5,
+          "bottom": 370.5
+        }
+      }
+    },
+    {
+      "name": "en/844x390: whole product photo fits image area",
+      "passed": true
+    },
+    {
+      "name": "en/844x390: close remains reachable after dialog scroll",
+      "passed": true,
+      "detail": {
+        "client": 802,
+        "scroll": 802,
+        "height": 349,
+        "scrollHeight": 1541,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 28.5,
+          "bottom": 72.5
+        },
+        "bounds": {
+          "top": 19.5,
+          "bottom": 370.5
+        }
+      }
+    },
+    {
+      "name": "en/900x600: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/900x600: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/900x600: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/1023x768: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/1023x768: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/1023x768: readable form fields",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/1024x768: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/1024x768: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/1280x900: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/1280x900: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/1440x900: all seven groups and five categories present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/1440x900: content fits viewport without horizontal clipping",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en: rotating to desktop closes mobile navigation",
+      "passed": true
+    },
+    {
+      "name": "en: language picker closes navigation",
+      "passed": true
+    },
+    {
+      "name": "en: expanded mobile filters fit",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en: minimum-price filter works",
+      "passed": true
+    },
+    {
+      "name": "en: custom-order fields fit",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en: consultation fields remain usable",
+      "passed": true
+    },
+    {
+      "name": "en: catalogue search",
+      "passed": true
+    },
+    {
+      "name": "en: favourites filter",
+      "passed": true
+    },
+    {
+      "name": "en: variant added to local cart",
+      "passed": true
+    },
+    {
+      "name": "en/320: full cart: checkout summary fits",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/320: full cart: drawer fits",
+      "passed": true,
+      "detail": {
+        "client": 280,
+        "scroll": 280,
+        "height": 566,
+        "scrollHeight": 2991,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 568
+        }
+      }
+    },
+    {
+      "name": "en/320: full cart: scrolled close reachable",
+      "passed": true,
+      "detail": {
+        "client": 280,
+        "scroll": 280,
+        "height": 566,
+        "scrollHeight": 2991,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 568
+        }
+      }
+    },
+    {
+      "name": "en/390: full cart: checkout summary fits",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/390: full cart: drawer fits",
+      "passed": true,
+      "detail": {
+        "client": 350,
+        "scroll": 350,
+        "height": 842,
+        "scrollHeight": 2894,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 844
+        }
+      }
+    },
+    {
+      "name": "en/390: full cart: scrolled close reachable",
+      "passed": true,
+      "detail": {
+        "client": 350,
+        "scroll": 350,
+        "height": 842,
+        "scrollHeight": 2894,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 844
+        }
+      }
+    },
+    {
+      "name": "en/844: full cart: checkout summary fits",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "en/844: full cart: drawer fits",
+      "passed": true,
+      "detail": {
+        "client": 498,
+        "scroll": 498,
+        "height": 388,
+        "scrollHeight": 2347,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 390
+        }
+      }
+    },
+    {
+      "name": "en/844: full cart: scrolled close reachable",
+      "passed": true,
+      "detail": {
+        "client": 498,
+        "scroll": 498,
+        "height": 388,
+        "scrollHeight": 2347,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 9,
+          "bottom": 53
+        },
+        "bounds": {
+          "top": 0,
+          "bottom": 390
+        }
+      }
+    },
+    {
+      "name": "en: submit reachable in reduced keyboard-height viewport",
+      "passed": true
+    },
+    {
+      "name": "en: gallery photo opens",
+      "passed": true
+    },
+    {
+      "name": "en: photo credits close remains reachable",
+      "passed": true,
+      "detail": {
+        "client": 364,
+        "scroll": 364,
+        "height": 774,
+        "scrollHeight": 2457,
+        "closeReachable": true,
+        "closeHit": true,
+        "close": {
+          "top": 42.765625,
+          "bottom": 86.765625
+        },
+        "bounds": {
+          "top": 33.765625,
+          "bottom": 810.234375
+        }
+      }
+    },
+    {
+      "name": "No JavaScript errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "No failed local assets",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "No business POST sent",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "businessRequests": []
+}

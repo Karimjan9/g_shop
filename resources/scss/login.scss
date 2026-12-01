@@ -75,5 +75,9 @@ body.admin-login-page {
         .admin-login-form-area h2 { font-size: 27px; }
         .admin-login-panel-top { gap: 8px; }
     }
+    @media (max-width: 1023px) {
+        .admin-login-input { font-size: 16px; }
+        .admin-login-theme-toggle, .admin-login-remember, .admin-login-home-link { min-height: 44px; }
+    }
     @media (prefers-reduced-motion: reduce) { .admin-login-submit { transition: none; } }
 }

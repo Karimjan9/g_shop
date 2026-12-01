@@ -5,6 +5,7 @@ import '../../public/storefront/footer-variants.css';
 import '../../public/storefront/side-ornaments.css';
 import '../../public/storefront/nav-concepts.css';
 import '../../public/storefront/icon-concepts.css';
+import '../../public/storefront/responsive-layout.css';
 
 import '../../public/storefront/gulzoda.js';
 import '../../public/storefront/side-ornaments-preview.js';

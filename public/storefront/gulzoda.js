@@ -123,7 +123,7 @@ function contactLink(kind, label, symbol, renderContent) {
 const contacts = () => `<section class="section contact-section" id="aloqa"><div class="wrap">${heading(t('contactTitle'))}<div class="contact-strip">${brand()}<strong>Gulzoda ${t('atelier').toLowerCase()}</strong><div>${contact.telegram ? contactLink('telegram','Telegram','chat') : ''}${contact.instagram ? contactLink('instagram','Instagram','camera') : ''}${contact.phone ? contactLink('phone',t('call'),'phone') : ''}${contact.map ? `<a class="button outline" href="#xarita">${icon('pin')}${t('map')}</a>` : ''}</div></div>${contact.demo ? `<p class="test-caption">${t('sampleContact')}</p>` : ''}<div class="contact-map-grid${contact.map ? '' : ' without-map'}"><div class="visit-card"><p class="eyebrow">GULZODA</p><h3>${t('contactHeading')}</h3><p>${t('contactText')}</p>${contact.address ? `<div class="visit-detail">${icon('pin')}<div><strong>${t('address')}</strong><span>${esc(contact.address)}</span></div></div>` : ''}${contact.phone || contact.hours ? `<div class="visit-detail">${icon('phone')}<div><strong>${esc(contact.phone)}</strong><span>${esc(contact.hours)}</span></div></div>` : ''}<button class="button" data-consult>${t('consultation')}</button></div>${contact.map ? `<div class="map-panel" id="xarita"><iframe title="${esc(t('map') + ': ' + contact.address)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="${esc(external(contact.map.embed_url))}"></iframe><div class="map-caption"><span>${contact.demo ? t('sampleMap') : esc(contact.address)}</span><a href="${esc(external(contact.map.url))}" target="_blank" rel="noopener noreferrer">${t('openMap')} &#8599;</a></div></div>` : ''}</div></div></section>`;
 const delivery = () => deliverySection({t,icon,esc,content,visible});
 const footer = () => (footerVariant ? footerPreviewTools({variant:footerVariant,locale:data.locale}) : '') + footerConcept({variant:footerVariant || 'meros',locale:data.locale,t,esc,icon,brand,categories,content,contact,contactLink,visible,flags:data.flags});
-const closeButton = id => `<button class="icon-btn dialog-close" data-close="${id}" aria-label="${t('close')}">${icon('close')}</button>`;
+const closeButton = id => `<div class="dialog-controls"><button class="icon-btn dialog-close" data-close="${id}" aria-label="${t('close')}">${icon('close')}</button></div>`;
 const photoCreditItem = credit => {
  const sourceURL = external(credit.sourceURL), licenseURL = external(credit.licenseURL);
  const title = sourceURL ? `<a href="${esc(sourceURL)}" target="_blank" rel="noopener noreferrer">${esc(credit.title)}</a>` : esc(credit.title);
@@ -131,7 +131,7 @@ const photoCreditItem = credit => {
  const license = licenseURL ? `<a href="${esc(licenseURL)}" target="_blank" rel="noopener noreferrer">${esc(credit.license)}</a>` : esc(credit.license);
  return `<li>${title}<br><span>${attribution}</span>${license ? ` · ${license}` : ''}</li>`;
 };
-const dialogs = () => `<dialog class="dialog" id="product-dialog" aria-label="${t('details')}"><div class="product-dialog-controls">${closeButton('product-dialog')}</div><div id="product-detail"></div></dialog><dialog class="dialog drawer" id="cart-dialog" aria-labelledby="cart-title">${closeButton('cart-dialog')}<h2 id="cart-title">${t('cart')}</h2><div data-cart-list></div><div class="cart-total"><span>${t('total')}</span><strong data-cart-total></strong></div>${button(t('checkout'),'data-order-jump')}<p class="filter-note">${t('orderNotice')}</p></dialog><dialog class="dialog lightbox" id="lightbox" aria-label="${t('photo')}">${closeButton('lightbox')}<figure><img id="lightbox-image" alt=""><figcaption id="lightbox-caption"></figcaption></figure></dialog><dialog class="dialog source-dialog" id="sources-dialog" aria-labelledby="sources-title">${closeButton('sources-dialog')}<h2 id="sources-title">${t('sources')}</h2><p>${t('imageCredits')}</p><ul>${photoCredits.map(photoCreditItem).join('')}</ul><p><a href="/design/gulzoda/assets/sources.json" target="_blank" rel="noopener noreferrer">${t('sourceManifest')}</a></p></dialog><dialog class="dialog source-dialog" id="contact-demo-dialog" aria-labelledby="contact-demo-title">${closeButton('contact-demo-dialog')}<h2 id="contact-demo-title">${t('demoContactTitle')}</h2><div class="demo-contact-list"><p><strong>${t('phone')}</strong><span>${esc(contact.phone)}</span></p><p><strong>Telegram</strong><span>${esc(contact.telegram)}</span></p><p><strong>Instagram</strong><span>${esc(contact.instagram)}</span></p></div><p>${t('demoContactText')}</p>${button(t('consultation'),'data-consult')}</dialog><div class="toast" id="toast" hidden role="status" aria-live="polite"></div>`;
+const dialogs = () => `<dialog class="dialog" id="product-dialog" aria-label="${t('details')}">${closeButton('product-dialog')}<div id="product-detail"></div></dialog><dialog class="dialog drawer" id="cart-dialog" aria-labelledby="cart-title">${closeButton('cart-dialog')}<h2 id="cart-title">${t('cart')}</h2><div data-cart-list></div><div class="cart-total"><span>${t('total')}</span><strong data-cart-total></strong></div>${button(t('checkout'),'data-order-jump')}<p class="filter-note">${t('orderNotice')}</p></dialog><dialog class="dialog lightbox" id="lightbox" aria-label="${t('photo')}">${closeButton('lightbox')}<figure><img id="lightbox-image" alt=""><figcaption id="lightbox-caption"></figcaption></figure></dialog><dialog class="dialog source-dialog" id="sources-dialog" aria-labelledby="sources-title">${closeButton('sources-dialog')}<h2 id="sources-title">${t('sources')}</h2><p>${t('imageCredits')}</p><ul>${photoCredits.map(photoCreditItem).join('')}</ul><p><a href="/design/gulzoda/assets/sources.json" target="_blank" rel="noopener noreferrer">${t('sourceManifest')}</a></p></dialog><dialog class="dialog source-dialog" id="contact-demo-dialog" aria-labelledby="contact-demo-title">${closeButton('contact-demo-dialog')}<h2 id="contact-demo-title">${t('demoContactTitle')}</h2><div class="demo-contact-list"><p><strong>${t('phone')}</strong><span>${esc(contact.phone)}</span></p><p><strong>Telegram</strong><span>${esc(contact.telegram)}</span></p><p><strong>Instagram</strong><span>${esc(contact.instagram)}</span></p></div><p>${t('demoContactText')}</p>${button(t('consultation'),'data-consult')}</dialog><div class="toast" id="toast" hidden role="status" aria-live="polite"></div>`;
 const visible = key => data.visibility?.[key] !== false;
 const section = (key, render) => visible(key) ? render() : '';
 const group = (id, html) => `<div class="page-group" data-page-group="${id}">${html}</div>`;
@@ -141,6 +141,25 @@ let toastTimer;
 function toast(message) { const el = $('#toast'); el.textContent = message; el.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => el.hidden = true, 3200); }
 function showDialog(id) { const el = $('#' + id); if (!el.open) el.showModal(); }
 function closeDialog(id) { $('#' + id)?.close(); }
+function setMobileMenu(open, restoreFocus = false) {
+ const menu = $('#mobile-nav'), trigger = $('[data-menu]');
+ trigger.setAttribute('aria-expanded',String(open));
+ menu.classList.toggle('open',open);
+ menu.inert = !open;
+ if (open) $('#language-picker').open = false;
+ if (!open && restoreFocus) trigger.focus({preventScroll:true});
+}
+function measureHeader() {
+ // Exclude the expanded menu so it cannot change its own available height.
+ const header = $('.site-header');
+ const height = $('.header-inner').getBoundingClientRect().height + parseFloat(getComputedStyle(header).borderBottomWidth);
+ document.documentElement.style.setProperty('--storefront-header-height',`${Math.ceil(height)}px`);
+}
+measureHeader();
+new ResizeObserver(measureHeader).observe($('.header-inner'));
+const desktopNavigation = matchMedia('(min-width: 1024px)');
+desktopNavigation.addEventListener('change',() => setMobileMenu(false));
+setMobileMenu(false);
 function scrollTo(id) { $('#' + id)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block:'start'}); }
 function openCraftProcess(animate = true) {
  const target = document.getElementById('kashta-jarayoni');
@@ -412,6 +431,8 @@ function receiptText() {
 }
 document.addEventListener('click',async event => {
  const el = event.target.closest('button,a'); if (!el) return;
+ // Close before anchor navigation measures the sticky header or scrolls the page.
+ if (el.closest('#mobile-nav') && el.matches('a')) setMobileMenu(false);
  if (el.dataset.filterCategory) {event.preventDefault();state.category = el.dataset.filterCategory;state.onlySaved = false;updateCatalog();scrollTo('katalog');}
  else if (el.matches('a[href="#kashta-jarayoni"]')) {if (openCraftProcess()) event.preventDefault();}
  else if (el.hasAttribute('data-product')) {const key = el.closest('[data-cart-row]')?.dataset.cartRow;productDetail(el.dataset.product,key ? state.cart.find(row => cartKey(row) === key) : null);}
@@ -438,10 +459,20 @@ document.addEventListener('click',async event => {
  else if (el.hasAttribute('data-consult')) chooseOrder('consultation');
  else if (el.hasAttribute('data-demo-contact')) showDialog('contact-demo-dialog');
  else if (el.hasAttribute('data-open-sources')) showDialog('sources-dialog');
- else if (el.hasAttribute('data-menu')) { const open = el.getAttribute('aria-expanded') !== 'true';el.setAttribute('aria-expanded',String(open));$('#mobile-nav').classList.toggle('open',open); }
+ else if (el.hasAttribute('data-menu')) setMobileMenu(el.getAttribute('aria-expanded') !== 'true');
  else if (el.hasAttribute('data-download-receipt') && state.receipt) {const href = URL.createObjectURL(new Blob(['\uFEFF'+receiptText()],{type:'text/plain;charset=utf-8'})); const a = document.createElement('a');a.href = href;a.download = state.receipt.number+'.txt';a.click();setTimeout(() => URL.revokeObjectURL(href),1000);}
  else if (el.hasAttribute('data-copy-receipt')) {try {await navigator.clipboard.writeText(receiptText());toast(t('copied'));} catch {toast(t('copyFailed'));}}
- if (el.closest('#mobile-nav') && el.matches('a')) {$('#mobile-nav').classList.remove('open');$('[data-menu]').setAttribute('aria-expanded','false');}
+});
+document.addEventListener('pointerdown',event => {
+ if (!event.target.closest('#mobile-nav,[data-menu]')) setMobileMenu(false);
+});
+document.addEventListener('focusin',event => {
+ if (!event.target.closest('#mobile-nav,[data-menu]')) setMobileMenu(false);
+});
+document.addEventListener('keydown',event => {
+ if (event.key === 'Escape' && $('[data-menu]').getAttribute('aria-expanded') === 'true' && !$('dialog[open]')) {
+  event.preventDefault();setMobileMenu(false,true);
+ }
 });
 $$('dialog').forEach(dialog => dialog.addEventListener('click',event => {if (event.target === dialog) {const r = dialog.getBoundingClientRect();if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();}}));
 document.addEventListener('keydown',event => {if ($('#product-dialog').open && !$('#lightbox').open && !event.target.matches('input,textarea,select')) {if (event.key === 'ArrowRight') changePhoto(state.photo+1);if (event.key === 'ArrowLeft') changePhoto(state.photo-1);}});
@@ -460,8 +491,7 @@ const languageTrigger = $('.language-trigger',languageMenu);
 const languageLinks = $$('.language-option',languageMenu);
 languageMenu.addEventListener('toggle',() => {
  if (!languageMenu.open) return;
- $('#mobile-nav').classList.remove('open');
- $('[data-menu]').setAttribute('aria-expanded','false');
+ setMobileMenu(false);
 });
 document.addEventListener('click',event => {if (!languageMenu.contains(event.target)) languageMenu.open = false;});
 document.addEventListener('focusin',event => {if (!languageMenu.contains(event.target)) languageMenu.open = false;});

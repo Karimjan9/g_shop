@@ -1,0 +1,80 @@
+{
+  "checkedAt": "2026-12-01T05:28:55.411998+00:00",
+  "url": "https://new.art-mokhitobon.uz/",
+  "files": {
+    "public/storefront/gulzoda.js": {
+      "before_sha256": "dc1d85ed1ddb769ec8cebee0a9744f92ece7b467a6e8737b91f06a5506c81f89",
+      "after_sha256": "53710f95ecf8afe39b61bd118048b015c33ca58dc7ca200448d6116adc3f7220"
+    },
+    "resources/js/storefront.js": {
+      "before_sha256": "a53f18966f727ff66b0148ab249bd326983c3967805181aad81253fb52a74daf",
+      "after_sha256": "48ce51bedb541154cc9510d44cebad049ffb4775745ab497275e52dd05230d2a"
+    },
+    "resources/scss/login.scss": {
+      "before_sha256": "e80b0ca3d71a76ac3470e4da994fefa171a870affdc0cc67658baef37b79fbec",
+      "after_sha256": "fb50e65652e9fa56c78f7cbfb9bca2be3958002f7e9387e354a29ae97e71a586"
+    },
+    "resources/scss/workspace.scss": {
+      "before_sha256": "afe8b56d706d7d50f0ccc393ffcbcad99274dbb996f9e71b4c39cd84ce31cd06",
+      "after_sha256": "8b4f7bf49978d7f9701bb6ec573718ed425a887080c2bb9c1c39ba00a9bae1d8"
+    },
+    "public/storefront/responsive-layout.css": {
+      "before_sha256": null,
+      "after_sha256": "a328ff3bd6560f15b6555451bca773a1e299de2e347102d0433a1ffdf8b6b820"
+    },
+    "public/build/assets/storefront-BODVWZz4.js": {
+      "before_sha256": null,
+      "after_sha256": "fd1e4b68bfcf48dfec115887a9742f13acfd7e1f2513c090bf610d3b66821638"
+    },
+    "public/build/assets/storefront-BODVWZz4.js.gz": {
+      "before_sha256": null,
+      "after_sha256": "ef59f82fc59f5d2766e0f31bb0e06c31c8c5f881da356e1c747a433080544288"
+    },
+    "public/build/assets/storefront-CXJPKfLN.css": {
+      "before_sha256": null,
+      "after_sha256": "5d03c56b13c970083d64769f8ffd574e5bfd2a311dd3e5728dd0094bc6ee54dc"
+    },
+    "public/build/assets/storefront-CXJPKfLN.css.gz": {
+      "before_sha256": null,
+      "after_sha256": "56521096e82c22232cefefc39f252e9f5e8be566f1269c8ce1d754c834170224"
+    },
+    "public/build/assets/admin-Dpt8_1RW.js": {
+      "before_sha256": null,
+      "after_sha256": "de45b2341620cdf0caabe00cb4f1d4574ff569bc703beef5c690dff673768d12"
+    },
+    "public/build/assets/admin-Dpt8_1RW.js.gz": {
+      "before_sha256": null,
+      "after_sha256": "90361af37c921cc34daf36d7cee90dfc2ada22b7c1379ac16f0c4b8ed4fcb7f2"
+    },
+    "public/build/assets/admin-DECAuTnx.css": {
+      "before_sha256": null,
+      "after_sha256": "bf2c9e0a12be2d37f91512cfcdedd554253b173951d83755410e8d64170d00c6"
+    },
+    "public/build/assets/admin-DECAuTnx.css.gz": {
+      "before_sha256": null,
+      "after_sha256": "acacaba3d6f069f891b39275a956cf36ee4cf7abc9df3735fece164d9255de13"
+    },
+    "public/build/assets/login-LotzKkrL.js": {
+      "before_sha256": null,
+      "after_sha256": "d4623a1572475648779166608c145fdcd982ee1b61fee62890416a4ae4292cc8"
+    },
+    "public/build/assets/login-DMzd2jj4.css": {
+      "before_sha256": null,
+      "after_sha256": "144dcaeb5368a91614e78601ffd3fdac175d6f3b08da1a78a8fa79226ddec4aa"
+    },
+    "public/build/assets/login-DMzd2jj4.css.gz": {
+      "before_sha256": null,
+      "after_sha256": "35226f03d0f177ec4bb8688803c688ee028148d688be4a4f55454287b0fd83c5"
+    },
+    "public/build/manifest.json": {
+      "before_sha256": "af05f334aa1921a77f669b126099f7299f4994684546baa81c568150b447cf94",
+      "after_sha256": "d9be77a40aec6a0bd2d3f7945e7caf47b9fa534874b69f50e0a25c5968000625"
+    }
+  },
+  "database_changed": false,
+  "server_config_changed": false,
+  "old_hashed_assets_preserved": true,
+  "deployed": true,
+  "all_hashes_match": true,
+  "manifest_activated_last": true
+}
