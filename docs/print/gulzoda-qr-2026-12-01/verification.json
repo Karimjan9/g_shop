@@ -1,0 +1,90 @@
+{
+  "url": "https://suzani-gulzoda.uz/",
+  "decoder": "ZXing-C++",
+  "pdf_renderer": "PDFium",
+  "card_png_pixels": [
+    2100,
+    2960
+  ],
+  "pdf_pages": {
+    "gulzoda-qr-karta-a6.pdf": {
+      "pages": 1,
+      "width_mm": 105.16,
+      "height_mm": 148.17
+    },
+    "gulzoda-qr-karta-a4-4ta.pdf": {
+      "pages": 1,
+      "width_mm": 209.89,
+      "height_mm": 297.01
+    }
+  },
+  "checks": [
+    {
+      "name": "Full presentation PNG",
+      "expected_url": "https://suzani-gulzoda.uz/",
+      "decoded_urls": [
+        "https://suzani-gulzoda.uz/"
+      ],
+      "expected_count": 1,
+      "passed": true
+    },
+    {
+      "name": "Phone-sized preview 420px wide",
+      "expected_url": "https://suzani-gulzoda.uz/",
+      "decoded_urls": [
+        "https://suzani-gulzoda.uz/"
+      ],
+      "expected_count": 1,
+      "passed": true
+    },
+    {
+      "name": "Small preview 315px wide",
+      "expected_url": "https://suzani-gulzoda.uz/",
+      "decoded_urls": [
+        "https://suzani-gulzoda.uz/"
+      ],
+      "expected_count": 1,
+      "passed": true
+    },
+    {
+      "name": "Shared JPEG simulation, quality65",
+      "expected_url": "https://suzani-gulzoda.uz/",
+      "decoded_urls": [
+        "https://suzani-gulzoda.uz/"
+      ],
+      "expected_count": 1,
+      "passed": true
+    },
+    {
+      "name": "Plain QR PNG",
+      "expected_url": "https://suzani-gulzoda.uz/",
+      "decoded_urls": [
+        "https://suzani-gulzoda.uz/"
+      ],
+      "expected_count": 1,
+      "passed": true
+    },
+    {
+      "name": "gulzoda-qr-karta-a6.pdf rendered at150dpi",
+      "expected_url": "https://suzani-gulzoda.uz/",
+      "decoded_urls": [
+        "https://suzani-gulzoda.uz/"
+      ],
+      "expected_count": 1,
+      "passed": true
+    },
+    {
+      "name": "gulzoda-qr-karta-a4-4ta.pdf rendered at150dpi",
+      "expected_url": "https://suzani-gulzoda.uz/",
+      "decoded_urls": [
+        "https://suzani-gulzoda.uz/",
+        "https://suzani-gulzoda.uz/",
+        "https://suzani-gulzoda.uz/",
+        "https://suzani-gulzoda.uz/"
+      ],
+      "expected_count": 4,
+      "passed": true
+    }
+  ],
+  "physical_phone_camera_tested": false
+}
