@@ -1,12 +1,18 @@
 {
-  "status": "waiting_dns",
-  "reason": "Public A records are not ready or unexpected IPv6 exists",
+  "status": "active",
+  "reason": null,
   "old_domain": "new.art-mokhitobon.uz",
   "new_domain": "suzani-gulzoda.uz",
   "target_ip": "169.58.252.161",
-  "checked_at_utc": "2026-12-01T09:22:58Z",
+  "checked_at_utc": "2026-12-01T11:09:30Z",
   "created_at_utc": "2026-12-01T09:22:47Z",
   "deadline_epoch": 1796376167.054845,
+  "canonical_url": "https://suzani-gulzoda.uz",
+  "private_backups": true,
+  "bot_service_active": true,
+  "old_hosts_redirect": true,
+  "exact_app_host_only": true,
+  "other_configs_unchanged": true,
   "script_sha256": "9253c4e6b3844b16e48d6d7bb1fdd52e7d76afd8b7e2f11bc29e10c3e3c10705",
   "dns_checks": {
     "1.1.1.1": {
@@ -15,7 +21,9 @@
         "AAAA": []
       },
       "www.suzani-gulzoda.uz": {
-        "A": [],
+        "A": [
+          "169.58.252.161"
+        ],
         "AAAA": []
       }
     },
@@ -25,7 +33,9 @@
         "AAAA": []
       },
       "www.suzani-gulzoda.uz": {
-        "A": [],
+        "A": [
+          "169.58.252.161"
+        ],
         "AAAA": []
       }
     }
@@ -33,11 +43,11 @@
   "acme_routing_checked": true,
   "old_site_verified_200": true,
   "runtime_environment_changed": false,
-  "gulzoda-domain-migration.timer": "active",
-  "gulzoda-domain-migration.service": "activating",
+  "gulzoda-domain-migration.timer": "inactive",
+  "gulzoda-domain-migration.service": "inactive",
   "nginx": "active",
   "gulzoda-bot": "active",
-  "timer_enabled": "enabled",
+  "timer_enabled": "disabled",
   "installed_script_sha256": "9253c4e6b3844b16e48d6d7bb1fdd52e7d76afd8b7e2f11bc29e10c3e3c10705",
   "other_configurations_still_unchanged": true
 }

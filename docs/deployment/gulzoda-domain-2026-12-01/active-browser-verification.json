@@ -1,0 +1,144 @@
+{
+  "base": "https://suzani-gulzoda.uz",
+  "checkedAt": "2026-12-01T11:24:13.933Z",
+  "browser": "Chrome",
+  "tlsValidationDisabled": false,
+  "localNegativeCacheBypassedWithHostMapping": true,
+  "checks": [
+    {
+      "name": "uz: new domain and language",
+      "passed": true
+    },
+    {
+      "name": "uz: canonical and assets on new host",
+      "passed": true
+    },
+    {
+      "name": "uz: catalog data present",
+      "passed": true
+    },
+    {
+      "name": "uz: secure host-only session",
+      "passed": true
+    },
+    {
+      "name": "uz: confirmed contacts and address",
+      "passed": true
+    },
+    {
+      "name": "uz/320: fits screen",
+      "passed": true
+    },
+    {
+      "name": "uz/390: fits screen",
+      "passed": true
+    },
+    {
+      "name": "uz/1440: fits screen",
+      "passed": true
+    },
+    {
+      "name": "uz: product dialog opens",
+      "passed": true
+    },
+    {
+      "name": "uz: cart opens",
+      "passed": true
+    },
+    {
+      "name": "ru: new domain and language",
+      "passed": true
+    },
+    {
+      "name": "ru: canonical and assets on new host",
+      "passed": true
+    },
+    {
+      "name": "ru: catalog data present",
+      "passed": true
+    },
+    {
+      "name": "ru: secure host-only session",
+      "passed": true
+    },
+    {
+      "name": "ru: confirmed contacts and address",
+      "passed": true
+    },
+    {
+      "name": "ru/320: fits screen",
+      "passed": true
+    },
+    {
+      "name": "ru/390: fits screen",
+      "passed": true
+    },
+    {
+      "name": "ru/1440: fits screen",
+      "passed": true
+    },
+    {
+      "name": "ru: product dialog opens",
+      "passed": true
+    },
+    {
+      "name": "ru: cart opens",
+      "passed": true
+    },
+    {
+      "name": "en: new domain and language",
+      "passed": true
+    },
+    {
+      "name": "en: canonical and assets on new host",
+      "passed": true
+    },
+    {
+      "name": "en: catalog data present",
+      "passed": true
+    },
+    {
+      "name": "en: secure host-only session",
+      "passed": true
+    },
+    {
+      "name": "en: confirmed contacts and address",
+      "passed": true
+    },
+    {
+      "name": "en/320: fits screen",
+      "passed": true
+    },
+    {
+      "name": "en/390: fits screen",
+      "passed": true
+    },
+    {
+      "name": "en/1440: fits screen",
+      "passed": true
+    },
+    {
+      "name": "en: product dialog opens",
+      "passed": true
+    },
+    {
+      "name": "en: cart opens",
+      "passed": true
+    },
+    {
+      "name": "No app JS errors",
+      "passed": true
+    },
+    {
+      "name": "No app HTTP errors",
+      "passed": true
+    },
+    {
+      "name": "No business POST",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "writes": []
+}

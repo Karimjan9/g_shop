@@ -1,0 +1,13 @@
+OK: Welcome surati sozlangan.
+NOTE: ADMIN_CHAT_ID bo'sh. Murojaatlar bazada saqlanadi; admin xabarnomalari hozircha o'chirilgan.
+NOTE: WORK_TIME hozircha bo'sh; tasdiqlanmagan aloqa ko'rsatilmaydi.
+OK: MySQL ulanishi va SELECT tekshiruvi o'tdi; ma'lumot o'zgartirilmadi.
+OK: Tekshiruvlar o'tdi. Telegramga ulanish va haqiqiy xabar yuborish bajarilmadi.
+{"website_url": "https://suzani-gulzoda.uz", "localized_links": {"uz": ["https://suzani-gulzoda.uz/#katalog", "https://suzani-gulzoda.uz/#maxsus-kashta", "https://suzani-gulzoda.uz/"], "ru": ["https://suzani-gulzoda.uz/#katalog", "https://suzani-gulzoda.uz/#maxsus-kashta", "https://suzani-gulzoda.uz/"], "en": ["https://suzani-gulzoda.uz/#katalog", "https://suzani-gulzoda.uz/#maxsus-kashta", "https://suzani-gulzoda.uz/"]}, "contacts_preserved": true, "telegram_messages_sent": false}
+active
+active
+issuer=C = US, O = Let's Encrypt, CN = YE1
+notBefore=Dec  1 10:10:13 2026 GMT
+notAfter=Mar  1 10:10:12 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:suzani-gulzoda.uz, DNS:www.suzani-gulzoda.uz
